@@ -36,14 +36,17 @@ AI in games aims to provide players with more interactive and realistic experien
 Early video games like Pac-Man (1980) and Space Invaders (1978) utilized basic AI that primarily focused on creating predictable patterns for enemies. These games laid the foundation for AI in gaming, using simple algorithms to control enemy movements, where the AI would react to player inputs in a pattern-based fashion. In Pac-Man, for example, the four ghosts had distinct movement algorithms, each presenting a different type of challenge for the player. The complexity of AI at the time was limited due to hardware constraints, focusing mostly on creating challenging yet predictable behaviors for enemies. [[4]]
 
 ![](https://upload.wikimedia.org/wikipedia/en/5/59/Pac-man.png)
+
 Figure 1: Pac-Man Gameplay [[5]]
 
 In the 1990s, Civilization (1991) and Starcraft: Brood War (1998) represent milestones in the evolution of AI within video games, showcasing different strategies and approaches to gameplay. Civilization is a Turn-Based Strategy game where the AI follows scripted patterns but adapts to the player’s empire, reacting to military and tactical changes. On the other hand, Starcraft is a Real-Time Strategy game where the focus is on rapid decision-making and unit management, with the AI adjusting its tactics based on player actions but not learning or evolving through gameplay. [[6]]
 
 ![](https://assets.2k.com/1a6ngf98576c/1UqxC4UCbM4iM0fl0EOqKh/7f03ee64737fb071199814fdd8753010/civ-1_screen9.png)
+
 Figure 2: Civilization game board [[7]]
 
 ![](https://upload.wikimedia.org/wikipedia/en/thumb/2/24/Valkyrie_squadron_%28StarCraft%29.png/220px-Valkyrie_squadron_%28StarCraft%29.png)
+
 Figure 3: Starcraft: Brood War [[8]]
 
 In the 2000s, games like Forza Motorsport (2005) and World of Warcraft (2005) further advanced AI usage in gaming, though still relying on predefined behaviors. In Forza, bots follow scripted paths and fix their trajectories when hit, but their behavior is not truly adaptive. Meanwhile, in World of Warcraft, boss AI follows specific patterns and timers, reacting to players' actions but without learning or adapting to optimize strategies. These games showcase scripted AI designed to create challenging but predictable experiences. [[4]]
