@@ -287,7 +287,7 @@ The game aims to engage the player continuously with its rich story, high levels
 # 9. Conclusion
 The evolution of AI and machine learning in game development offers developers various possibilities to create intelligent, dynamic, and immersive gaming experiences. We identified key trends in game design and market preferences that align with our project’s goals, including the appeal of strategy-driven games like turn-based strategies and roguelikes. As we develop the project, our primary objectives are to differentiate our product in a competitive market and deliver a scalable, user-focused experience
 
-# 10. References
+# References
 [1] https://www.ibm.com/topics/artificial-intelligence
 
 [2] https://www.ibm.com/topics/machine-learning
