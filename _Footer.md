@@ -1,7 +1,0 @@
-[[1]]
-(##Literature Review)[[1]]
-(#1. Abstract)
-In our research, we aimed to understand and define the integration of artificial intelligence (AI) in game development, focusing on AI techniques, machine learning and reinforcement learning, enhance player experiences and game mechanics. We examine the evolution of AI in gaming, highlighting tools, game genres, and our core features. We discuss selecting Unity as the core game engine due to its advanced AI integration capabilities, cross-platform support, and scalability for complex AI systems. Additionally, we analyze industry statistics on popular game genres and development tools, including turn-based strategy (TBS) games, tactical RPGs, and roguelikes, to support strategic design choices. By evaluating current projects and their features, this review establishes a foundation for our AI-based game development project, detailing our objectives for innovation, market placement, and differentiation in the gaming industry.[[1]]
-(#2. Introduction)
-The game development industry has witnessed a significant evolution in recent years, thanks to artificial intelligence. It is not only enhancing traditional game mechanics but also providing new ways to engage players through adaptive gameplay, procedural content generation, and intelligent NPC (non-player character) behavior. In this review, we aim to explore the role of AI in gaming, focusing on the tools, technologies, and methods available to game developers today.
-
