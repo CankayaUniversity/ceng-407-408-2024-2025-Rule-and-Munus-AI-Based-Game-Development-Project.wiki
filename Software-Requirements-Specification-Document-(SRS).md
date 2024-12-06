@@ -245,7 +245,7 @@ Figure 1: Use case diagram.
 | Elements | Details |
 | --- | --- |
 | ID and Name | UC-01, Play |
-| Primary Actor |	Player |
+| Primary Actor |	User |
 | Secondary Actor |	System |
 | Description |	The player selects the Play option to continue a previous game, start a new game, or return to the main menu. |
 | Pre-Condition | * The player is on the main menu screen. | 
@@ -259,7 +259,7 @@ Figure 1: Use case diagram.
 | Elements | Details |
 | --- | --- |
 | ID and Name | UC-02, New Game |
-| Primary Actor | Player |
+| Primary Actor | User |
 | Secondary Actor | System |
 | Description | The player selects the New Game option to create a character by selecting a class/race and distributing attribute points. |
 | Pre-Condition | * The player selects New Game from the Play menu. |
@@ -273,7 +273,7 @@ Figure 1: Use case diagram.
 | Elements | Details |
 | --- | --- |
 | ID and Name | UC-03, Character Attribute Selection |
-| Primary Actor | Player |
+| Primary Actor | User |
 | Secondary Actor | System |
 | Description | The player allocates points to character attributes such as Strength, Dexterity, and Intelligence. |
 | Pre-Condition | * The player is on the Attribute Point Distribution screen. |
@@ -287,7 +287,7 @@ Figure 1: Use case diagram.
 | Elements | Details |
 | --- | --- |
 | ID and Name | UC-04, Continue |
-| Primary Actor | Player |
+| Primary Actor | User |
 | Secondary Actor | System |
 | Description | The player continues gameplay from the last saved state. |
 | Pre-Condition | * A saved game exists. |
@@ -301,7 +301,7 @@ Figure 1: Use case diagram.
 | Elements | Details |
 | --- | --- |
 | ID and Name | UC-05, In-Game Actions |
-| Primary Actor | Player |
+| Primary Actor | User |
 | Secondary Actor | System |
 | Description | The player performs actions such as movement, combat, and interaction during gameplay. |
 | Pre-Condition | * The player has an active game session. |
