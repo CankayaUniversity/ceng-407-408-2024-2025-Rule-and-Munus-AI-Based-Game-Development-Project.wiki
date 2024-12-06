@@ -619,8 +619,8 @@ Figure 1: Use case diagram.
 | Main Flow | * Player clicks on the "Settings" button.<br> * The system displays options: Effects, Music, Graphic Quality, and Return.<br> * Player adjusts settings and confirms or selects Return to go back. |
 | Post-Condition | Changes are applied (if selected) or the player returns to the main menu. |
 | Alternative Flow | - |
-| Special Requirements | Sliders for volume controls and real-time changes for graphic quality. |
-| Related Use Cases | UC-04, UC-05 |
+| Special Requirements | - |
+| Related Use Cases | UC-29, UC-28, UC-05 |
 
 **Adjust Sound Use Case Description**
 | Elements | Details |
