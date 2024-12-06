@@ -241,7 +241,144 @@ Rule and Munus does not involve any real-world physical threats but must address
 Figure 1: Use case diagram.
 
 ## 4.2 Use Case Descriptions
-**Play Use Case Description **
+**Play Use Case Description**
+| Elements | Details |
+| --- | --- |
+| ID and Name | UC-01, Play |
+| Primary Actor |	Player |
+| Secondary Actor |	System |
+| Description |	The player selects the Play option to continue a previous game, start a new game, or return to the main menu. |
+| Pre-Condition | * The player is on the main menu screen. | 
+| Main Flow | *	Player clicks on the "Play" button in the main menu.<br> * The system displays the options: Continue, New Game, and Return.<br>  * Player selects one of the following:<br> 	* Continue: Loads the last saved game.<br>  	* New Game: Begins the character creation process.<br>  	* Return: Returns to the main menu.  
+| Post-Condition | * The game continues from the saved state, begins a new game, or returns to the main menu. | 
+| Alternative Flow | -. |  
+| Special Requirements |Smooth transition between game states and visual feedback for selected options. |
+| Related Use Cases | UC-02,UC-04 |
+
+**New Game Use Case Description**
+| Elements | Details |
+| --- | --- |
+| ID and Name | UC-02, New Game |
+| Primary Actor | Player |
+| Secondary Actor | System |
+| Description | The player selects the New Game option to create a character by selecting a class/race and distributing attribute points. |
+| Pre-Condition | * The player selects New Game from the Play menu. |
+| Main Flow | * Player selects New Game.<br> * The system displays class and race options that affect attributes and gameplay.<br> * Player selects a class and race, and the system shows an Attribute Point Distribution screen.<br> * Player allocates attribute points and confirms choices.<br> * System shows a character preview screen.<br> * Player either starts the game or returns to the main menu. |
+| Post-Condition | * The character is created, and the game begins, or the player returns to the main menu. |
+| Alternative Flow | The player may return to the main menu without starting a new game. |
+| Special Requirements | Real-time effects for attribute point allocation and visual character preview. |
+| Related Use Cases | UC-01, UC-03 |
+
+**Character Attribute Selection Use Case Description**
+| Elements | Details |
+| --- | --- |
+| ID and Name | UC-03, Character Attribute Selection |
+| Primary Actor | Player |
+| Secondary Actor | System |
+| Description | The player allocates points to character attributes such as Strength, Dexterity, and Intelligence. |
+| Pre-Condition | * The player is on the Attribute Point Distribution screen. |
+| Main Flow | * System shows available attributes and point pool.<br> * Player allocates points to attributes.<br> * System shows real-time updates based on allocations.<br> * Player confirms or resets the allocation. |
+| Post-Condition | * The character attributes are updated based on the allocation. |
+| Alternative Flow | The player resets the allocation and redistributes points. |
+| Special Requirements | Real-time feedback and visual updates for attribute allocation. |.| Related Use Cases | UC-02, UC-05 |
+
+**Continue Use Case Description**
+| Elements | Details |
+| --- | --- |
+| ID and Name | UC-04, Continue |
+| Primary Actor | Player |
+| Secondary Actor | System |
+| Description | The player continues gameplay from the last saved state. |
+| Pre-Condition | * A saved game exists. |
+| Main Flow | * System checks for saved game data.<br> * The saved game is loaded. |
+| Post-Condition | * Gameplay resumes from the saved state. |
+| Alternative Flow | If no saved game exists, the system notifies the player. |
+| Special Requirements | Quick and smooth game loading. |
+| Related Use Cases | UC-01, UC-05 |
+
+**In-Game Actions Use Case Description**
+| Elements | Details |
+| --- | --- |
+| ID and Name | UC-05, In-Game Actions |
+| Primary Actor | Player |
+| Secondary Actor | System |
+| Description | The player performs actions such as movement, combat, and interaction during gameplay. |
+| Pre-Condition | * The player has an active game session. |
+| Main Flow | * Player inputs a command or action.<br> * The system processes the action and updates the game state accordingly. |
+| Post-Condition | * The game state is updated based on the performed action. |
+| Alternative Flow | The player may cancel or undo certain actions if allowed. |
+| Special Requirements | Responsive input processing and minimal latency. |
+| Related Use Cases | UC-03, UC-04, UC-06, UC-18, UC-27 |
+
+**Peace Phase Actions Use Case Description**
+| Elements | Details |
+| --- | --- |
+| ID and Name | UC-06, Peace Phase Actions |
+| Primary Actor | User |
+| Secondary Actor | System |
+| Description | This use case describes the actions and activities available to the player during the Peace Phase of the game. During this phase, the player can manage resources, trade, and perform other peaceful activities without engaging in combat. |
+| Pre-Condition | * The game must be in the Peace Phase, and there should be no active combat or conflict. |
+| Main Flow | * The game transitions into the Peace Phase.<br> * The player accesses the peace-related activities menu (e.g., manage resources, trade).<br> * The player selects an action (e.g., trading, managing resources).<br> * The system processes the selected action (e.g., updating resource counts, completing a trade).<br> * The player performs the selected peaceful activities (e.g., trades, upgrades, manages buildings).<br> * The system confirms the successful completion of actions or activities. |
+| Post-Condition | * The player’s resources are updated based on the actions taken during the Peace Phase (e.g., resources are gained or spent, buildings are upgraded, trades are completed). |
+| Alternative Flow | If the player does not have enough resources or is unable to perform a selected action, the system will notify the player and cancel the action. |
+| Special Requirements | The player must not be in any active combat situation, and the game must be in the Peace Phase for these actions to be available. |
+| Related Use Cases | UC-05, UC-07, UC-10, UC-09, UC-17 |
+
+**Manage Inventory Use Case Description**
+| Elements | Details |
+| --- | --- |
+| ID and Name | UC-07, Manage Inventory |
+| Primary Actor | User, AI |
+| Secondary Actor | System |
+| Description | This use case describes how the player (or AI) manages their inventory, adds, removes, and organizes items. The player (or AI) selects, moves, or uses items in their inventory. |
+| Pre-Condition | * The player (or AI) must have access to the inventory, and there must be at least one item in the inventory. |
+| Main Flow | * The player (or AI) accesses the inventory menu.<br> * The system displays the player's (or AI’s) current items.<br> * The player (or AI) selects an item from their inventory.<br> * The player (or AI) chooses an action for the selected item (e.g., use, sell).<br> * The system performs the chosen action.<br> * The player (or AI) updates their inventory. |
+| Post-Condition | * The player's (or AI's) inventory is updated based on the performed action, with the item either used, sold, or moved. The inventory count and item status are updated accordingly. |
+| Alternative Flow | If there is not enough space in the inventory, the system displays a notification and informs the player (or AI) that the item cannot be added. |
+| Special Requirements | The system must be able to correctly update the number, type, and condition of the items in the inventory. |
+| Related Use Cases | UC-08, UC-06 |
+
+**Equip Item Use Case Description**
+| Elements | Details |
+| --- | --- |
+| ID and Name | UC-08, Equip Item |
+| Primary Actor | User |
+| Secondary Actor | System |
+| Description | This use case describes how the player equips an item to their character. The player can equip items such as weapons, armor, and accessories to enhance the character's abilities or improve stats. The system checks the player's inventory and the item’s requirements before allowing the player to equip it. |
+| Pre-Condition | * The player must have an item in their inventory that can be equipped. |
+| Main Flow | * The player accesses their inventory.<br> * The system presents the list of items in the inventory.<br> * The player selects the item they wish to equip.<br> * The item is equipped, and the player's stats or abilities are updated.<br> * The system updates the inventory, removing the equipped item from the available inventory items.<br> * The player’s character's visual representation is updated. |
+| Post-Condition | * The item is equipped, and the character’s stats or abilities are updated. The item is no longer available in the inventory as it is now equipped. |
+| Alternative Flow | - |
+| Special Requirements | The system must handle equipment that has associated visual changes. |
+| Related Use Cases | UC-07 |
+
+**Attribute Point Distribution Use Case Description**
+| Elements | Details |
+| --- | --- |
+| ID and Name | UC-09, Attribute Point Distribution |
+| Primary Actor | User, AI |
+| Secondary Actor | System |
+| Description | This use case describes how the player (or AI) allocates attribute points to customize their character. Attribute points can be distributed across attributes such as Strength, Intelligence, Constitution, Dexterity, Charisma, and Luck, affecting various aspects of gameplay. |
+| Pre-Condition | * The player (or AI) must have earned new attribute points and reviewed their character's current status. |
+| Main Flow | * The player (or AI) checks their character's current status and available attribute points.<br> * The system presents an interface to allocate the attribute points.<br> * The player (or AI) distributes points across the following attributes:<br> - Strength: Increases damage dealt and enhances physical power.<br> - Intelligence: Boosts mana capacity and spell effectiveness.<br> - Constitution: Improves health points and survival chances.<br> - Dexterity: Enhances agility and reduces incoming damage.<br> - Charisma: Affects trading efficiency, improving buying and selling prices.<br> - Luck: Increases critical success chances in various gameplay aspects.<br> * The system saves the changes and displays the updated character status.<br> * The player (or AI) proceeds with other actions. |
+| Post-Condition | * The player’s (or AI’s) attribute points have been allocated, and the character's updated status has been saved. |
+| Alternative Flow | If points are left unused, the system notifies the player and encourages completing the allocation. |
+| Special Requirements | The system should accurately calculate the impact of attributes on the player’s performance. |
+| Related Use Cases | UC-06 |
+
+**Select Buildings Use Case Description**
+| Elements | Details |
+| --- | --- |
+| ID and Name | UC-10, Select Buildings |
+| Primary Actor | User |
+| Secondary Actor | System |
+| Description | This use case describes the process of selecting a building to interact with, upgrade, or use its functionalities. Actions include initiating construction, performing upgrades, or interacting with NPCs. |
+| Pre-Condition | * The player must have access to the building interface, and the building must be visible and interactable. |
+| Main Flow | * The player opens the game interface displaying buildings.<br> * The player clicks on a building they wish to select.<br> * The system highlights the selected building and displays available actions (e.g., upgrade, NPC interaction).<br> * The player selects an action.<br> * The system processes the action and provides feedback.<br> * The interaction concludes. |
+| Post-Condition | * The building's status is updated based on the selected action (e.g., construction begins, upgrades initiated, or NPC interaction completed). |
+| Alternative Flow | If resources are insufficient for the action, the system notifies the player and offers alternative options. |
+| Special Requirements | The building must be interactable, and the player must have the resources required for actions like upgrades or construction. |
+| Related Use Cases | UC-06, UC-13 |
 
 # 5. Planning
 ## 5.1 Team Structure
