@@ -380,6 +380,290 @@ Figure 1: Use case diagram.
 | Special Requirements | The building must be interactable, and the player must have the resources required for actions like upgrades or construction. |
 | Related Use Cases | UC-06, UC-13 |
 
+**Construct Buildings Use Case Description**
+| Elements | Details |
+| --- | --- |
+| ID and Name | UC-11, Construct Buildings |
+| Primary Actor | User |
+| Secondary Actor | System |
+| Description | This use case describes the phase where players construct buildings in their village during the peace period. Players use their available resources to select a building and place it in a suitable location. This action is only available during the peace period and is strategically important. Initially, only basic buildings can be constructed, which serve as the foundation for game progression. |
+| Pre-Condition | * The player accesses the building menu or interface. |
+| Main Flow | * The player selects a specific building type to construct.<br> * The game switches to building placement mode.<br> * The player chooses a suitable location for placement.<br> * The player clicks or taps on the selected location to initiate building placement. |
+| Post-Condition | * The building construction is completed.<br> * The required resources are deducted from the player’s total resources. |
+| Alternative Flow | If the player does not have enough resources, the game checks for sufficient resources before placement. If resources are insufficient, a notification is displayed, and the process is canceled. If an invalid location is selected, the game notifies the player and prompts for a new location. |
+| Special Requirements | The player must have sufficient space and resources. The selected building must be placed in a suitable location, and infrastructure conditions must be met. |
+| Related Use Cases | UC-10, UC-12 |
+
+**Upgrade Building Use Case Description**
+| Elements | Details |
+| --- | --- |
+| ID and Name | UC-12, Upgrade Building |
+| Primary Actor | User, AI |
+| Secondary Actor | System |
+| Description | This use case describes the process where players upgrade existing buildings to enhance their avatars, granting them new abilities or stronger traits. The upgrade process depends on the player’s resources and progress. Upgraded buildings provide the player with improved features, enabling strategic game advancement. |
+| Pre-Condition | * The player (or AI) has selected an existing building to upgrade.<br> * The player has sufficient resources and tools for the upgrade. |
+| Main Flow | * The player (or AI) selects an existing building to upgrade.<br> * The player (or AI) accesses the upgrade option for the selected building.<br> * The game checks if sufficient resources and tools are available.<br> * If requirements are met, the upgrade is confirmed, and the process proceeds.<br> * The game completes the upgrade, and the building grants new abilities or powers. |
+| Post-Condition | * The upgrade is completed, and the building grants new abilities or powers to the player. |
+| Alternative Flow | If the player (or AI) lacks the necessary resources or tools, a notification is displayed, and the process is canceled. |
+| Special Requirements | The player (or AI) must have the necessary resources for the upgrade. |
+| Related Use Cases | UC-11, UC-10 |
+
+**Interact with the NPC Use Case Description**
+| Elements | Details |
+| --- | --- |
+| ID and Name | UC-13, Interact with the NPC |
+| Primary Actor | User |
+| Secondary Actor | System |
+| Description | This use case describes the process of the player interacting with NPCs. Interactions with NPCs can include trading, accepting quests, initiating dialogue, or other activities. |
+| Pre-Condition | * The player must be in the vicinity of an NPC, and the related building must be dry to initiate interaction. |
+| Main Flow | * The player clicks on a building or structure to open the interaction menu.<br> * The player selects the "Talk to NPC" option from the menu.<br> * The system displays available interaction options (e.g., trade).<br> * The player selects an interaction option.<br> * The system processes the selected option.<br> * The NPC interaction concludes. |
+| Post-Condition | * The interaction is completed, and relevant changes (e.g., resources deducted, quests accepted) are reflected. |
+| Alternative Flow | If the player lacks the necessary resources for trade, the NPC rejects the interaction. |
+| Special Requirements | The related building must be dry in order to interact with the NPC. |
+| Related Use Cases | UC-10, UC-14, UC-15, UC-16 |
+
+**Craft Item Use Case Description**
+| Elements | Details |
+| --- | --- |
+| ID and Name | UC-14, Craft Item |
+| Primary Actor | User, AI |
+| Secondary Actor | System |
+| Description | This use case describes how the player (or AI) crafts a new item using available resources. Crafting is only possible if the blacksmith building has been constructed. The player selects the desired item, and the system deducts the required resources. Once crafting is complete, the new item is added to the player’s inventory. |
+| Pre-Condition | * The blacksmith building must be constructed.<br> * The player (or AI) must have sufficient resources to craft the item. |
+| Main Flow | * The player (or AI) accesses the crafting menu at the blacksmith building.<br> * The player (or AI) selects the item to craft.<br> * The game checks if the player has enough resources to craft the item.<br> * If sufficient resources are available, the game proceeds with crafting and deducts the resources.<br> * Upon completion, the crafted item is added to the player’s (or AI’s) inventory. |
+| Post-Condition | * The crafted item is added to the player’s (or AI’s) inventory.<br> * The required resources are deducted. |
+| Alternative Flow | If the player (or AI) does not have enough resources to craft the item, a notification is displayed, and the crafting process is canceled. |
+| Special Requirements | * The blacksmith building must be constructed.<br> * The player (or AI) must have the necessary resources to craft the item. |
+| Related Use Cases | UC-13 |
+
+**Sell Item Use Case Description**
+| Elements | Details |
+| --- | --- |
+| ID and Name | UC-15, Sell Item |
+| Primary Actor | User, AI |
+| Secondary Actor | System |
+| Description | This use case describes the process of the player (or AI) selling an owned item through the market. The player selects an item from their inventory, and the market transaction occurs. After the sale, the player’s (or AI’s) resources are increased by the item’s selling price. |
+| Pre-Condition | * The player (or AI) must have the item they wish to sell in their inventory. |
+| Main Flow | * The player (or AI) accesses the market.<br> * The player (or AI) selects the item to sell.<br> * The game checks the selling price of the item and the available resources.<br> * If the transaction is valid, the sale proceeds.<br> * After the sale, the player’s (or AI’s) resources are increased, and the item is removed from the inventory. |
+| Post-Condition | * The sale is completed.<br> * The player's (or AI’s) resources are increased, and the item is removed from their inventory. |
+| Alternative Flow | If the item cannot be sold, the game notifies the player (or AI) and cancels the sale. |
+| Special Requirements | The player (or AI) must have the item in their inventory that they wish to sell. |
+| Related Use Cases | UC-13 |
+
+**Buy Item Use Case Description**
+| Elements | Details |
+| --- | --- |
+| ID and Name | UC-16, Buy Item |
+| Primary Actor | User, AI |
+| Secondary Actor | System |
+| Description | This use case describes how the player (or AI) buys a new item from the market, which is already established at the start of the game. The player selects an item and purchases it using available resources. After a successful purchase, the item is added to the player’s (or AI’s) inventory. |
+| Pre-Condition | * The player (or AI) must have sufficient resources for the purchase. |
+| Main Flow | * The player (or AI) accesses the market.<br> * The player (or AI) selects the item to purchase.<br> * The game checks if the player has enough resources.<br> * If sufficient resources are available, the required amount is deducted from the total.<br> * The purchased item is added to the player’s (or AI’s) inventory. |
+| Post-Condition | * The item is added to the player’s (or AI’s) inventory.<br> * The player’s (or AI’s) resources are updated accordingly. |
+| Alternative Flow | If the player (or AI) lacks enough resources, the game shows a notification, and the purchase is canceled. |
+| Special Requirements | The player (or AI) must have sufficient resources for the purchase. |
+| Related Use Cases | UC-13 |
+
+**End Phase Use Case Description**
+| Elements | Details |
+| --- | --- |
+| ID and Name | UC-17, End Phase |
+| Primary Actor | User |
+| Secondary Actor | System |
+| Description | This use case outlines the process of completing the current phase of the game and preparing for the next. Once the player completes the current phase, the game transitions to the next phase. |
+| Pre-Condition | * The player must have completed all requirements for the current phase. |
+| Main Flow | * The system checks if the current phase is complete.<br> * The player is notified that the phase is finished.<br> * The system records the player’s progress.<br> * Necessary preparations for the next phase are made.<br> * Once the end phase is completed, the game is ready to transition to the next phase. |
+| Post-Condition | * The player's progress is recorded, and preparations for the next phase are completed. |
+| Alternative Flow | If the phase is incomplete or the requirements are not met, the system informs the player and provides guidance on completing the phase. |
+| Special Requirements | The system must accurately record the player's rewards and progress. |
+| Related Use Cases | UC-18, UC-06 |
+
+**War Phase Actions Use Case Description**
+| Elements | Details |
+| --- | --- |
+| ID and Name | UC-18, War Phase Actions |
+| Primary Actor | User |
+| Secondary Actor | System |
+| Description | This use case outlines the actions the player can perform during the war phase. The player can gather materials, engage in combat, or participate in tournaments. These actions influence the outcomes of the war phase. The system processes the player’s input and provides feedback. |
+| Pre-Condition | * The war phase must be active.<br> * The player must be able to make choices based on the current phase. |
+| Main Flow | * The system starts the war phase and presents the player with an overview of the battlefield or available options.<br> * The player chooses an action (e.g., Gather Materials, Go to the Colosseum, or other strategic options).<br> * The system processes the action, considering factors such as resources, environmental conditions, AI actions, and player stats.<br> * If "Gather Materials" is selected, the system rolls a d20 die to determine:<br> - Whether an encounter occurs.<br> - The multiplier for gathered materials (0.5x, 1x, 2x).<br> * If an encounter occurs, the player can choose to:<br> - Flee: A d20 die is rolled to check for success. If successful, materials are safely collected (1x).<br> - Engage in combat: A turn-based combat scene is initiated.<br> * If "Go to the Colosseum" is selected, the player participates in a gladiator tournament, fighting sequential opponents.<br> * After each action’s outcome, the player evaluates the results and chooses the next step.<br> * The system ends the war phase, calculates the final outcomes, and prepares for the next phase. |
+| Post-Condition | * The war phase ends, and the player’s actions and decisions are recorded.<br> * The system calculates the final outcomes and prepares for the next phase. |
+| Alternative Flow | If a sudden event occurs, the system dynamically adjusts the results and informs the player. |
+| Special Requirements | The system must generate realistic and dynamic war outcomes based on the player’s stats and decisions. |
+| Related Use Cases | UC-05, UC-17, UC-20 |
+
+**Gather Use Case Description**
+| Elements | Details |
+| --- | --- |
+| ID and Name | UC-19, Gather |
+| Primary Actor | User, AI |
+| Secondary Actor | System |
+| Description | This use case determines the type and number of enemies the player (or AI) will encounter during a gathering action. It specifies which enemies will appear and how many. |
+| Pre-Condition | * The player (or AI) interacts with a section of the game where enemy selection occurs. |
+| Main Flow | * The system determines the types and numbers of enemies using dice rolls.<br> * The selected enemies and their numbers are displayed to the player (or AI). |
+| Post-Condition | * The player (or AI) proceeds to fight the selected enemies. |
+| Alternative Flow | If the player uses a special item or ability, it may affect the type and number of enemies. For instance, using a "hard level" item could result in stronger enemies appearing. |
+| Special Requirements | The results of the gathering action should be communicated to the player with visual and sound effects. |
+| Related Use Cases | UC-18, UC-21 |
+
+**Go to Colosseum Use Case Description**
+| Elements | Details |
+| --- | --- |
+| ID and Name | UC-20, Go to Colosseum |
+| Primary Actor | User, AI |
+| Secondary Actor | System |
+| Description | This use case involves the player (or AI) choosing one of three options in the Colosseum: Encounter, Gladiator, or King. By selecting one of these, the player enters the arena and engages in battle based on the chosen difficulty level. Each option offers a unique challenge, encouraging strategic decision-making. |
+| Pre-Condition | The player (or AI) decides to enter the arena. |
+| Main Flow | * The system presents three options: Encounter, Gladiator, or King.<br> * The player (or AI) selects their desired challenge.<br> * The system determines the appropriate difficulty and enemies for the chosen option and initiates the battle. |
+| Post-Condition | The player (or AI) proceeds with the chosen strategy to succeed in the battle. |
+| Alternative Flow | If the player (or AI) loses the battle, they can return to the arena, select a different option, or try a new strategy. |
+| Special Requirements | Unique enemy structures and strategies must be designed for each type of combat. |
+| Related Use Cases | UC-18, UC-21 |
+
+**Combat Actions Use Case Description**
+| Elements | Details |
+| --- | --- |
+| ID and Name | UC-21, Combat Actions |
+| Primary Actor | User, AI |
+| Secondary Actor | System |
+| Description | This use case occurs when the player (or AI) engages in turn-based combat. During the battle, the player has multiple tactical options, including attacking with an equipped weapon, using scrolls or mana for powerful skills, repositioning, waiting and observing the enemy's next move, or adopting a defensive stance to reduce incoming damage. |
+| Pre-Condition | The player (or AI) decides to enter turn-based combat. |
+| Main Flow | * The player (or AI) enters the battle scene.<br> * The system presents the tactical options to the player (or AI).<br> * The player (or AI) selects an action based on the current situation (attack, defense, skill use, movement, waiting, etc.).<br> * The chosen action affects the battle's outcome. |
+| Post-Condition | The player's (or AI's) selected tactic impacts the outcome of the battle. |
+| Alternative Flow | If the player (or AI) chooses to attack and the attack is successful, but the enemy counters and returns the attack, the player may take damage, but the battle continues. |
+| Special Requirements | * Visual and sound effects should be customized to the action (e.g., sword attack, magic use).<br> * The success of actions depends on the player's (or AI's) abilities and resources (e.g., mana, stamina).<br> * Enemy reactions should dynamically respond to the player’s (or AI's) actions.<br> * Actions should be flexible, allowing the player (or AI) to change their strategy during combat. |
+| Related Use Cases | UC-19, UC-20, UC-22, UC-23, UC-24, UC-25 |
+
+**Attack Use Case Description**
+| Elements | Details |
+| --- | --- |
+| ID and Name | UC-22, Attack |
+| Primary Actor | User, AI |
+| Secondary Actor | System |
+| Description | In turn-based combat, the player (or AI) can attack an enemy using an equipped weapon. This action deals damage to the enemy and affects the course of the battle. |
+| Pre-Condition | The player (or AI) has equipped a weapon for the attack. |
+| Main Flow | * The player (or AI) selects the "attack" option to use the weapon.<br> * The system calculates the damage based on the player's (or AI's) attack power and the enemy's defense.<br> * The attack is applied to the enemy, and the damage is displayed. |
+
+**Post-Conditions**
+| Elements | Details |
+| --- | --- |
+| Post-Conditions | The enemy reacts to the damage received. |
+| Alternative Flow | If the player's (or AI's) weapon is damaged or there is not enough power to attack (e.g., low durability or lack of skill), the player cannot attack. In this case, the player must choose another action, such as defense or using a skill. |
+| Special Requirements | * Attack success percentage should be proportional to the player's (or AI's) attack power and the enemy's defense value.<br> * Attack animations and effects should be customizable according to the attack type (e.g., sword attack, arrow shooting).<br> * Sound and visual effects should align with the attack type. |
+| Related Use Cases | UC-21 |
+
+**Defend Use Case Description**
+| Elements | Details |
+| --- | --- |
+| ID and Name | UC-23, Defend |
+| Primary Actor | User, AI |
+| Secondary Actor | System |
+| Description | In turn-based combat, the player (or AI) can reduce incoming damage by taking a defensive stance. This minimizes the damage received from enemy attacks. |
+| Pre-Conditions | The player (or AI) selects the "defend" option. |
+| Main Flow | * The system reduces the damage based on the player’s (or AI’s) defense power.<br> * The enemy's attack is applied to the player (or AI) in the defensive stance. |
+| Post-Conditions | The player takes less damage as a result of the defensive stance. |
+| Alternative Flow | If the player (or AI) does not have enough resources (e.g., mana or skills) for defense, the defense fails, and the player takes damage. |
+| Special Requirements | * The defense mechanism should dynamically calculate defensive strength (e.g., based on armor, skills, or temporary buffs).<br> * Defensive animations and visual effects can be customized based on the type of defense (e.g., shield, positioning).<br> * Appropriate feedback should be given when defense fails. |
+| Related Use Cases | UC-21 |
+
+**Use Skill Use Case Description**
+| Elements | Details |
+| --- | --- |
+| ID and Name | UC-24, Use Skill |
+| Primary Actor | User, AI |
+| Secondary Actor | System |
+| Description | The player (or AI) can use powerful skills during combat by utilizing scrolls or mana. These skills can affect the enemy or provide advantages to the player. |
+| Pre-Condition | The player (or AI) has a skill and the necessary resource (mana or scroll). |
+| Main Flow | * The player selects the "use skill" option.<br> * The system considers the effect of the selected skill and the required resource (mana or scroll).<br> * The skill's result applies damage to the enemy, provides defense, or grants another advantage to the player (or AI). |
+| Post-Condition | After using the skill, the resource level (mana or scroll) decreases. |
+| Alternative Flow | If an error occurs during skill use (e.g., incorrect skill selection or target), the skill fails. The player will spend the resource but the skill will have no effect. |
+| Special Requirements | * Visual effects and sounds during skill use should be customized based on the skill type (e.g., magic damage, armor break, speed increase).<br> * The effect of skill use should vary depending on the skill type and the resource used.<br> * The skill success percentage should depend on the player's (or AI's) skill level and resource amount. |
+| Related Use Cases | UC-21 |
+
+**Flee Use Case Description**
+| Elements | Details |
+| --- | --- |
+| ID and Name | UC-25, Flee |
+| Primary Actor | User |
+| Secondary Actor | System |
+| Description | The player (or AI) attempts to flee from a battle or dangerous situation to avoid defeat or damage. |
+| Pre-Conditions | The player presses the flee button. |
+| Main Flow | * The user is informed of the consequences if they escape. |
+| Post-Conditions | The player either escapes successfully or continues the encounter after a failed attempt. |
+| Alternative Flow | The player does not select the flee option and continues the combat/danger scenario. |
+| Special Requirements | * Clear notification of success/failure and immediate transition to safe locations on success. |
+| Related Use Cases | UC-21 |
+
+**Credits Use Case Description**
+| Elements | Details |
+| --- | --- |
+| ID and Name | UC-26, Credits |
+| Primary Actor | Player |
+| Secondary Actor | System |
+| Description | The player views information about the development team and contributors. |
+| Pre-Condition | The player is on the main menu screen. |
+| Main Flow | * Player clicks on the "Credits" button.<br> * The system displays a list of contributors.<br> * Player scrolls through or exits to return to the main menu. |
+| Post-Condition | The player views the credits or returns to the main menu. |
+| Alternative Flow | - |
+| Special Requirements | The credits list should be easy to read and navigate. |
+| Related Use Cases | UC-30 |
+
+**Settings Use Case Description**
+| Elements | Details |
+| --- | --- |
+| ID and Name | UC-27, Settings |
+| Primary Actor | Player |
+| Secondary Actor | System |
+| Description | The player adjusts game settings such as effects, music, and graphic quality. |
+| Pre-Condition | The player is on the main menu screen. |
+| Main Flow | * Player clicks on the "Settings" button.<br> * The system displays options: Effects, Music, Graphic Quality, and Return.<br> * Player adjusts settings and confirms or selects Return to go back. |
+| Post-Condition | Changes are applied (if selected) or the player returns to the main menu. |
+| Alternative Flow | - |
+| Special Requirements | Sliders for volume controls and real-time changes for graphic quality. |
+| Related Use Cases | UC-04, UC-05 |
+
+**Adjust Sound Use Case Description**
+| Elements | Details |
+| --- | --- |
+| ID and Name | UC-28, Adjust Sound |
+| Primary Actor | Player |
+| Secondary Actor | System |
+| Description | The player adjusts sound settings such as effects and music volume. |
+| Pre-Condition | The player is on the Settings screen. |
+| Main Flow | * System shows sound options.<br> * Player adjusts sliders.<br> * System applies changes in real-time or upon confirmation. |
+| Post-Condition | The sound settings are updated. |
+| Alternative Flow | - |
+| Special Requirements | Real-time audio feedback for sound adjustments. |
+| Related Use Cases | UC-27, UC-29 |
+
+**Adjust Graphics Use Case Description**
+| Elements | Details |
+| --- | --- |
+| ID and Name | UC-29, Adjust Graphics |
+| Primary Actor | Player |
+| Secondary Actor | System |
+| Description | The player adjusts graphic settings such as quality and resolution. |
+| Pre-Condition | The player is on the Settings screen. |
+| Main Flow | * Player selects a graphical setting.<br> * System applies changes in real-time or upon confirmation. |
+| Post-Condition | The graphical settings are updated. |
+| Alternative Flow | - |
+| Special Requirements | Real-time preview of graphical changes. |
+| Related Use Cases | UC-27, UC-28 |
+
+**Show Contributors Use Case Description**
+| Elements | Details |
+| --- | --- |
+| ID and Name | UC-30, Show Contributors |
+| Primary Actor | Player |
+| Secondary Actor | System |
+| Description | The player views a list of contributors from the Credits menu. |
+| Pre-Condition | The player is on the main menu screen. |
+| Main Flow | * The player selects the "Credits" button.<br> * The system displays the list of contributors with names and roles.<br> * The player can scroll through the list or return to the main menu.<br> * The player views the contributors or exits to the main menu. |
+| Post-Condition | The graphical settings are updated. |
+| Alternative Flow | - |
+| Special Requirements | Real-time preview of graphical changes. |
+| Related Use Cases | UC-27, UC-28 |
+
 # 5. Planning
 ## 5.1 Team Structure
 * Doç. Dr. Gül TOKDEMİR - Advisor 
