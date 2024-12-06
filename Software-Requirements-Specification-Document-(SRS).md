@@ -598,7 +598,7 @@ Figure 1: Use case diagram.
 | Elements | Details |
 | --- | --- |
 | ID and Name | UC-26, Credits |
-| Primary Actor | Player |
+| Primary Actor | User |
 | Secondary Actor | System |
 | Description | The player views information about the development team and contributors. |
 | Pre-Condition | The player is on the main menu screen. |
@@ -612,7 +612,7 @@ Figure 1: Use case diagram.
 | Elements | Details |
 | --- | --- |
 | ID and Name | UC-27, Settings |
-| Primary Actor | Player |
+| Primary Actor | User |
 | Secondary Actor | System |
 | Description | The player adjusts game settings such as effects, music, and graphic quality. |
 | Pre-Condition | The player is on the main menu screen. |
@@ -626,7 +626,7 @@ Figure 1: Use case diagram.
 | Elements | Details |
 | --- | --- |
 | ID and Name | UC-28, Adjust Sound |
-| Primary Actor | Player |
+| Primary Actor | User |
 | Secondary Actor | System |
 | Description | The player adjusts sound settings such as effects and music volume. |
 | Pre-Condition | The player is on the Settings screen. |
@@ -640,7 +640,7 @@ Figure 1: Use case diagram.
 | Elements | Details |
 | --- | --- |
 | ID and Name | UC-29, Adjust Graphics |
-| Primary Actor | Player |
+| Primary Actor | User |
 | Secondary Actor | System |
 | Description | The player adjusts graphic settings such as quality and resolution. |
 | Pre-Condition | The player is on the Settings screen. |
@@ -654,7 +654,7 @@ Figure 1: Use case diagram.
 | Elements | Details |
 | --- | --- |
 | ID and Name | UC-30, Show Contributors |
-| Primary Actor | Player |
+| Primary Actor | User |
 | Secondary Actor | System |
 | Description | The player views a list of contributors from the Credits menu. |
 | Pre-Condition | The player is on the main menu screen. |
