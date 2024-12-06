@@ -39,7 +39,7 @@ By combining resource management, dice mechanics, and adaptive AI, the project a
 | XP (Experience Points) | Points gained by the player through actions like combat and crafting, used to level up the character. |
 
 ## 1.5 References
-[Figure 2](https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww2.stardust-testing.com%2Fen%2Ftesting-in-the-agile-model&psig=AOvVaw1OCA8_mKN-hOmLARDP4iax&ust=1733564532673000&source=images&cd=vfe&opi=89978449&ved=0CBQQjRxqFwoTCIiXsaftkooDFQAAAAAdAAAAABBW)
+[Figure 3](https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww2.stardust-testing.com%2Fen%2Ftesting-in-the-agile-model&psig=AOvVaw1OCA8_mKN-hOmLARDP4iax&ust=1733564532673000&source=images&cd=vfe&opi=89978449&ved=0CBQQjRxqFwoTCIiXsaftkooDFQAAAAAdAAAAABBW)
 
 
 ## 1.6 Overview
@@ -65,8 +65,20 @@ Users can play the game with a standard PC device that runs a compatible operati
 1. **Mouse:** User can interact with the system by clicking an action from the action bar or a building to see corresponding actions.
 
 ### 2.1.2 Software Interfaces
-Asset management is done by using operating system calls. Unity is necessary to develop functional requirements. 
-(Boşluk)
+**Asset Management:**
+* Asset management refers to how the game's assets, such as textures, sounds, and models, are handled. This is achieved through operating system calls, which allow the game to interact with the file system to load or save assets dynamically during gameplay.
+
+**Unity Requirement:**
+* Unity is essential for developing and implementing the functional requirements of the game. It provides the tools and framework necessary for building gameplay features, UI elements, and overall mechanics.
+
+* **Windows and macOS Compatibility:**
+	* The game, Rule and Munus, is designed to run on Windows and macOS computers. This ensures that it is accessible to a wide range of players using these platforms.
+* **Physics Computations:**
+	* The Unity3D game engine is utilized for handling all physics-related computations in the game, such as gravity, collisions, and force applications. This simplifies the implementation of realistic interactions within the game world.
+* **Object Collisions and Interactions:**
+	* Unity3D is responsible for managing object collisions and interactions. For instance, when characters or objects collide, Unity's physics system calculates the outcome, ensuring seamless interactions.
+* **Animations:**
+	* Unity3D handles the animations of characters and objects, allowing for smooth transitions, movements, and visual effects. This includes character walking, jumping, or object-specific animations like rotating or glowing.
 
 ### 2.1.3 User Interfaces
 Key interface components include:
@@ -227,3 +239,27 @@ Rule and Munus does not involve any real-world physical threats but must address
 ![image](https://github.com/user-attachments/assets/edb430c8-de94-44b1-bac2-3ba7f08732cd)
 
 Figure 1: Use case diagram.
+
+## 4.2 Use Case Descriptions
+**Play Use Case Description **
+
+# 5. Planning
+## 5.1 Team Structure
+* Doç. Dr. Gül TOKDEMİR - Advisor 
+* Dr. Öğr. Üyesi Talha KARADENİZ - Advisor 
+* Arş. Gör. Sezer UĞUZ - Advisor 
+* Dorukhan YILDIZ – Designer, Developer 
+* Sezer Can EKİZ- Developer
+* Ömer YURTALAN - Developer 
+* Semih OĞUZ- Developer
+
+## 5.2 Estimated Schedule
+![image](https://github.com/user-attachments/assets/f350ecb8-4a95-4ce8-b2f3-be2b437754b5)
+Figure 2: Work Plan.
+
+## 5.3 Process Model
+![image](https://github.com/user-attachments/assets/ff9acf90-500f-44d3-8150-1e31006d7f78)
+Figure 3: Agile Methodology.
+
+# 6. Conclusion
+This SRS serves as a foundational document that encapsulates the game’s objectives, features, and technical requirements. It highlights the blend of innovative gameplay mechanics, including strategic actions and decisions, dice-based combat, and a human-like adaptive AI opponent. Each requirement detailed in this document aims to guide the development team. The document establishes a clear framework for collaboration among team members and stakeholders, providing a shared understanding of the project's scope and constraints. It also serves as a reference point for future phases of the project, from implementation to testing and eventual deployment.
