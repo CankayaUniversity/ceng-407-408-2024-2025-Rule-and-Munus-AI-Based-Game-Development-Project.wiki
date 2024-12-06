@@ -658,8 +658,8 @@ Figure 1: Use case diagram.
 | Secondary Actor | System |
 | Description | The player views a list of contributors from the Credits menu. |
 | Pre-Condition | The player is on the main menu screen. |
-| Main Flow | * The player selects the "Credits" button.<br> * The system displays the list of contributors with names and roles.<br> * The player can scroll through the list or return to the main menu.<br> * The player views the contributors or exits to the main menu. |
-| Post-Condition | The graphical settings are updated. |
+| Main Flow | * The player selects the "Credits" button.<br> * The system displays the list of contributors with names and roles.<br> * The player can scroll through the list or return to the main menu. |
+| Post-Condition | The player views the contributors or exits to the main menu. |
 | Alternative Flow | - |
 | Special Requirements | Real-time preview of graphical changes. |
 | Related Use Cases | UC-26 |
