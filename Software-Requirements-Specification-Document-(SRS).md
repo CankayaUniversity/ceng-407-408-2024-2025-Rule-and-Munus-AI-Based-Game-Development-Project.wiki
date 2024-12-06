@@ -281,6 +281,7 @@ Figure 1: Use case diagram.
 | Post-Condition | * The character attributes are updated based on the allocation. |
 | Alternative Flow | The player resets the allocation and redistributes points. |
 | Special Requirements | Real-time feedback and visual updates for attribute allocation. |.| Related Use Cases | UC-02, UC-05 |
+| Related Use Cases | UC-01, UC-05 |
 
 **Continue Use Case Description**
 | Elements | Details |
@@ -294,7 +295,7 @@ Figure 1: Use case diagram.
 | Post-Condition | * Gameplay resumes from the saved state. |
 | Alternative Flow | If no saved game exists, the system notifies the player. |
 | Special Requirements | Quick and smooth game loading. |
-| Related Use Cases | UC-01, UC-05 |
+| Related Use Cases | UC-02, UC-05 |
 
 **In-Game Actions Use Case Description**
 | Elements | Details |
