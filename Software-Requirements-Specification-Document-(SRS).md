@@ -662,7 +662,7 @@ Figure 1: Use case diagram.
 | Post-Condition | The graphical settings are updated. |
 | Alternative Flow | - |
 | Special Requirements | Real-time preview of graphical changes. |
-| Related Use Cases | UC-27, UC-28 |
+| Related Use Cases | UC-26 |
 
 # 5. Planning
 ## 5.1 Team Structure
