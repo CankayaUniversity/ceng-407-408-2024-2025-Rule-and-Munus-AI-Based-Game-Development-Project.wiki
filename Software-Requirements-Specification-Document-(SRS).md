@@ -543,10 +543,6 @@ Figure 1: Use case diagram.
 | Description | In turn-based combat, the player (or AI) can attack an enemy using an equipped weapon. This action deals damage to the enemy and affects the course of the battle. |
 | Pre-Condition | The player (or AI) has equipped a weapon for the attack. |
 | Main Flow | * The player (or AI) selects the "attack" option to use the weapon.<br> * The system calculates the damage based on the player's (or AI's) attack power and the enemy's defense.<br> * The attack is applied to the enemy, and the damage is displayed. |
-
-**Post-Conditions**
-| Elements | Details |
-| --- | --- |
 | Post-Conditions | The enemy reacts to the damage received. |
 | Alternative Flow | If the player's (or AI's) weapon is damaged or there is not enough power to attack (e.g., low durability or lack of skill), the player cannot attack. In this case, the player must choose another action, such as defense or using a skill. |
 | Special Requirements | * Attack success percentage should be proportional to the player's (or AI's) attack power and the enemy's defense value.<br> * Attack animations and effects should be customizable according to the attack type (e.g., sword attack, arrow shooting).<br> * Sound and visual effects should align with the attack type. |
