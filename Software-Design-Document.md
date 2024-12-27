@@ -213,17 +213,17 @@ In combat, the AI reacts to the player’s strategies, adjusting its actions to 
 ## 7.7 War Phase
 ![image](https://github.com/user-attachments/assets/1cdff4e6-9fac-4231-b273-19845b3bdda3)
 
-## 7.8 Combat (Interrupted Gathering)
+## 7.8 War Phase (Gathering)
+![image](https://github.com/user-attachments/assets/adca13b1-57da-462a-bf2c-72cfc6403178)
+
+## 7.9 Combat (Interrupted Gathering)
 ![image](https://github.com/user-attachments/assets/ee5e6fc8-20a4-4747-a74c-24bfe26b46be)
 
-## 7.08 Coliseum
+## 7.10 Coliseum
 ![image](https://github.com/user-attachments/assets/b272ded6-c8bc-42bc-b953-4b48a64e9bba)
 
-## 7.10 Combat (Coliseum)
+## 7.11 Combat (Coliseum)
 ![image](https://github.com/user-attachments/assets/c51a1d61-cb71-42a3-a039-0bc1d4a75f29)
-
-## 7.11 War Phase
-
 
 # Reference
 [1] https://www.geeksforgeeks.org/component-based-architecture-system-design/
