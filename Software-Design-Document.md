@@ -186,9 +186,39 @@ The AI influences the game by controlling gladiators and bosses, especially in t
 In combat, the AI reacts to the player’s strategies, adjusting its actions to create a challenging experience. The AI also develops its own resources, making each encounter more difficult as it learns from the player's actions. The "King of the Gladiators" represents the ultimate challenge, with the AI becoming more formidable as the game advances.
 
 ## 6.3 Class Diagram
-![WhatsApp Image 2024-12-27 at 15 38 43_0c529bc4](https://github.com/user-attachments/assets/5a0581c3-5bd1-43c0-8cbc-dd94e876fcd6)
+![WhatsApp Image 2024-12-27 at 21 17 02_c4e83a0a](https://github.com/user-attachments/assets/3c44d014-25a5-4e1b-af34-30ac1a1d9fac)
 
 ## 6.4 Activity Diagrams
 
-# References
+# 7. User Interface Design (UI)
+## 7.1 Main Menu
+![image](https://github.com/user-attachments/assets/e0298d95-7277-4d82-9a4a-92ab4f5e4bc9)
+
+
+## 7.2 Play
+![image](https://github.com/user-attachments/assets/daf12be4-9170-4344-8ea7-962d5d6ddefd)
+
+## 7.3 Credits
+![image](https://github.com/user-attachments/assets/9e670f2c-559d-4dde-b745-0a70873fafd3)
+
+## 7.4 Settings
+![image](https://github.com/user-attachments/assets/80400450-a2d3-4d62-8b5a-2390309b3985)
+
+## 7.5 New Game
+![image](https://github.com/user-attachments/assets/dd7cc0cd-7570-4368-a734-8dee712b3120)
+
+## 7.6 Peace Phase
+![image](https://github.com/user-attachments/assets/604f96b8-07ca-4dd5-966d-2e0b43491b08)
+
+## 7.7 War Phase
+![image](https://github.com/user-attachments/assets/ee5e6fc8-20a4-4747-a74c-24bfe26b46be)
+
+## 7.8 Coliseum
+![image](https://github.com/user-attachments/assets/b272ded6-c8bc-42bc-b953-4b48a64e9bba)
+
+## 7.9 Coliseum (Combat)
+![image](https://github.com/user-attachments/assets/c51a1d61-cb71-42a3-a039-0bc1d4a75f29)
+
+
+# Reference
 [1] https://www.geeksforgeeks.org/component-based-architecture-system-design/
