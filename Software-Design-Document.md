@@ -181,9 +181,14 @@ Resource management challenges players to effectively gather and allocate resour
 * Gathering: Players collect materials by rolling a d20 dice. The roll determines the amount of materials gathered, influenced by a multiplier (e.g., 0.5x, 1x, 2x). This mechanic shapes the quantity and variety of resources players can acquire.
 * Spending: Players use gathered resources to build structures, craft items, or enhance abilities. Effective resource management requires balancing short-term needs with long-term objectives, ensuring sustainable progress in the game.
 
-#### 6.1.1.5. Artificial Intelligence (AI)
+### 6.2.5 Artificial Intelligence (AI)
 The AI influences the game by controlling gladiators and bosses, especially in the Colosseum tournaments. Each stage has gladiators and a boss, with the final boss, "King of the Gladiators," using a dynamic AI that grows stronger as the player progresses. The AI adapts to the player’s tactics, improving its strength and kingdom based on shared actions like gathering and crafting.
 In combat, the AI reacts to the player’s strategies, adjusting its actions to create a challenging experience. The AI also develops its own resources, making each encounter more difficult as it learns from the player's actions. The "King of the Gladiators" represents the ultimate challenge, with the AI becoming more formidable as the game advances.
+
+## 6.3 Class Diagram
+![WhatsApp Image 2024-12-27 at 15 38 43_0c529bc4](https://github.com/user-attachments/assets/5a0581c3-5bd1-43c0-8cbc-dd94e876fcd6)
+
+## 6.4 Activity Diagrams
 
 # References
 [1] https://www.geeksforgeeks.org/component-based-architecture-system-design/
