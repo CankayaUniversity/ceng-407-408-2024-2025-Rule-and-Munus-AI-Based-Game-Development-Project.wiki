@@ -188,7 +188,9 @@ In combat, the AI reacts to the player’s strategies, adjusting its actions to 
 ## 6.3 Class Diagram
 ![WhatsApp Image 2024-12-27 at 21 17 02_c4e83a0a](https://github.com/user-attachments/assets/3c44d014-25a5-4e1b-af34-30ac1a1d9fac)
 
-## 6.4 Activity Diagrams
+## 6.4 Activity Diagram
+![WhatsApp Image 2024-12-27 at 13 47 50_401d4b23](https://github.com/user-attachments/assets/f00fcc91-89b9-4b9c-97a8-d47165283b15)
+
 
 # 7. User Interface Design (UI)
 ## 7.1 Main Menu
