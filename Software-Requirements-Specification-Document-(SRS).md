@@ -43,7 +43,7 @@ By combining resource management, dice mechanics, and adaptive AI, the project a
 
 
 ## 1.6 Overview
-This document is structured to provide a clear understanding of the game, user profiles, system requirements, functional features, user interface designs, and UML models. Starts with an explanation and continues with the overwiew, system requirements, UI designs and use case descriptions.
+This document is structured to provide a clear understanding of the game, user profiles, system requirements, functional features, user interface designs, and UML models. Starts with an explanation and continues with the overview, system requirements, UI designs and use case descriptions.
 
 # 2. Overall Description
 ## 2.1 Product Perspective
