@@ -88,7 +88,7 @@ ________________________________________
 1.	Peace Phase:
 	* Players assume the role of a town’s mayor, focusing on resource management, town-building, and character progression. Actions include constructing and upgrading buildings, crafting and trading items, and allocating stat points to improve their character’s abilities and prepare their character for upcoming challenges.
 2.	War Phase:
-*	* Players explore the world, gather materials, and engage in turn-based combat with encounters ranging from regular enemies to the ultimate AI-driven antagonist, the King of the Gladiators. Players can also compete in gladiatorial tournaments at the Colosseum, climbing ranks to face progressively stronger foes.
+	* Players explore the world, gather materials, and engage in turn-based combat with encounters ranging from regular enemies to the ultimate AI-driven antagonist, the King of the Gladiators. Players can also compete in gladiatorial tournaments at the Colosseum, climbing ranks to face progressively stronger foes.
 
 These phases are interconnected, with the outcomes of one directly impacting the other. This cyclical structure encourages strategic planning and adaptability.
 
@@ -154,3 +154,36 @@ ________________________________________
 * In the War Phase, players venture into the world, gather materials, and face turn-based combat scenarios influenced by dice mechanics.
 * Participation in gladiatorial tournaments provides high-risk, high-reward opportunities to advance the story and character progression.
 This dynamic gameplay loop, supported by adaptive AI and procedural elements, ensures a challenging and engaging experience for players.
+
+# 6. Software Design
+## 6.1 Component-Based Architecture
+This architecture in system design refers to a methodology where software is built by assembling pre-defined, reusable components. Each component encapsulates a specific piece of functionality or behavior, with well-defined interfaces that govern how components interact with each other. This approach promotes modularity, flexibility, and reusability in software development. [[1]](#References)
+
+The reason we chose this architecture is to ensure that the system is modular, flexible, and sustainable. Component-Based Architecture allows components to be developed and tested independently. This enables each component to be designed more efficiently by focusing on its specific functionality. Additionally, the reusability of components speeds up the development process and reduces maintenance costs. In the long run, this approach will make system maintenance and expansion easier and more efficient.
+
+## 6.2 Decomposition
+### 6.2.1 Building Construction
+Building construction is an important gameplay mechanism that allows players to unlock new features and functions in the game world. This includes gaining access to interactions with relevant NPCs, such as shops, training areas, or quest-giving characters. Buildings also serve as symbols of the player's progress and strategic decisions. For example, constructing a forge allows for weapon crafting, offering the player new strategic options.
+### 6.2.2 Character Attributes
+Character attributes define the core abilities of each player character and have a significant impact on gameplay. These attributes include:
+* **Class:** Determines the character's role and shapes their abilities and playstyle (e.g., Warrior, Mage, Archer).
+* **Race:** Offers diversity and provides special bonuses (e.g., Elves gain agility bonuses, Dwarves are more efficient at mining).
+* **Attribute:** Strength, Intelligence, Constitution, Dexterity, Charisma, and Luck are attributes that affect a character's success in combat and other actions. Strength increases melee damage, Intelligence boosts mana points and the power of skills, Constitution affects maximum health points, Dexterity reduces damage taken during defense, Charisma provides an advantage in negotiations and influences the buying and selling value of items, and Luck improves attack accuracy and the amount of materials gathered.
+#### 6.2.3 Combat Actions
+Combat actions represent the mechanics of battle and encounters within the game. The core actions include:
+* **Attack:** The character initiates an attack, supported by their stats and the weapon used.
+* **Defense:** This involves using shields, dodging, or reducing incoming damage through counterattacks.
+* **Movement:** Tactical positioning, such as surrounding the enemy or retreating.
+* **Use Skill:** Using special abilities such as magic, buffs, or control effects, typically consuming resources like mana or energy.
+* **End Turn:** After using available stamina, the turn ends, and any unused stamina will be carried over to the next round, but will not exceed the maximum limit.
+### 6.2.4 Resource Management
+Resource management challenges players to effectively gather and allocate resources. The core elements of this system include:
+* Gathering: Players collect materials by rolling a d20 dice. The roll determines the amount of materials gathered, influenced by a multiplier (e.g., 0.5x, 1x, 2x). This mechanic shapes the quantity and variety of resources players can acquire.
+* Spending: Players use gathered resources to build structures, craft items, or enhance abilities. Effective resource management requires balancing short-term needs with long-term objectives, ensuring sustainable progress in the game.
+
+#### 6.1.1.5. Artificial Intelligence (AI)
+The AI influences the game by controlling gladiators and bosses, especially in the Colosseum tournaments. Each stage has gladiators and a boss, with the final boss, "King of the Gladiators," using a dynamic AI that grows stronger as the player progresses. The AI adapts to the player’s tactics, improving its strength and kingdom based on shared actions like gathering and crafting.
+In combat, the AI reacts to the player’s strategies, adjusting its actions to create a challenging experience. The AI also develops its own resources, making each encounter more difficult as it learns from the player's actions. The "King of the Gladiators" represents the ultimate challenge, with the AI becoming more formidable as the game advances.
+
+# References
+[1] https://www.geeksforgeeks.org/component-based-architecture-system-design/
