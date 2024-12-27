@@ -211,13 +211,18 @@ In combat, the AI reacts to the player’s strategies, adjusting its actions to 
 ![image](https://github.com/user-attachments/assets/604f96b8-07ca-4dd5-966d-2e0b43491b08)
 
 ## 7.7 War Phase
+![image](https://github.com/user-attachments/assets/1cdff4e6-9fac-4231-b273-19845b3bdda3)
+
+## 7.8 Combat (Interrupted Gathering)
 ![image](https://github.com/user-attachments/assets/ee5e6fc8-20a4-4747-a74c-24bfe26b46be)
 
-## 7.8 Coliseum
+## 7.08 Coliseum
 ![image](https://github.com/user-attachments/assets/b272ded6-c8bc-42bc-b953-4b48a64e9bba)
 
-## 7.9 Coliseum (Combat)
+## 7.10 Combat (Coliseum)
 ![image](https://github.com/user-attachments/assets/c51a1d61-cb71-42a3-a039-0bc1d4a75f29)
+
+## 7.11 War Phase
 
 
 # Reference
