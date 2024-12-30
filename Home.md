@@ -7,10 +7,10 @@ Rule and Munus is a single-player, turn-based strategy game blending tactical RP
 ![WorkPlan](https://github.com/user-attachments/assets/41e20369-a41c-489b-bb6e-ddaad8f9cf0f)
 
 # Documents
-[Literature Review](https://github.com/CankayaUniversity/ceng-407-408-2024-2025-Rule-and-Munus-AI-Based-Game-Development-Project/wiki/Literature-Review-(LR))
-[Project Website](https://github.com/CankayaUniversity/ceng-407-408-2024-2025-Rule-and-Munus-AI-Based-Game-Development-Project/wiki/Project-Web-Site)
-[Software Requirements Specification (SRS)](https://github.com/CankayaUniversity/ceng-407-408-2024-2025-Rule-and-Munus-AI-Based-Game-Development-Project/wiki/Software-Requirements-Specification-Document-(SRS))
-[Software Design Document (SDD)](https://github.com/CankayaUniversity/ceng-407-408-2024-2025-Rule-and-Munus-AI-Based-Game-Development-Project/wiki/Software-Design-Document)
+* [Literature Review](https://github.com/CankayaUniversity/ceng-407-408-2024-2025-Rule-and-Munus-AI-Based-Game-Development-Project/wiki/Literature-Review-(LR))
+* [Project Website](https://github.com/CankayaUniversity/ceng-407-408-2024-2025-Rule-and-Munus-AI-Based-Game-Development-Project/wiki/Project-Web-Site)
+* [Software Requirements Specification (SRS)](https://github.com/CankayaUniversity/ceng-407-408-2024-2025-Rule-and-Munus-AI-Based-Game-Development-Project/wiki/Software-Requirements-Specification-Document-(SRS))
+* [Software Design Document (SDD)](https://github.com/CankayaUniversity/ceng-407-408-2024-2025-Rule-and-Munus-AI-Based-Game-Development-Project/wiki/Software-Design-Document)
 
 # Team Members
 |      Name 	     | Student Number |      Github     |
