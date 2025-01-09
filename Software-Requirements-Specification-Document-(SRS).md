@@ -652,7 +652,7 @@ Figure 1: Use case diagram.
 | Main Flow | * The player presses the "Credits" button.<br>* The system presents a list of contributors, including their name and role.<br>* The player can scroll through the list or return to the main menu.<br>
 | Post Condition | Player either viewed the contributors or navigated to the main menu.
 | Alternative Flow | - |
-Special Requirements List of contributors: The list of contributors must be provided in a neat and readable manner.
+|Special Requirements |List of contributors: The list of contributors must be provided in a neat and readable manner.|
 | Related Use Cases | UC-26 |
 
 # 5. Planning
