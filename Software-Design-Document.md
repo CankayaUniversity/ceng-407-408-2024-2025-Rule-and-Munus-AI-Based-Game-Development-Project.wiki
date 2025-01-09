@@ -1,16 +1,14 @@
 # Software Design Document for Rule and Munus
 # 1. Introduction
 ## 1.2 Purpose of this Document
-This document serves as a bridge between the conceptual overview provided in the Game Design Document (GDD) and the technical specifics required for software development. While the GDD outlines the narrative, gameplay mechanics, and artistic vision of "Rule and Munus," this document complements it by explaining the technical architecture, algorithms, and implementation strategies necessary to develop the game.
-We can divide the purpose of the document as follow:
-1. **Guide Development:** Provide a structured framework for developers, enabling the transition from design concepts to functional implementation.
-1. **Ensure Consistency:** Ensure alignment between the game’s vision and the technical execution by defining specifications and technical solutions.
-
-By combining the creative aspects of the GDD with the technical roadmap of the SDD, this document ensures that aspects of "Rule and Munus" adheres to its game design, gameplay, and technical design.
+This document is a bridge between the Game Design Document (GDD) and Software Design Document (SRS). While the GDD outlines the conceptual overview such as gameplay mechanics, story, and artistic vision of "Rule and Munus," this document combine it with explaining the technical specifics like architecture, algorithms, and implementation strategies necessary to develop the game.
+We can divide the purpose of the document as follows:
+1. **Guiding:** Providing a framework for developers, enabling the transition from design to implementation.
+1. **Ensure Consistency:** Ensures arrangement between the concept of the game and the technical application by defining specifications.
 
 ## 1.3 Scope of the Project
-"Rule and Munus" is a turn-based strategy game blending elements of tactical RPGs and roguelikes, set in an fluent, isometric 2D world. The gameplay revolves around two core phases: “Peace Phase” and “War Phase”.
-Highlight of the game is the adaptive AI system controlling the King of the Gladiators. This AI evolves in parallel with the player, analyzing their strategies and growing in strength to provide a continuously challenging experience. Dice-based mechanics add an element of chance, influencing everything from crafting outcomes to combat scenarios. The project aims to offer a rich, replayable experience that combines strategic depth, engaging, and dynamic gameplay.
+"Rule and Munus" is a turn-based strategy game set in an isometric 2D world. It blends elements of tactical RPGs and roguelikes. The gameplay revolves around two phases: “Peace Phase” and “War Phase.”
+The standout feature of the game is the adaptive AI system controlling the King of the Gladiators. This AI evolves in parallel with the player, analyzes their strategies, and grows in strength to provide a continuous and challenging experience. We preferred the dice-based mechanics to add an element of chance that influences most of the features from crafting outcomes to combat scenarios. The project aims to offer a replayable experience that combines strategic depth and dynamic gameplay.
 
 # 2. Team Information
 * **Doç. Dr. Gül TOKDEMİR** - Advisor
@@ -39,23 +37,23 @@ Highlight of the game is the adaptive AI system controlling the King of the Glad
 
 # 4. Scope of the Project
 ## 4.1 Inspirations
-"Rule and Munus" draws inspiration from several notable games, integrating their best features to create a unique and engaging experience:
+"Rule and Munus" get inspired by several games, integrating their notable features to create a unique experience:
 1.	**Swords and Sandals:**
 	* **Features adapted:** Gladiatorial combat and character progression mechanics.
-	* **Implementation:** Incorporation of gladiatorial tournaments and a dynamic progression system.
+	* **Implementation:** Participating in the gladiatorial tournaments under the name of "Munus" and a level-based progression system.
 2.	**Loop Hero:**
 	**Features adapted:** Town-building and resource management elements.
 	* **Implementation:** Players can construct and upgrade buildings, manage resources, and craft items.
 3.	**Dungeons and Dragons:**
 	* **Features adapted:** Dice mechanics and fantastic themes.
-	* **Implementation:** Dice rolls influence combat, crafting, and resource gathering, adding randomness and depth. Fantastic themes such as character attributes, classes, races and skills.
+	* **Implementation:** Dice rolls influence combat, crafting, and resource gathering, adding randomness. Fantastic themes such as character attributes, classes, races and skills.
 4.	**Divinity 2: Original Sin:**
 	* **Features adapted:** AI opponents and turn, and action point-based combats.
-	* **Implementation:** Decisions of AI opponents of Divinity are strategic, and situation based that’s what we wanted from our AI “King of the Gladiators”. Combat scene has its own turn mechanic and opponents of both sides will take actions based on their stamina like action point.
+	* **Implementation:** The Decision of the AI opponent of Divinity is strategic, and situation-based that’s what we wanted from “King of the Gladiators”. The combat scene has its own turn mechanic and opponents of both sides will take actions based on their stamina like action points.
 5.	**Sid Meier's Civilization VI:**
 	* **Features adapter:** Turn-based strategy.
-	* **Implementation:** Peace and War Phases are our main turns that player will take actions depending on the current phase. 
-These inspirations provide the foundation for "Rule and Munus" while allowing the team to innovate on established mechanics.
+	* **Implementation:** Peace and War Phases are our main turns the player will take actions depending on the current phase. 
+These inspirations provide the basis for the game while allowing us to innovate on the mechanics.
 
 ## 4.2 Theme/Genre/Concept
 * **Theme:**
@@ -63,15 +61,15 @@ These inspirations provide the foundation for "Rule and Munus" while allowing th
 * **Genre(s):**
 	* Turn-based strategy, tactical RPG, and roguelike.
 * **Concept:**
-	*Combining strategic decision-making in town-building and resource management with engaging turn-based combat and a dynamically evolving AI opponent. The game emphasizes replayability through its procedural generation and dice-based mechanics.
+	*The game emphasizes replayability through dynamic gameplay and dice-based mechanics by combining strategic decision-making and resource management with turn-based combat and a dynamically evolving AI opponent.
 
 ## 4.3 Targeted Platforms and Audience
 * **Platforms:**
 	* PC (primary development focus), with potential for console support in the future.
 * **Audience:**
 	* Lovers of tactical RPGs, turn-based strategy games, and roguelikes.
-	* Players who enjoy fantasy themes and strategic gameplay.
-	* Steam users that are seeking innovative single-player experiences.
+	* Players who enjoy fantastic characters and strategic gameplay.
+	* Steam users who are seeking innovative single-player experiences.
 
 ## 4.4 Monetization Model
 "Rule and Munus" will adopt a straightforward monetization model:
@@ -80,43 +78,43 @@ These inspirations provide the foundation for "Rule and Munus" while allowing th
 * No microtransactions or additional purchases will be required, ensuring a fair and complete experience for all players.
 # 5. Game Design
 ## 5.1 Story
- Depending on the main story, the player’s character is exiled from the Kingdom of Gladiators by the King and takes refuge in a town and is elected Mayor as the time passed. Players create a character based on his/her preferences (class, race, name etc.) and the game starts in this small town that can be named in the beginning, at Peace Phase with some initial items and materials. Main questline is defeating all opponents at the coliseum, climbing stages till facing with the “King of the Gladiators” and defeating him to overcome exile.
+ Depending on the main story, the player’s character is exiled from the Kingdom of Gladiators by the King, takes refuge in a town, and is elected Mayor as time passes. Players create a character based on his/her preferences (class, race, name, etc.) and the game starts in this small town that can be named in the beginning, at Peace Phase with some initial items and materials. The main questline is defeating all opponents at the coliseum, climbing stages till facing the “King of the Gladiators” and beating him to overcome exile.
 
 ________________________________________
 ## 5.2 Game Structure
-"Rule and Munus" is structured around two primary gameplay phases:
+"Rule and Munus" is structured around two phases:
 1.	Peace Phase:
-	* Players assume the role of a town’s mayor, focusing on resource management, town-building, and character progression. Actions include constructing and upgrading buildings, crafting and trading items, and allocating stat points to improve their character’s abilities and prepare their character for upcoming challenges.
+	* Players rule the town, focusing on resource management, town-building, and character progression. Actions include constructing and upgrading buildings, crafting and trading items, and allocating stat points to improve their character’s abilities and prepare their character for upcoming challenges.
 2.	War Phase:
-	* Players explore the world, gather materials, and engage in turn-based combat with encounters ranging from regular enemies to the ultimate AI-driven antagonist, the King of the Gladiators. Players can also compete in gladiatorial tournaments at the Colosseum, climbing ranks to face progressively stronger foes.
+	* Players gather materials and engage in turn-based combat with encounters ranging from regular enemies to the AI-driven opponent, the King of the Gladiators. Players can also compete in gladiatorial tournaments at the Colosseum, climbing ranks to face progressively stronger foes.
 
-These phases are interconnected, with the outcomes of one directly impacting the other. This cyclical structure encourages strategic planning and adaptability.
+These phases are linked, with the outcomes of one directly affecting the other. This cyclical structure encourages strategic planning.
 
 ## 5.3 Character
 ### 5.3.1 Player Definitions: 
-Player is the controller of the main character of the story. It has the following properties:
+The player is the controller of the main character of the story. It has the following properties:
 * **Inventory**
 * **Stats**
 * **Attributes**
 * **Actions**
-Basically, player is the mayor, gatherer, fighter and strategist.
+Basically, the player is the mayor, gatherer, fighter, and strategist.
 
 ### 5.3.2 Player Properties 
 **Inventory:**
-* Helmet, Chest plate, Leggings, Ring, Necklace, Scrolls, Firsthand and Secondhand weapon are the equipment slots.
-* Every slot is a tag. Tagged items are stored in the inventory by default. Player must equip the items.
+* Helmet, Chest plate, Leggings, Ring, Necklace, Scrolls, Firsthand and Secondhand weapons are the equipment slots.
+* Every slot is a tag. Tagged items are stored in the inventory by default. The player must equip the items.
 * Materials are stored in the inventory by default just for inspection.
 
 **Stats:**
-* **Strength:** Increases the damage of hitting with equipped item.
-* **Intelligent:** Increases the max amount of Mana Points and damage of Skills.
-* **Constitution:** Increases the max number of Health Points.
+* **Strength:** Increases the damage of hitting with the equipped item.
+* **Intelligent:** Increases the maximum amount of Mana Points and damage of Skills.
+* **Constitution:** Increases the maximum number of Health Points.
 * **Dexterity:** Increases the amount of neglected damage while defending.
 * **Charisma:** Decreases the value of buying an item and increases the value of selling an item on the market.
-* **Luck:** Increases the chance of hitting, amount of gathered materials, chance of looting high-quality items, chance of crafting high quality items.
+* **Luck:** Increases the chance of hitting, looting high-quality items, crafting high-quality items, and the amount of gathered materials.
 **Attributes:**
-* **Health** depends on the Constitution. It can be regenerated by skills. Remaining health will be transferred to next turn at War Phase. Player can refill it by ending the War Phase.
-* **Mana** depends on the Intelligent. Remaining mana will be transferred to next turn at War Phase. Player can refill it by ending the War Phase
+* **Health** depends on the Constitution. It can be regenerated by skills. The remaining health will be transferred to the next turn at War Phase. The player can refill it by ending the War Phase.
+* **Mana** depends on the Intelligent. The remaining mana will be transferred to the next turn at War Phase. The player can refill it by ending the War Phase
 * **Stamina** is constant at 80. Starts with 60 points at the beginning of combat. Unspent stamina will be added on the next turn but will not exceed 80.
 ________________________________________
 ## 5.4 Actions
@@ -128,32 +126,32 @@ ________________________________________
 	* Sell and buy items at the market.
 	* Allocate stat points to improve character attributes.
 * Combat Actions:
-	* Attack using equipped weapons.
+	* Attack by equipped weapons.
 	* Defend to reduce incoming damage.
-	* Use skills powered by mana or scrolls.
-	* Move strategically within the combat grid.
+	* Use skills by consuming mana or scrolls.
+	* Move within the combat grid.
 	* End turn after using available stamina.
 * Resource Gathering:
-	* Roll dice to determine material collection outcomes or trigger encounters.
+	* Roll dice to determine gathering outcomes or trigger encounters.
 	* Attempt to flee or engage in combat if encounters occur.
 * Dice Rolls:
 	* Use d20 rolls for material gathering and combat escape attempts.
 	* Use d100 rolls to determine the quality of crafted items.
-These actions combine strategic decision-making with randomness, enhancing replayability and engagement of the game.
+These actions combine strategic decision-making with randomness, enhancing the replayability of the game.
 ________________________________________
 ## 5.5 Objective
-The primary objectives for players in "Rule and Munus" are:
+The primary objectives for players are:
 * **Win Condition:**
-	* Defeat the King of the Gladiators, the AI-driven antagonist, in the final Colosseum battle.
+	* Defeat the King of the Gladiators, in the final Colosseum battle.
 * **Lose Condition:**
-	* Although there is no permanent game-over state, players face setbacks such as losing resources and progress if defeated in combat. These setbacks challenge players to refine their strategies and try again.
+	* Although there is no permanent game-over state, players face setbacks such as losing resources and progress if defeated in combat. These setbacks challenge players to rebuild their strategies and try again.
 ________________________________________
 ## 5.6 Gameplay
 "Rule and Munus" offers a cyclical gameplay loop blending strategic planning and tactical execution:
-* During the Peace Phase, players develop their town, enhance their character, and prepare resources for upcoming challenges.
-* In the War Phase, players venture into the world, gather materials, and face turn-based combat scenarios influenced by dice mechanics.
+* During the Peace Phase, the player develops their town, manages resources, and improves their character for upcoming challenges.
+* In the War Phase, the player gathers materials and faces turn-based combat scenarios.
 * Participation in gladiatorial tournaments provides high-risk, high-reward opportunities to advance the story and character progression.
-This dynamic gameplay loop, supported by adaptive AI and procedural elements, ensures a challenging and engaging experience for players.
+This dynamic gameplay loop, supported by adaptive AI ensures a challenging experience for the player.
 
 # 6. Software Design
 ## 6.1 Component-Based Architecture
@@ -163,27 +161,27 @@ The reason we chose this architecture is to ensure that the system is modular, f
 
 ## 6.2 Decomposition
 ### 6.2.1 Building Construction
-Building construction is an important gameplay mechanism that allows players to unlock new features and functions in the game world. This includes gaining access to interactions with relevant NPCs, such as shops, training areas, or quest-giving characters. Buildings also serve as symbols of the player's progress and strategic decisions. For example, constructing a forge allows for weapon crafting, offering the player new strategic options.
+Building construction is an important gameplay mechanism that allows players to unlock new features and functions. This includes gaining access to interactions with related NPCs, such as shops, blacksmiths, or quest-giving characters. Buildings also serve as symbols of the player's progress. For example, constructing a forge allows for weapon crafting, offering the player new strategic options.
 ### 6.2.2 Character Attributes
-Character attributes define the core abilities of each player character and have a significant impact on gameplay. These attributes include:
-* **Class:** Determines the character's role and shapes their abilities and playstyle (e.g., Warrior, Mage, Archer).
-* **Race:** Offers diversity and provides special bonuses (e.g., Elves gain agility bonuses, Dwarves are more efficient at mining).
-* **Attribute:** Strength, Intelligence, Constitution, Dexterity, Charisma, and Luck are attributes that affect a character's success in combat and other actions. Strength increases melee damage, Intelligence boosts mana points and the power of skills, Constitution affects maximum health points, Dexterity reduces damage taken during defense, Charisma provides an advantage in negotiations and influences the buying and selling value of items, and Luck improves attack accuracy and the amount of materials gathered.
+Character attributes define the core abilities of the player character and have a significant impact on gameplay. These attributes include:
+* **Class:** Shapes character's abilities and defines a playstyle (e.g., Warrior, Mage, Archer).
+* **Race:** Offers diversity and provides special bonuses (e.g., Elves gain bonus Dexterity, Humans gain bonus Wisdom).
+* **Attribute:** Strength, Intelligence, Constitution, Dexterity, Charisma, and Luck are attributes that affect a character's actions. Strength increases melee damage, Intelligence boosts mana points and the power of skills, Constitution affects maximum health points, Dexterity reduces chance of damage taken, Charisma influences the buying and selling value of items, and Luck improves attack accuracy and the amount of materials gathered.
 #### 6.2.3 Combat Actions
-Combat actions represent the mechanics of battle and encounters within the game. The core actions include:
+Combat actions are the mechanics of battle. The core actions include:
 * **Attack:** The character initiates an attack, supported by their stats and the weapon used.
 * **Defense:** This involves using shields, dodging, or reducing incoming damage through counterattacks.
-* **Movement:** Tactical positioning, such as surrounding the enemy or retreating.
+* **Movement:** Getting close to the enemy or retreating.
 * **Use Skill:** Using special abilities such as magic, buffs, or control effects, typically consuming resources like mana or energy.
 * **End Turn:** After using available stamina, the turn ends, and any unused stamina will be carried over to the next round, but will not exceed the maximum limit.
 ### 6.2.4 Resource Management
 Resource management challenges players to effectively gather and allocate resources. The core elements of this system include:
 * Gathering: Players collect materials by rolling a d20 dice. The roll determines the amount of materials gathered, influenced by a multiplier (e.g., 0.5x, 1x, 2x). This mechanic shapes the quantity and variety of resources players can acquire.
-* Spending: Players use gathered resources to build structures, craft items, or enhance abilities. Effective resource management requires balancing short-term needs with long-term objectives, ensuring sustainable progress in the game.
+* Spending: Players use gathered resources to build structures and craft items. Effective resource management requires balancing short-term needs with long-term objectives.
 
 ### 6.2.5 Artificial Intelligence (AI)
-The AI influences the game by controlling gladiators and bosses, especially in the Colosseum tournaments. Each stage has gladiators and a boss, with the final boss, "King of the Gladiators," using a dynamic AI that grows stronger as the player progresses. The AI adapts to the player’s tactics, improving its strength and kingdom based on shared actions like gathering and crafting.
-In combat, the AI reacts to the player’s strategies, adjusting its actions to create a challenging experience. The AI also develops its own resources, making each encounter more difficult as it learns from the player's actions. The "King of the Gladiators" represents the ultimate challenge, with the AI becoming more formidable as the game advances.
+The AI influences the game by controlling gladiators and encounters, especially in the Colosseum tournaments. Each stage has gladiators and a boss, with the final boss, "King of the Gladiators," using a dynamic AI that grows stronger as the player progresses. The AI adapts to the player’s tactics, improving its strength and kingdom based on shared actions like gathering and crafting.
+In combat, the AI reacts to the player’s strategies, adjusting its actions to create a challenging experience. The "King of the Gladiators" represents the final challenge, with the AI becoming more tough as the game advances.
 
 ## 6.3 Class Diagram
 ![WhatsApp Image 2024-12-27 at 21 17 02_c4e83a0a](https://github.com/user-attachments/assets/3c44d014-25a5-4e1b-af34-30ac1a1d9fac)
