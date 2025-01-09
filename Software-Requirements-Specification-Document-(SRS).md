@@ -125,49 +125,47 @@ Key Features and Functions of Rule and Munus:
 # 3. Specific Requirements
 ## 3.1 External Interface Requirements
 **Input:**
-* Player inputs using mouse and keyboard for selecting actions, managing inventory, and interacting with game menus.
-* Dice roll mechanics triggered via player commands, with visual feedback displayed on the screen.
+* Player input via mouse and keyboard to select actions, manage inventory, and interact with in-game menus.
+* Dice rolling mechanism triggered by player input; the result of the roll is displayed on screen. Output:
 **Output:**
-* Visual representation of the town, character, and combat scenarios in an isometric view.
-* Turn-based feedback on dice rolls, actions, and AI decisions.
-* Notification system displaying resource changes, loot collected, and combat outcomes.
+* Isometric representation of town, character and battle.
+* Step-by-step representation of dice rolls, actions taken, and AI decisions.
+* Notification system for resource gain/loss, loot and battle results. 
 **Behavior:**
-* Seamless transition between Peace and War Phases based on player actions.
-* AI dynamically adapting to player strategies in combat and town development.
-* Consistent feedback for player decisions, ensuring clarity and engagement.
+* Smooth transitions between Peace and War Phases based on player actions.
+* Artificial intelligence will dynamically adapt to players' strategies in battle and city development.
+* Player decisions are kept clear and consistently fed back.
 
 ## 3.2 Functional Requirements
 ### 3.2.1 Peace and War Phase
-The game progresses through the Peace and War Phases, each offering distinct gameplay experiences. During the Peace Phase, players manage their town, organize their inventory, check materials, and construct new buildings. For example, building the Blacksmith opens up the option to craft items, and players can also spend stat points as they level up to enhance their character’s attributes. The War Phase shifts the focus to action, where players can gather materials, engage in combat, or participate in gladiator tournaments. The transition between these phases ensures a balance between strategic preparation and active gameplay, allowing players to refine their strategies in the Peace Phase before diving into the challenges of the War Phase.
+The flow of the game is divided into the Peace and War Phases, each with a different way of gameplay. During the Peace Phase, the player will manage the town, arrange his inventory, review the materials, and build new constructions. For instance, the Blacksmith allows for the creation of items, and generally, at each leveling up, stat points can be spent on improving one's character attributes. This War Phase is action-packed; players can gather material, fight, or take part in the gladiator tournament. In these phases, the transition from one phase to the next maintains a balance between a strategic preparatory phase and an active gameplay phase. It lets players fine-tune their strategy in the Peace Phase, followed by taking to the actual War Phase.
 ### 3.2.2 Town Management
-Players can build and upgrade buildings throughout the game. Initially, basic buildings such as the Market are constructed to facilitate trade and basic operations. As buildings are upgraded, more advanced features become available. For example, upgrading the Blacksmith and Wizard buildings allows the player to craft higher-quality items, increasing the chances of obtaining rare or powerful gear. Upgraded buildings also enhance the materials that can be gathered and the types of actions that can be performed, enabling more efficient and powerful progression in the game. Thus, as buildings level up, players gain access to higher-quality items and resources, providing them with stronger advantages in their journey.
+The player builds and upgrades various buildings throughout the game. Simple buildings like the Market are first constructed, enabling the player to trade and perform simple upkeep. While upgrading buildings, new features are gradually made available. The Blacksmith and Wizard buildings can be upgraded for a higher-tier item craft to have more rare or powerful gear, for instance. Similarly, with the upgrading of buildings, gathering materials becomes much better and diverse in their type, so actions can also be performed accordingly to make better, strong progress in the game. This, therefore, means that with each building upgraded, qualities of items and resources become available to the players for even better benefits in their quest.
 ### 3.2.3 NPC Interactions
-Players, through the process of building and upgrading structures in their town, gain the opportunity to interact with NPCs for trade and crafting. The marketplace is already established, allowing players to trade basic items and materials from the start. As the town develops and buildings are upgraded, new NPCs emerge, offering more valuable and powerful items for sale. These interactions provide players with the opportunity to gather resources.
-Similarly, crafting NPCs like the Blacksmith allow players to create new items from the materials they gather. While the crafting process initially focuses on simple items, upgrading town buildings unlocks the ability to craft more advanced and powerful items. The quality of crafted items is determined by a d100 roll, which increases the chances of creating rare, powerful items. NPCs guide players with crafting recipes and required materials.
-Building and upgrading structures empowers players to take a stronger role in managing the town. Interacting with NPCs enables trade, crafting, and strategic decision-making. This process provides players with opportunities to strengthen themselves and generate resources.
+Through the process of building and upgrading buildings in their town, the player unlocks the ability to interact with NPCs to trade and craft items. The market already exists and enables the trade of basic items and materials from the very beginning. As the town develops and buildings are upgraded, new NPCs appear that sell more valuable and powerful items. In this way, the player can collect resources from these interactions. Similarly, crafting NPCs like the Blacksmith allows players to create new items using the materials they collect.. The manufacturing of items starts with rather simple ones, but, as with the rest of the game content, upgrading town buildings unlocks the possibility to craft more advanced and powerful items. Quality depends on a d100 roll, which increases the possibility of getting rare and powerful items. NPCs guide players on crafting recipes and required materials. Building and upgrading the structures gives power to players to take a stronger management role in the town, where interacting with the NPCs enables trade, crafting, and making strategic decisions-a process where players get an opportunity to strengthen themselves and generate resources.
 ### 3.2.4 Character Attribute Points
-Character attribute points directly influence success and performance in combat and other game aspects. Strength increases the damage dealt with equipped items and is essential for all actions that require physical power. Intelligence boosts the character's maximum mana and enhances the effectiveness of spells, making magic abilities more potent. Constitution increases the character's health points, improving survival chances. Dexterity reduces the damage taken while defending and enhances mobility, making the character more agile. Charisma plays a crucial role in trading, allowing the player to buy items at lower prices and sell them at a higher value. These attributes can be strategically allocated to fit different playstyles and provide advantages in various challenges throughout the game.
+Character attributes have a direct relation to success and performance in combat, among other aspects of the game. Strength amplifies the damage dealt with equipped items and is crucial for all actions requiring physical power. Intelligence amplifies the character's maximum mana and enhances spell effectiveness, therefore making the abilities of magic much stronger. Constitution increases the character's health points, which help in survival. Dexterity reduces the amount of damage taken while on defense and also increases mobility, thus making a character more agile. Charisma is very important in trading, as it allows the player to buy items at a lower price and sell them for more value. These attributes can be distributed strategically to fit different playstyles and provide advantages in various challenges throughout the game.
 ### 3.2.5 AI Behaviours
-AI behaviors are shaped by the game structure and the player's interactions. The AI adapts to the player's chosen role and the progression of the game. It analyzes the player's movements and preferences to devise strategies. In combat, the AI analyzes the player's defense tactics and creates counter-attack plans. Additionally, the AI's actions and decisions change according to different stages of the game, requiring it to adjust to both peace and combat scenarios. The AI responds according to the player's role and continuously improves these responses based on game dynamics. This ensures that the game experience remains dynamic by constantly presenting new challenges to the player.
+AI behaviors are shaped by the game structure and the player's interactions. The AI adapts to the player's chosen role and the progression of the game. It analyzes the player's movements and preferences to devise strategies. In combat, the AI analyzes the player's defense tactics and creates counter-attack plans. Also, the action and decisions taken by AI vary with different stages of the game. That too requires it to adapt to peaceful and combat situations. The AI reacts to the player's role and further polishes those reactions continuously with the dynamics of the game. This makes the game dynamic in experience because the player keeps facing new challenges throughout the game.
 ### 3.2.6 Gathering and Loot
-The type and number of enemies the player will encounter are randomly determined during the Gathering phase using a dice mechanism. This system influences the difficulty level and variety of enemies. After the battle, the player obtains loot through the Loot system. The type and amount of loot are determined based on the outcome of the battle and are added to the player's inventory.
+The Gathering phase generates the type and quantity of the enemies the player will face through a dice system. This impacts the level of challenge and the variations of enemies encountered. After the combat is over, the player goes through the Loot system to gain loot. The type and quantity of loot depends on the outcome of the fight and is awarded to the player by adding it to their inventory.
 ### 3.2.7 Roll a Dice
-The gathering and looting processes are carried out using a dice mechanism. Dice rolls determine the number and type of enemies, as well as the success rate of attack and defense actions during combat. This feature enhances the game's dynamism, preventing it from becoming monotonous and providing a more engaging experience for players.
+Gathering and looting are done with the help of a dice mechanism. The dice rolls determine the amount and type of enemies, or the percentage chance of successful attack or defense if combat takes place. That makes the game more dynamic, not turning into a routine or some sort of drill for players.
 ### 3.2.8 Combat Mechanics
-If the player engages in turn-based combat, the battle scene is loaded. Within the battle scene, the player has several tactical options: they can attack using an equipped weapon, utilize scrolls or mana to perform powerful skills, reposition by moving left or right, choose to wait and observe the enemy's next move, or adopt a defensive stance to reduce incoming damage. These diverse combat choices provide strategic depth, allowing players to adapt their approach based on the situation and the enemy's behavior.
+If the player uses turn-based combat, the game loads a battle scene. In the battle scene, the player has a few options: to attack with an equipped weapon, to use scrolls or mana for powerful skills, to move left or right for repositioning, to wait and see what the enemy does next, or to defend and reduce the damage taken. These various combat options offer a bunch of strategic possibilities to players, enabling them to adapt to every situation and the behavior of their enemy.
 ### 3.2.9 Go to Coliseum
-The player is presented with three options in the Coliseum: Encounter, Gladiator, or King. By selecting one of these options, the player enters the arena and engages in a battle based on the chosen difficulty level. Each option offers a unique type of challenge, encouraging the player to make strategic decisions.
+Three of the options that the player can choose from in the Colosseum are as follows: Encounter, Gladiator or King.Based on his selection, he enters the arena and can fight at a certain level of difficulty. Each of these options presents a different type of challenge and hence compels the player to decide strategically.
 
 ## 3.4 Performance Requirements
-To ensure a smooth and engaging experience for players, the following performance metrics will be prioritized:
+The following performance indicators will be focused on to ensure that the player's experience is smooth and entertaining:
 1. **Response Time:**
  * User Input to Action Execution: Less than 100 milliseconds for town management actions, inventory management, and combat commands.
- * Dice Roll Feedback: Results displayed within 1 second of the roll being triggered.
- * Phase Transitions: Peace-to-War or War-to-Peace transitions should be completed in under 2 seconds.
+ * Dice Roll Feedback: Results to be displayed within 1 second from when the roll was triggered.
+ * Phase Transitions: Peace-to-War or War-to-Peace transitions should be completed in less than 2 seconds.
 1. **Throughput:**
- * Support for up to 100 active AI decision processes per second to simulate the King of the Gladiators’ human-like behavior.
+ * Up to 100 active AI decision processes per second to simulate the King of the Gladiators' human-like behavior.
 1. Scalability:
- * The game must maintain consistent performance on both minimum and recommended hardware specifications.
+ * The game should run consistently at a set framerate on both minimum and recommended hardware specifications.
  * Towns with up to 10 buildings, inventories holding 100 items, and combat involving up to 2 opponents simultaneously should function without framerate drops below 60 FPS on recommended specifications and 30 FPS on minimum specifications.
 The minimum and recommended hardware specifications are as follows:
  * **Minimum Requirements:**
@@ -181,11 +179,11 @@ These specifications are selected to balance performance and accessibility, ensu
 
 ## 3.5 Design Constraints
 1. **Regulatory Compliance:**
-	* The game must adhere to copyright laws and licensing agreements, particularly concerning inspirations drawn from other games and systems.
-	* The game must comply with data protection laws, ensuring that any saved game files or user profiles are stored securely and locally.
+	* The game will have to follow all copyright laws and licensing agreements, especially in inspirations taken from other games and systems.
+	* The game has to respect the data protection policy, which means any save-game files or user profiles should be saved securely and locally.
 1. **Environmental Constraints:**
-	* The game is designed exclusively for PC platforms and is not intended to run on mobile devices or consoles.
-	* Offline operation is a requirement, with no dependency on internet connectivity.
+	* The game shall be strictly designed for PC-based platforms only and shall not work on mobile devices or consoles.
+	* The game is supposed to work offline and not depend on any form of internet connectivity.
 1. **Technical Limitations:**
 	* The AI system relies on heuristic-based decision-making rather than advanced neural networks to reduce computational complexity and meet performance requirements on minimum hardware.
 	* Graphics are limited to 2D isometric rendering to ensure compatibility with lower-end systems while maintaining visual clarity and style.
@@ -195,36 +193,36 @@ These specifications are selected to balance performance and accessibility, ensu
 	* A fixed development timeline requires prioritization of core gameplay mechanics over extended features such as multiplayer or extensive cutscenes.
 # 3.6 Software System Attributes
 ### 3.6.1 Reliability
-* The system must be able to handle all expected inputs and should response without a crash. If any fail occurs, mean time to repair should be between 1 to 24 hours.
-* Save and load functionality must be reliable, with no data corruption under typical use cases.
-* Key gameplay systems (e.g., combat, crafting, AI behavior) must perform as intended under all defined scenarios, with error handling for unexpected inputs or states.
+* The system shall handle all the expected inputs and it shall response w/o crash. In case of any failure, the mean time to repair shall be between 1 to 24 hours.
+* Save and load shall be robust - no data corruption in normal use.
+* Core gameplay mechanics (including but not limited to combat, crafting, AI behavior) shall function correctly in all the defined scenarios with appropriate error handling for invalid input or states.
 ### 3.6.2 Availability
-* The game will be available offline and should function without requiring an internet connection.
-* It should be ready for use immediately after installation, with no dependency on external services or updates.
+* The game should be playable in offline mode and not depend on any network.
+* It should be ready to play directly after installing the build, not depending on services or updates
 ### 3.6.3 Security
-* Access to debug tools or administrative features must be restricted to developers during production builds.
+* Debug utilities/administrative functionality shall be unavailable to non-developers in a production build
 ### 3.6.4 Maintainability
-* The codebase will follow best practices in modularity, with clear separation between gameplay logic, AI routines, and UI components.
-* Documentation will be provided for each major system to facilitate updates and bug fixes.
-* Error logs will be generated for crashes or abnormal behavior to simplify troubleshooting.
+* Code will be modular with clear boundaries separating game logic from AI routines and also from UI.
+* Each major system will have accompanying documentation to help when updating or fixing bugs.
+* Error logs will be produced upon crashes or strange behavior to ease debugging.
 ### 3.6.5 Portability
-* The game is designed for the Windows operating system. However, the use of the Unity Engine and C# ensures future compatibility with macOS or Linux, should there be demand for additional platforms.
-* System configurations such as resolutions and graphical settings can be adjusted to accommodate various hardware capabilities.
+* The game is being developed on the Windows operating system. Due to using the Unity Engine and C#, this allows compatibility with macOS or Linux should additional platforms be desired in the future.
+* System configurations include resolutions and graphical settings that can be changed for different hardware capabilities
 ### 3.6.6 Usability
-* User interface will guide players through complex mechanics such as crafting, combat, and town management.
-* Tutorials will introduce core features and dice mechanics in a step-by-step manner to minimize the learning curve.
-* Visual and auditory feedback will confirm player actions, ensuring clarity in outcomes like dice rolls, combat results, and crafting success.
+* User interface shall guide players through complex game mechanics like crafting, combat, and town management.
+* Tutorials will introduce core functionality and dice mechanics in step-by-step parts to ease into the learning curve.
+* Visual and audio confirmation of player interactions shall be communicated clearly for a variety of situations that occur in a game, such as rolling dice, combat outcomes, and crafting completion.
 ### 3.6.7 Scalability
-* The game will support expansions, such as additional skills, AI behaviors, or new item sets, without significant reworking of core systems.
-* AI computation scales proportionally to player actions to ensure a consistent challenge without impacting performance.
+* The game will be able to support expansions-such as additional skills, AI behaviors, or new item sets-without heavy reworking of the core systems.
+* AI computation scales proportionally with player actions to maintain consistent challenge without affecting performance.
 ________________________________________
 ## 3.7 Safety Requirements
-Rule and Munus does not involve any real-world physical threats but must address safety-critical software aspects to protect the user’s experience:
+Rule and Munus does not involve any form of real-world physical threat but does need to address safety-critical software aspects in order to protect the user's experience:
 * **Data Safety:**
-	* Backup mechanisms will ensure that save files are not corrupted, even during unexpected power loss or system failure.
-	* Autosave functionality will operate at key gameplay moments, preventing significant progress loss.
+	* Backup mechanisms will be in place to ensure that save files are not corrupted, even in the case of unexpected power loss or system failure.
+	* Autosave functionality will work at key gameplay moments, preventing significant progress loss.
 * **System Integrity:**
-	* The game will not perform unauthorized operations on the player’s device, ensuring no interference with other applications or system files.
+	* The game will not perform unauthorized operations on the player's device, ensuring no interference with other applications or system files.
 	* Resource management in the game engine will prevent memory leaks or overuse of system resources, ensuring smooth operation without crashes.
 * **Player Well-being:**
 	* The game will include options to adjust visual settings to reduce strain, such as brightness control and a mode for colorblind accessibility.
@@ -244,8 +242,8 @@ Figure 1: Use case diagram.
 | Primary Actor |	User |
 | Secondary Actor |	System |
 | Description |	The player selects the Play option to continue a previous game, start a new game, or return to the main menu. |
-| Pre-Condition | * The player is on the main menu screen. | 
-| Main Flow | *	Player clicks on the "Play" button in the main menu.<br> * The system displays the options: Continue, New Game, and Return.<br>  * Player selects one of the following:<br> 	* Continue: Loads the last saved game.<br>  	* New Game: Begins the character creation process.<br>  	* Return: Returns to the main menu.  
+| Pre-Condition | * The player should be at the main menu screen. | 
+| Main Flow | *	The player clicks the "Play" button from the main menu.<br> * he system will display the options: Continue, New Game, and Return.<br>  * Player selects one of the following:<br> 	* Continue: Resumes the last saved game.<br>  	* New Game: Begins the character creation process.<br>  	* Return: Returns to the main menu.  
 | Post-Condition | * The game continues from the saved state, begins a new game, or returns to the main menu. | 
 | Alternative Flow | -. |  
 | Special Requirements |Smooth transition between game states and visual feedback for selected options. |
@@ -258,7 +256,7 @@ Figure 1: Use case diagram.
 | Primary Actor | User |
 | Secondary Actor | System |
 | Description | The player selects the New Game option to create a character by selecting a class/race and distributing attribute points. |
-| Pre-Condition | * The player selects New Game from the Play menu. |
+| Pre-Condition | * Player selects New Game from the Play menu.|
 | Main Flow | * Player selects New Game.<br> * The system displays class and race options that affect attributes and gameplay.<br> * Player selects a class and race, and the system shows an Attribute Point Distribution screen.<br> * Player allocates attribute points and confirms choices.<br> * System shows a character preview screen.<br> * Player either starts the game or returns to the main menu. |
 | Post-Condition | * The character is created, and the game begins, or the player returns to the main menu. |
 | Alternative Flow | The player may return to the main menu without starting a new game. |
@@ -651,10 +649,12 @@ Figure 1: Use case diagram.
 | Secondary Actor | System |
 | Description | The player views a list of contributors from the Credits menu. |
 | Pre-Condition | The player is on the main menu screen. |
-| Main Flow | * The player selects the "Credits" button.<br> * The system displays the list of contributors with names and roles.<br> * The player can scroll through the list or return to the main menu. |
-| Post-Condition | The player views the contributors or exits to the main menu. |
+| Main Flow | * The player presses the "Credits" button.<br>
+* The system presents a list of contributors, including their name and role.<br>
+* The player can scroll through the list or return to the main menu.<br>
+| Post Condition | Player either viewed the contributors or navigated to the main menu.
 | Alternative Flow | - |
-| Special Requirements | The list of contributors must be displayed in a clear and visually appealing format. |
+Special Requirements List of contributors: The list of contributors must be provided in a neat and readable manner.
 | Related Use Cases | UC-26 |
 
 # 5. Planning
@@ -676,4 +676,4 @@ Figure 2: Work Plan.
 Figure 3: Agile Methodology.
 
 # 6. Conclusion
-This SRS serves as a foundational document that encapsulates the game’s objectives, features, and technical requirements. It highlights the blend of innovative gameplay mechanics, including strategic actions and decisions, dice-based combat, and a human-like adaptive AI opponent. Each requirement detailed in this document aims to guide the development team. The document establishes a clear framework for collaboration among team members and stakeholders, providing a shared understanding of the project's scope and constraints. It also serves as a reference point for future phases of the project, from implementation to testing and eventual deployment.
+This SRS provides the basic document that outlines the objectives, features, and technical requirements of the game. It emphasizes how the game merges new game mechanics, such as strategic actions and decisions, dice combats, and a human-like adaptive AI opponent. Each requirement outlined in this document shall guide the development team. It also ascertains that collaboration among team members and stakeholders is clearly elaborated on. This paper will provide one common understanding, scope, and a set of constraining parameters from which to refer for the continued phases of a project, that is, implementation, testing, up to deployment.
