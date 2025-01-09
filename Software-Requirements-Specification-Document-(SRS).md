@@ -2,107 +2,103 @@
 
 # 1. Introduction
 ## 1.1 Purpose of This Document
-The aim of this document is to comprehensively outline the functional and non-functional requirements of the game Rule and Munus. This document is intended to serve as a guiding framework for the development team, ensuring a clear understanding of the game's objectives, mechanics, and technical specifications. Its primary purpose is to guide the development process by providing a detailed roadmap, ensuring all functionalities align with the intended design and user expectations.
+The purpose of this document is to show the functional requirements and non-functional requirements of our game called Rule and Munus. In addition, this document is a guide prepared to show the goals, mechanics and technical features of our game. The main purpose of the document is to provide a roadmap during the development phase to ensure that all functions are compatible with design and user expectations.
 ## 1.2 Problem Definition
-Modern games often struggle to offer a seamless blend of diverse gameplay elements such as combat, resource management, strategy, and AI integration, leading to limited replayability and predictable experiences. Rule and Munus addresses this gap by combining dynamic turn-based combat, and a human-like AI opponent that evolves alongside the player. The game's unique dice-based mechanics and the integration of inspired features from acclaimed titles create an engaging, unpredictable gaming experience. The primary problem it seeks to solve is the lack of truly adaptive AI that mirrors player actions and evolves in complexity, providing a competitive yet balanced challenge.
+In modern games, difficult situations may arise when seamlessly combining elements such as combat, resource management, strategy and artificial intelligence integration. This limits the replayability of the game for players. It can also lead to predictable experiences. Rule and Munus aims to eliminate this problem by offering dynamic turn-based combat and an artificial intelligence that constantly improves itself with the player. The game features unique dice-based mechanics and the integration of features inspired by well-known games, creating an impressive and unpredictable game. The main problem we are trying to solve with this game is the lack of an artificial intelligence that reflects player actions and changes in complex situations and adapts to the conditions it finds itself in. It aims to provide interesting experiences to the player by providing competitive and balanced combat.
 ## 1.3 Scope of This Project
-Rule and Munus is a single-player, turn-based strategy game blending tactical RPG and roguelike elements. Set in a richly detailed isometric world, the game features two primary phases:
-1. **Peace Phase:** Players manage a town by constructing and upgrading buildings, crafting/selling/buying items, and developing their character through stat allocation.
-1. **War Phase:** Players roll dice to gather materials, engage in combat, or participate in gladiator tournaments. Combat is strategic, turn-based, and influenced by dice rolls.
+Rule and Munus is a single-player, turn-based strategy game that combines the tactical RPG and roguelike genres. The game, set in an isometric world created with rich details, consists of two main stages:
+1. **Peace Phase:** Peace Phase: Players manage a town; builds, upgrades buildings, crafts/sells/buys items, and improves your characters with stat distribution.
+1. **War Phase:** Players roll dice when they want to gather supplies, fight, or participate in gladiatorial tournaments. Combat is strategic, turn-based, and dice rolls can influence battle strategies
 
-The game’s highlight is its dynamic AI opponent that grows alongside the player, the King of the Gladiators, which shares player actions, grows over time, and serves as the ultimate opponent. The project boundaries include:
+The highlight of the game is the dynamic AI opponent, the King of Gladiators, who plays the game with the player, improving himself over time and serving as the main opponent. Project limits include:
 * **Platform:** PC
 * **Language:** C#
 * **Graphics:** 2D isometric view
-* **Target audience:** Fans of tactical RPGs and turn-based strategy games
+* **Target audience:** Those who love tactical RPG and turn-based strategy games
 
-By combining resource management, dice mechanics, and adaptive AI, the project aims to deliver a unique, replayable experience that challenges players’ tactical and strategic skills.
+By combining components such as resource management, dice mechanics and adaptive artificial intelligence, this project aims to challenge players' strategic skills. The other goal is to provide a unique and replayable experience.
 
 ## 1.4 Glossary
 | Term | Description |
 | --- | --- |
-| AI (Artificial Intelligence) | A computational system designed to mimic human-like decision-making. In this game, the King of the Gladiators is controlled by a human-like AI that adapts to player actions. |
-| Action Points (AP) | A resource consumed by the player or AI during combat to perform actions such as attacking, defending, or using skills. |
-| Colosseum | A game mode where players participate in gladiator tournaments, facing opponents in staged battles to progress in the story and earn rewards. |
-| Combat Interface | A tactical grid system where players engage in turn-based combat with opponents. |
-| Dice Mechanics | A feature where dice rolls determine the success of actions, quality of crafted items, and outcomes of events. Examples include d20 for material gathering and d100 for item crafting quality. |
-| Encounter | A random event during the War Phase, where the player faces an enemy or gathers materials based on dice roll outcomes. |
-| Heuristic-based Decision-making | A method used by the game’s AI to make decisions based on simplified rules rather than complex calculations, balancing performance and adaptability. |
-| Isometric View | A visual perspective used in the game to present the town and combat scenes, offering a pseudo-3D appearance on a 2D plane. |
-| Peace Phase | The gameplay phase focused on town management, crafting, and character development. |
+| AI (Artificial Intelligence) | AI (Artificial Intelligence) refers to a computer system created to make decisions akin to a human being. In this game, an AI governs the King of Gladiators, emulating human thought processes and adapting to the player's moves. |
+| Action Points (AP) | Action Points (AP) serve as a resource for players or AI to execute various actions in combat, including attacking, defending, or utilizing abilities. |
+| Colosseum | Colosseum A mode in which players take part in gladiator tournaments, confronting adversaries in orchestrated fights to progress the narrative and gain rewards.|
+| Combat Interface | Combat Interface A strategic grid framework that allows players to engage in turn-based combat against their opponents. |
+| Dice Mechanics | Dice Mechanics refer to a system in which the results of dice rolls influence the success of various actions, the caliber of crafted items, and the results of events. For instance, a d20 may be used for gathering materials, while a d100 is utilized to assess the quality of item crafting. |
+| Encounter | Encounter A chance occurrence during the War Phase, in which the player either confronts an adversary or collects resources determined by the results of a dice roll. |
+| Heuristic-based Decision-making | Heuristic-based Decision-making A strategy employed by the game’s AI to reach decisions through straightforward rules instead of intricate computations, ensuring a balance between efficiency and flexibility. |
+| Isometric View | Heuristic-based Decision-making A strategy employed by the game’s AI to reach decisions through straightforward rules instead of intricate computations, ensuring a balance between efficiency and flexibility. |
+| Peace Phase | The Peace Phase is the game section focused on managing the city, creating characters, and improving these created characters. |
 | Roguelike | A sub-genre of games characterized by procedurally generated challenges, randomness, and a high degree of replayability. |
-| Stat Points | Points allocated by players to improve their character’s attributes, such as Strength, Dexterity, or Intelligence, enhancing performance in combat and other activities. |
-| Turn-based Combat | A combat system where players and opponents take turns performing actions based on available resources like action points. |
+| Stat Points | Roguelike refers to a sub-category of games known for their procedurally generated challenges, an element of randomness, and significant replay value. |
+| Turn-based Combat | Turn-Based Combat is when players and opponents take turns performing actions. Resources such as action points are used. The Battle Phase is the part of the game where players collect supplies, participate in fights, or take part in the Coliseum. |
 | War Phase | The gameplay phase where players gather materials, engage in combat, or participate in the Colosseum. |
-| Unity Engine | A game development platform used for creating the game, handling graphics rendering, physics, and AI behaviors. |
-| User Interface (UI) | The visual and interactive components of the game that allow players to perform actions, manage inventory, and navigate game menus. |
-| XP (Experience Points) | Points gained by the player through actions like combat and crafting, used to level up the character. |
+| Unity Engine | Unity Engine is a game development platform used in game production and handles graphics rendering, physics and AI behavior. |
+| User Interface (UI) | User Interface (UI) is the visual and interactive elements that allow players to perform actions, organize inventory, and navigate game menus. |
+| XP (Experience Points) | XP are points that players earn through activities such as combat and crafting, which help them level up their characters |
 
 ## 1.5 References
 [Figure 3](https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww2.stardust-testing.com%2Fen%2Ftesting-in-the-agile-model&psig=AOvVaw1OCA8_mKN-hOmLARDP4iax&ust=1733564532673000&source=images&cd=vfe&opi=89978449&ved=0CBQQjRxqFwoTCIiXsaftkooDFQAAAAAdAAAAABBW)
 
 
 ## 1.6 Overview
-This document is structured to provide a clear understanding of the game, user profiles, system requirements, functional features, user interface designs, and UML models. Starts with an explanation and continues with the overview, system requirements, UI designs and use case descriptions.
+This archive is organized to supply a clear understanding of the amusement, client profiles, framework necessities, utilitarian highlights, client interface plans, and UML models. Begins with an clarification and proceeds with the outline, framework necessities, UI plans and utilize case portrayals.
 
 # 2. Overall Description
 ## 2.1 Product Perspective
-Rule and Munus operates as a standalone game, drawing inspiration from popular titles while integrating unique gameplay mechanics and a sophisticated AI. The game’s context is influenced by the following elements:
-* **Standalone Operation:** The game is independent and does not rely on external systems or services to function. Players interact with the game through an intuitive interface on a PC, with no dependencies on third-party platforms for gameplay.
+This archive is organized to supply a clear understanding of the amusement, client profiles, framework necessities, utilitarian highlights, client interface plans, and UML models. Begins with an clarification and proceeds with the outline, framework necessities, UI plans and utilize case portrayals.
+* **Standalone Operation:** The game itself is autonomous and does not depend on other systems or services. A player interacts with the game via an intuitive interface on a PC; it also does not depend on third-party platforms for gameplay.
 * **Relation to Existing Systems:**
-	* Inspired by Swords and Sandals, it adopts similar combat mechanics while introducing new strategic layers in town-building and AI-driven opponent interactions.
-	* Borrowing from Dungeons and Dragons, it uses dice-based mechanics for randomness and decision-making, adding depth to gameplay.
-	* The turn-based structure of Sid Meier's Civilization VI is adapted to combine strategic peace and war phases.
-	* The town development and crafting mechanics are influenced by Loop Hero, tailored to create a personalized player progression.
-* **Innovative Features:** The game introduces a human-like AI opponent, the King of the Gladiators, which evolves dynamically based on player actions. This AI mirrors player strategies, grows in strength, and serves as a persistent challenge throughout the game, providing a unique and adaptive gameplay experience.
-* **Gameplay Integration:** The game seamlessly combines resource management, character progression, and turn-based combat, creating a balanced and engaging experience. Players navigate between Peace and War Phases, making strategic decisions that directly influence their progression and success.
-This perspective establishes Rule and Munus as a unique entry in the turn-based strategy and tactical RPG genres, innovating upon existing systems while addressing gaps in adaptive AI and replayability.
+	* Inspired by Swords and Sandals, this game adds new strategic skin to city building and AI-powered opponent interactions. It also preserves the basic combat mechanics.
+	* Borrowing from Dungeons and Dragons added depth to gameplay by inspiring the use of dice-based mechanics to provide randomness and decision-making. 
+	* The turn-based structure of Sid Meier's Civilization VI has been adapted in order to merge strategic peace and war phases.
+	* It borrows town development and crafting mechanics from Loop Hero, adapted to offer bespoke player development. 
+* **Innovative Features:** It features a unique, realistically human-like AI opponent known as the King of the Gladiators, dynamic in nature and changing upon the player's every action. This AI is reflective of the player's strategy, of growing strength, and is designed for persistence throughout the game to offer unique, adaptive gameplay.
+* **Gameplay Integration:** The game goes a long way to making resource management, character progression, and turn-based combat a well-balanced and engaging experience. Players will switch between Peace and War Phases, making strategic decisions that directly influence their progress and success. From this point of view, Rule and Munus are an innovative project in the genres of turn-based strategy and tactical RPG; they introduce new aspects to existing systems and patch gaps in adaptive AI and replayability.
 
 ### 2.1.1 Hardware Interfaces
-Users can play the game with a standard PC device that runs a compatible operating system. Necessary hardware requirements are. 
+Users can play the game with a general PC device that runs a compatible operating system. Necessary hardware requirements are. 
 1. **Game Console:** User can interact with the system by corresponding buttons of Game Console to take actions.
 1. **Keyboard:** User can interact with the system by corresponding keys such as selecting an action from the action bar in combat by numbers.
-1. **Mouse:** User can interact with the system by clicking an action from the action bar or a building to see corresponding actions.
+1. **Mouse:** Mouse can do user interactions like clicking on an action on action bar or clicking on any building to display respective set of actions
 
 ### 2.1.2 Software Interfaces
 **Asset Management:**
-* Asset management refers to how the game's assets, such as textures, sounds, and models, are handled. This is achieved through operating system calls, which allow the game to interact with the file system to load or save assets dynamically during gameplay.
-
+* It states about the handling mechanism that would be applied on to all game textures, sounds and models. The process is provided using the calls made on OS which facilitates game interaction with FS for dynamically loading or saving different sets of assets throughout the course of runtime,
 **Unity Requirement:**
-* Unity is essential for developing and implementing the functional requirements of the game. It provides the tools and framework necessary for building gameplay features, UI elements, and overall mechanics.
+* Unity is highly needed for the construction and implementation of the functional needs of the game. This will provide a complete set of tools and structure for building the features of the gameplay, UI elements, and the overall mechanics of the game.
 
 * **Windows and macOS Compatibility:**
-	* The game, Rule and Munus, is designed to run on Windows and macOS computers. This ensures that it is accessible to a wide range of players using these platforms.
+	* The game of Rule and Munus is compatible with Windows and macOS computers. This makes the game accessible for a wide number of players using these operating systems.
 * **Physics Computations:**
-	* The Unity3D game engine is utilized for handling all physics-related computations in the game, such as gravity, collisions, and force applications. This simplifies the implementation of realistic interactions within the game world.
+	* Calculations such as gravity, collision and application of forces will be carried out through the Unity3D game engine. This will enable more realistic interactions to be implemented in the game world.
 * **Object Collisions and Interactions:**
-	* Unity3D is responsible for managing object collisions and interactions. For instance, when characters or objects collide, Unity's physics system calculates the outcome, ensuring seamless interactions.
+	* This would be handled by Unity3D. For example, when collisions occur between characters or objects, the physics in Unity will compute the result of the collision, and the interactions would be smooth.
 * **Animations:**
-	* Unity3D handles the animations of characters and objects, allowing for smooth transitions, movements, and visual effects. This includes character walking, jumping, or object-specific animations like rotating or glowing.
+	* Unity3D has to deal with character and object animations, thus enabling transitions, movements, and multiple other visual effects. Character walking, jumping, or any object-specific animations like rotation or glow.
 
 ### 2.1.3 User Interfaces
 Key interface components include:
-* **Main Menu:** Provides access to play, settings, and credits buttons.
-* **Town Interface:** A detailed isometric view of the town, allowing players to interact with buildings to construct, upgrade and interact with the corresponding NPC.
-* Character Menu: Displays character stats, inventory and equipped items.
-* **Combat Interface:** A tactical grid system for turn-based combat, featuring action points, dice roll results, and combat options like attack, defend, use skill, and flee.
-* **War Phase Interface:** Allow user to choose either gather or go to coliseum.
-The interface is tailored for mouse-and-keyboard or game console inputs, offering smooth navigation and control.
-
+* **Main Menu:** This shall contain the buttons of play, settings, and credits.
+* **Town Interface:** An isometric elaborated view of the town. The players will have the option of clicking on the buildings to build, upgrade, and engage the right NPC accordingly.
+* Character Menu: character stats, inventory, equipped items
+* **Combat Interface:** turn-based tactical grid system with action points, dice roll results, combat options: attack, defend, use skill, flee.
+* **War Phase Interface:** allow user to choose either gather or go to coliseum. This interface is designed to be used both with mouse-and-keyboard or game console inputs. Users can easily navigate around and control with ease.
 ## 2.2 Product Functions
 Key Features and Functions of Rule and Munus:
 1. **Peace Phase:**
 	* Town-building and upgrading.
-	* Crafting items using collected materials.
-	* Buying and selling items from the market.
-	* Stat point allocation for character progression.
+	* Craft items with gathered materials.
+	* Sell and buy items in the market.
+	* Assign stat points for character development.
 1. **War Phase:**
-	* Material gathering via dice rolls and turn-based events.
-	* Combat mechanics with options to attack, flee, use skill, or defend.
-	* Participation in gladiator tournaments to earn rewards and progress in the story.
+	* Gather materials by rolling dice and events in turns.
+	* Combat will give options to attack, run, use skill, and defend
+	* Take part in the gladiator tournaments for rewards and story progress.
 1. **Human-like AI:**
-	* Dynamic evolution sharing player actions.
-	* The AI-controlled main opponent (King of the Gladiators) who adapts strategically and grows in strength over time.
+	* Dynamic evolution shared with the player's actions.
+	* The main opponent-the King of Gladiators-controlled by AI, strategically modifies himself and grows stronger with time.
 1. **Dynamic Gameplay Elements:**
 	* Randomized events and loot via dice rolls.
 	* Strategic decision-making influences story progression and AI behavior.
@@ -119,12 +115,12 @@ Key Features and Functions of Rule and Munus:
 
 ## 2.4 Assumptions and Dependencies
 * **Assumptions:**
-	* Players will have access to PCs meeting at least the minimum hardware requirements.
-	* No external server or online connection will be required for core gameplay.
+	* Players will be equipped with PCs that meet at least the minimum hardware requirements.
+	* No external server or online connection is required for core gameplay.
 * **Dependencies:**
 	* Development relies on the Unity Engine and C# programming language for implementation.
-	* Graphics and UI assets will depend on third-party design tools like Adobe Photoshop or Blender.
-	* AI components will leverage machine learning frameworks integrated into Unity.
+	* Graphics and UI assets rely on third-party design tools such as Adobe Photoshop or Blender.
+	* AI components rely on machine learning frameworks integrated into Unity.
 
 # 3. Specific Requirements
 ## 3.1 External Interface Requirements
