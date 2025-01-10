@@ -1,48 +1,43 @@
 # Rule and Munus Literature Review
 
 # 1. Abstract
-In our research, we aimed to understand and define the integration of artificial intelligence (AI) in game development, focusing on AI techniques, machine learning and reinforcement learning, enhance player experiences and game mechanics. We examine the evolution of AI in gaming, highlighting tools, game genres, and our core features. We discuss selecting Unity as the core game engine due to its advanced AI integration capabilities, cross-platform support, and scalability for complex AI systems. Additionally, we analyze industry statistics on popular game genres and development tools, including turn-based strategy (TBS) games, tactical RPGs, and roguelikes, to support strategic design choices. By evaluating current projects and their features, this review establishes a foundation for our AI-based game development project, detailing our objectives for innovation, market placement, and differentiation in the gaming industry.[[1]](#References)
+Our research work is in understanding and defining artificial intelligence in game development, with a core focus on AI techniques, machine learning, and reinforcement learning, that can improve the experience of players in gaming. We review the evolution of AI in gaming, including tools, game genres, and our core features. We discuss choosing Unity as the core game engine due to its advanced AI integration capabilities, cross-platform support, and scalability for complex AI systems. We also go into some industry statistics regarding popular game genres and development tools, such as TBS games, tactical RPGs, and roguelikes, to support strategic design choices. This review gives a basis for our AI game development project by reviewing the current projects in place with their features, pointing toward our objectives in innovation, placing in the market, and differentiation in the gaming industry.[[1]](#References)
 
 # 2. Introduction
-The game development industry has witnessed a significant evolution in recent years, thanks to artificial intelligence. It is not only enhancing traditional game mechanics but also providing new ways to engage players through adaptive gameplay, procedural content generation, and intelligent NPC (non-player character) behavior. In this review, we aim to explore the role of AI in gaming, focusing on the tools, technologies, and methods available to game developers today.
-We begin with an overview of existing AI-driven projects, discussing their goals, technologies, and the common challenges. Another key focus of is to evaluate various game development tools and game engines, comparing popular platforms such as Unity, Unreal Engine, CryEngine, and others, with a particular emphasis on Unity’s AI capabilities. By analyzing statistical data on preferred genres, tools, and design strategies, we gain insights into market trends that guide the development of our project.
-This literature review also examines projects that have inspired our approach and highlights features we plan to enhance. At the end, our goal is to contribute to the field of AI in gaming by developing a project that integrates AI capabilities with an accessible, engaging gaming experience for users on platforms like Steam.
+In the last period of time, artificial intelligence blew on new winds into game development, upgrading traditional gameplay and innovative methods of holding the players' interest with adaptive gameplay, procedural content generation, and smart NPC behavior. This review intends to discuss several approaches, techniques, tools, and technologies at a modern game developer's disposal concerning the use of AI. We start by overviewing the existing AI-driven projects, discussing their goals, technologies, and common challenges. Another important focus of is the evaluation of various game development tools and game engines, comparing popular platforms such as Unity, Unreal Engine, CryEngine, and others, with a particular emphasis on Unity's AI capabilities. The analysis of preferred genres, tools, and design strategies is achieved through statistical data; hence, the understanding of market trends shall guide us in developing our project. This literature review further looks at those projects which acted as our inspirations and highlights areas we plan to improve. The end goal is to contribute to AI in gaming by working on a project that will integrate AI capabilities with an accessible and engaging user experience in gaming, especially for Steam users. 
 
 # 3. Evaluation of Game Development
-Game development has evolved with advancements in design paradigms, tools, and player engagement strategies, catering to diverse genres and mechanics. Current evaluations often focus on balancing technical complexity with player experience, especially in genres like turn-based strategies, roguelikes, and tactical RPGs, where strategic depth and replayability are key. Studies emphasize the impact of iterative development, the integration of AI for dynamic challenges, and user-centric design for lasting engagement.
-
+Game development has evolved through advances in design paradigms, tool development, and strategies for engaging players, resulting in a wide range of genres and mechanics. Most reviews today assess how technical complexity balances out the player's experience in genres such as turn-based strategies, roguelikes, and tactical RPGs, which rely on strategic depth and replayability. Iterative development, AI implementation to offer dynamic challenges, and user-oriented design are highly emphasized in research with respect to long-term engagement. 
 ## 3.1. Aim of Existing Projects
-Most game projects today aim to enhance player immersion through interactive storylines and decision-making mechanics. Games like "Loop Hero" focus on town-building and resource management, where progression is integral. Similarly, "Sid Meier's Civilization VI" emphasizes long-term strategy, allowing players to influence entire civilizations. Projects also aim to implement innovative AI that provides unique challenges, as seen in games like "Divinity 2: Original Sin 2," where NPCs and enemies adapt to player actions, enhancing the gameplay experience.
+Most modern game projects try to engage players more and more with interactive storylines and decision-making mechanics. Games like "Loop Hero" focus on town-building and resource management, where progression is integral. In contrast, "Sid Meier's Civilization VI" is all about long-term strategy, enabling players to shape entire civilizations. Projects also try to include innovative AI, which in itself is a challenge, as in the case of "Divinity 2: Original Sin 2," where NPCs and enemies adjust to player actions, thus enriching the game. 
 
 ## 3.2 General Information on Tools, Genres, and Features
-* **Tools:** Popular game engine Unity allow developers to craft complex mechanics and visuals with extensive scripting support, commonly using C# for Unity-based projects.
-* **Genres:** Turn-based strategy games and tactical RPGs are designed around player decision-making and resource management, often incorporating roguelike elements that add replayability through randomization and permadeath.
+* **Tools:** Popular game engine Unity lets developers create complex mechanics and great visuals with wide scripting support; usually, C# is used in projects made with Unity. 
+* **Genres:** In turn-based strategy games and tactical RPGs, the key elements are usually player decision-making and resource management, often along with roguelike elements like randomization and permadeath to ensure replayability. 
 * **Features:** Key features include AI-driven combat, town-building mechanics, inventory management, and character customization. In "Rule and Munus," town development and strategic combat with dice rolls define player progression, mirroring features from games like "Swords and Sandals" and "Dungeons and Dragons."
 
 # AI in Game Development
 ## 4.1 What is AI?
-Artificial intelligence (AI) is a branch of technology that enables computers and machines to mimic human capabilities, including learning, understanding, problem-solving, decision-making, creativity, and autonomy. [[1]](#References)
-AI not only performs complex tasks but also updates itself through a continuously evolving learning process. Today, it is widely recognized for opening new possibilities, especially in game design, character development, and player behavior analysis.
-
+AI is a technology area that outlays computers and machines to perform tasks that typically require human intelligence, including learning, comprehension, problem-solving, decision-making, creativity, and autonomy. [1] Not only does AI perform complex tasks, but it also updates itself, an evolutionary process of learning in nature. Nowadays, it is increasingly well-known to open new possibilities, especially in game design, character development, and player behavior analysis. 
 ## 4.2 Machine Learning and Its Working Principle
-Machine learning (ML) is a branch of artificial intelligence (AI) and computer science that enables machines to imitate human learning using data and algorithms. ML algorithms consist of three main components: a decision process for pattern recognition, an error function to evaluate prediction accuracy, and a model optimization process that continuously adjusts weights to improve the model's accuracy. The algorithm iteratively updates itself based on training data to make more accurate predictions over time. [[2]](#References)
+Machine learning is a subset of artificial intelligence and computer science that imparts the abilities of human learning to machines using data and algorithms. A generic ML algorithm basically comprises three components: a decision process for pattern recognition, an error function to evaluate the accuracy of prediction, and a model optimization process that keeps adjusting weights to enhance the accuracy of the model. The algorithm iteratively updates itself based on training data to make more accurate predictions over time. [[2]] (#References)
 
 ### 4.2.1 Reinforcement machine learning
-Reinforcement machine learning is a machine learning model that is similar to supervised learning, but the algorithm isn’t trained using sample data. This model learns as it goes by using trial and error. A sequence of successful outcomes will be reinforced to develop the best recommendation or policy for a given problem. [[2]](#References)
-Reinforcement learning is commonly used in games to train AI agents to make decisions in dynamic environments. By interacting with the game, the AI learns from the outcomes of its actions—receiving rewards for successful moves and penalties for mistakes. This learning process allows the AI to improve its strategies over time, making it adaptable enough to compete with human players. Reinforcement learning is used in video games, where the AI continuously refines its behavior to achieve optimal performance.
+The reinforcement machine learning model is similar to the supervised learning technique, except that the algorithm isn't trained using sample data. It learns while it goes by a method of trial and error. A series of rewards will be reinforced to build up the best recommendation or policy for a given problem. [[2]] (#References)
+Reinforcement learning is commonly used in games to train AI agents to make decisions in dynamic environments. By interacting with the game, the AI learns from the outcomes of its actions—receiving rewards for successful moves and penalties for mistakes. This learning process allows the AI to improve its strategies over time, making it adaptable enough to compete with human players. Video games are already using reinforcement learning, in which the AI continuously updates its behavior looking for the optimal performance. 
 
 ## 4.3 What is AI for gaming?
-AI for gaming refers to the integration of artificial intelligence techniques and technologies into video games to create more dynamic, responsive, and immersive gameplay experiences. [[3]](#References)
-AI in games aims to provide players with more interactive and realistic experience. AI directs the behavior of in-game characters, providing real-time and meaningful responses to the player's actions. This is evident in features such as enemies becoming smarter and creating more dynamic and natural interactions within the game world. Additionally, AI gives game designers the ability to analyze player behavior and improve game content using this data. This process allows for the adjustment of game difficulty levels based on the player’s skills and the delivery of personalized content, thus creating a unique gaming experience for each player.
+AI in gaming means the integration of techniques and technologies from artificial intelligence into video games to make gameplay more dynamic, responsive, and immersive. [[3]] (#References)
+ AI in games is intended to provide players with a more interactive and realistic experience. AI controls the behavior of characters in the game; it responds appropriately and in real time to the actions of the player. This is more apparent in smart enemies and richer, more natural interactions with game worlds. At the same time, AI equips game designers with the capability to analyze game player behavior, and to enhance game content based on this. The process that enables adjusting game difficulty by a player's skills and to deliver personalized content, creating thus a unique game experience for the player. 
 
 ## 4.4 The Evolution of AI in Games
-Early video games like Pac-Man (1980) and Space Invaders (1978) utilized basic AI that primarily focused on creating predictable patterns for enemies. These games laid the foundation for AI in gaming, using simple algorithms to control enemy movements, where the AI would react to player inputs in a pattern-based fashion. In Pac-Man, for example, the four ghosts had distinct movement algorithms, each presenting a different type of challenge for the player. The complexity of AI at the time was limited due to hardware constraints, focusing mostly on creating challenging yet predictable behaviors for enemies. [[4]](#References)
+Early video games, such as Pac-Man (1980) and Space Invaders (1978), had utilized simple AI in generating usually totally predictable patterns that the enemies would make. These were basically the founding of AI in games, whereby the simple algorithms ran enemy movements that the AI responded to, using player inputs in a pattern-based reaction. In Pac-Man, for example, the four ghosts had different movement algorithms, each posing a different kind of challenge to the player. Because of the limitation of hardware at that time, the complexity of AI could only focus on creating challenging but predictable behaviors for enemies.  [[4]](#References)
 
 ![](https://upload.wikimedia.org/wikipedia/en/5/59/Pac-man.png)
 
 **Figure 1:** Pac-Man Gameplay [[5]](#References)
 
-In the 1990s, Civilization (1991) and Starcraft: Brood War (1998) represent milestones in the evolution of AI within video games, showcasing different strategies and approaches to gameplay. Civilization is a Turn-Based Strategy game where the AI follows scripted patterns but adapts to the player’s empire, reacting to military and tactical changes. On the other hand, Starcraft is a Real-Time Strategy game where the focus is on rapid decision-making and unit management, with the AI adjusting its tactics based on player actions but not learning or evolving through gameplay. [[6]](#References)
+The 1990s began with the release of Civilization in 1991 and Starcraft: Brood War in 1998, both milestones in the development of AI within video games; each had different strategies and ways to approach game play. Civilization is a Turn-Based Strategy where the AI acts through scripted patterns but adjusts itself to the player's empire, reacting to military and tactical changes. On the other hand, Starcraft is a Real-Time Strategy game where the focus is on rapid decision-making and unit management, with the AI adjusting its tactics based on player actions but not learning or evolving through gameplay. [[6]](#References)
 
 ![](https://assets.2k.com/1a6ngf98576c/1UqxC4UCbM4iM0fl0EOqKh/7f03ee64737fb071199814fdd8753010/civ-1_screen9.png)
 
@@ -52,9 +47,11 @@ In the 1990s, Civilization (1991) and Starcraft: Brood War (1998) represent mile
 
 **Figure 3:** Starcraft: Brood War [[8]](#References)
 
-In the 2000s, games like Forza Motorsport (2005) and World of Warcraft (2005) further advanced AI usage in gaming, though still relying on predefined behaviors. In Forza, bots follow scripted paths and fix their trajectories when hit, but their behavior is not truly adaptive. Meanwhile, in World of Warcraft, boss AI follows specific patterns and timers, reacting to players' actions but without learning or adapting to optimize strategies. These games showcase scripted AI designed to create challenging but predictable experiences. [[4]](#References)
+In the 2000s, Forza Motorsport and World of Warcraft furthered the development of game AI in 2005 by using the same approach: behavior predefined. Forza's bots follow defined paths, and once hit, they will fix their trajectories. This is still not an example of adaptive behavior. In World of Warcraft, boss AI follows specific patterns and timers: reacting to the players but without learning or adapting for optimization of strategies. These games demonstrate scripted AI programmed to deliver challenging yet predictable experiences. [[4]](#References)
 
-In recent years, games like Red Dead Redemption 2 (2018) and Halo Infinite (2021) have integrated reinforcement learning (RL) to create more dynamic and responsive AI. In Red Dead Redemption 2, NPCs use RL techniques to adapt their behavior based on player actions, providing a more lifelike, evolving world. Similarly, in Halo Infinite, AI enemies can learn from combat interactions and adjust their strategies, accordingly, making for a more unpredictable and challenging experience. These games highlight the growing influence of RL in shaping AI's adaptability and realism in modern gaming.
+More recently, reinforcement learning has been used to inject some dynamism into the way AI works in games, including recent titles like Red Dead Redemption 2 (2018) and Halo Infinite (2021). In the case of Red Dead Redemption 2, NPCs use RL in order to have their behavior evolve due to players' actions, offering a very realistic ever-changing world. Similarly, AI enemies in Halo Infinite learn from combat interactions and change their strategies to make the experience even more unpredictable and challenging. These games really drive home the point of how much RL is influencing the mold of adaptability and realism in modern gaming AI. 
+
+ 
 
 ![](https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/1174180/ss_bac60bacbf5da8945103648c08d27d5e202444ca.600x338.jpg?t=1720558643)
 
@@ -71,45 +68,40 @@ In recent years, games like Red Dead Redemption 2 (2018) and Halo Infinite (2021
 The evolution of artificial intelligence in games has progressed significantly alongside advancements in technology and game design. In the past, AI was primarily limited to simple commands and scripted behaviors, which resulted in predictable and static interactions within the game. Early AI systems could only execute basic tasks, such as following predefined paths and providing limited responses to player actions. These systems lacked the ability to adapt or offer dynamic gameplay experience. However, with the development of more sophisticated algorithms and increased computational power, AI in games has become much more complex. Today, AI can learn from player behavior, adapt to different situations, and provide a more immersive, dynamic, and personalized gaming experience.
 
 ## 4.4 What Will We Use?
-In our game, we plan to use reinforcement learning (RL) techniques for AI. This approach allows the AI to evolve over time based on the player's actions and strategies. Specifically, this method is highly suitable for the King of the Gladiators, the final boss. Initially, the King of the Gladiators may be much stronger than the player, but as the player progresses and becomes stronger, the AI will evolve by observing the player’s actions and adjust its strategy accordingly.
-The integration of reinforcement learning in our game will work as follows:
-AI Evolution: As the player progresses through stages, the King of the Gladiators will also grow stronger. For example, the AI might start out being 5 times stronger than the player, but as the player advances to later stages, the AI’s strength and strategy will evolve to match the player's progress. In later stages, this multiplier could range from 10x to 3x, depending on the actions taken by both the player and the AI. This allows the AI to learn from the player’s actions and adjust accordingly.
+In our game, we decided to use reinforcement learning techniques. That is why, over some period of time, the AI will continue developing depending on how the player acts, chooses, or generally develops his or her game. Precisely, that could be most applicable for the King of Gladiators, the final boss. For instance, the King of the Gladiators might initially be way stronger than the player; as the player advances and becomes strong, the AI evolves through observing what moves the player makes and thus adjusts his strategy inductively. Integration of reinforcement learning into our game: The AI will evolve with each progressing stage by the player because, as the player proceeds and wins levels, so will the King of Gladiators. For example, the AI might start out being 5 times stronger than the player, but in later stages of the game, it will evolve to be stronger and more strategic, matching the advancement of the player. Later stages could range from 10x to 3x multiplier, depending on the actions taken by both the player and the AI. This allows the AI to learn from what moves the player makes and adapt accordingly. 
 
-Dynamic Decision Making: The King of the Gladiators' behavior will not be fixed. Instead, the AI will re-evaluate each fight and encounter based on the player’s previous actions. The strategies of the AI will change as the player faces different challenges, making each new battle more difficult and unpredictable. This will create a dynamic experience similar to games like Red Dead Redemption 2 and Halo Infinite, where AI adapts and responds to player actions.
-Adapting to Player Progression: The AI will also learn from the items and resources the player gains in each stage. For example, as the player acquires new weapons or equipment, the King of the Gladiators will learn how to counter these new tools. This will make each stage increasingly personalized and challenging.
-In conclusion, reinforcement learning will make AI evolve at each stage, creating an increasingly tough and adaptable opponent. This will ensure a more challenging, realistic, and exciting experience for players.
+Dynamic Decision Making: The behavior of the King of the Gladiators will not be fixed; instead, the AI will reassess every fight and encounter in light of previous player actions. The AI strategies will change as the player overcomes different challenges, making each new battle harder and less predictable. This will create a more dynamic experience, much like in games such as Red Dead Redemption 2 and Halo Infinite, where AI adapts and responds to the actions of players. Adaptation for Player Progression: The AI will also learn from the items and resources that the player gains at each stage. As such, while the player gains new weapons or equipment, King of Gladiators learns how to counter the usage of such new tools. This will make every level more personalized and challenging. Finally, reinforcement learning will have AI improve at every stage, making for an opponent who is increasingly hard to play and adapt to. All this will be guaranteed to the players for a challenging realistic and thrilling experience.
 
 # 5. What is a Game Engine
-A game engine is a software framework used for developing video games, providing essential components like graphics rendering, physics simulation, audio processing, artificial intelligence, and user interface management. These components allow game developers to create interactive and visually engaging gaming experiences. Game engines simplify complex coding processes, enabling a faster development workflow. For example, popular game engines like Unity, Unreal Engine, Godot are widely preferred in game creation due to their cross-platform support and powerful tools
-[[11]](#References)
+A game engine is a software framework that is utilized for creating video games; it contains necessary components, such as rendering, simulation of physics, processing of audio, artificial intelligence, and management of user interface. These components enable game developers to build interactive and visually appealing gaming experiences. Game engines simplify complex coding processes, which enables faster development. For instance, famous game engines include Unity, Unreal Engine, Godot. They are highly in demand due to their cross-platform abilities and well-functional tools for developing games [[11]](#References)
 Game engines typically include these components:
-* Rendering System: The rendering system is responsible for creating and displaying the game's visuals. It transforms 2D or 3D models into images that can be displayed on the screen, handling lighting, shading, and textures to produce realistic visuals.
-* Physics Engine: The physics engine simulates real-world physics within the game, including gravity, collisions, and object interactions. It ensures that objects move and react in a realistic way when interacting with the game world.
-* Animation System: The animation system controls character and object movements, allowing for smooth transitions between different poses or actions. It is essential for creating lifelike character behaviors and interactions.
-* Audio System: The audio system processes in-game sounds, including background music, sound effects, and voice-overs. It creates an immersive audio environment that enhances the player experience.
-* Artificial Intelligence (AI): AI enables non-player characters (NPCs) to behave in intelligent and responsive ways. It includes algorithms that dictate NPC actions, pathfinding, and decision-making.
-* Scripting System: The scripting system enables developers to program game mechanics and interactions, using languages like C# in Unity or C++/Blueprints in Unreal Engine.
-* UI System: The UI system manages on-screen elements like menus, health bars, and scores, providing players with visual feedback and game navigation options.
-* Networking System: The networking system enables online multiplayer functionality, handling connections, data synchronization, and player interactions over a network.
-* Database and Asset Management: This system manages game assets (e.g., textures, models, sounds) and game data, ensuring efficient loading and organization of resources.
-* Shader System: The shader system allows developers to create visual effects, such as water reflections, surface gloss, and shading, by writing small programs that run on the GPU.
-* Lighting System: The lighting system provides different types of lighting (e.g., ambient, directional, and point lights) to create realistic environments with shadows and highlights.
-* Particle System: The particle system simulates small, dynamic objects like smoke, fire, explosions, or snow, creating visual effects that enhance the game's atmosphere.
-* Navigation System: The navigation system uses path-finding algorithms to enable NPCs to navigate the game world, finding optimal paths around obstacles.
-* Cinematics and Cutscene Tools: These tools allow developers to create story sequences or cutscenes that add narrative depth, controlling camera angles and character movements.
-* Post-Processing Effects: Post-processing adds camera effects like blurring, color grading, and contrast adjustments to give the game a cinematic look.
-* Input System: The input system manages data from devices like keyboards, mice, and controllers, mapping actions to game commands.
-* Profiling and Optimization Tools: These tools allow developers to analyze game performance, identifying resource-intensive components and improving game efficiency.
-* Asset Pipeline: The asset pipeline allows developers to import content from external sources (like 3D modeling software) into the game engine and manage these resources efficiently.
-* Platform Support: Platform support allows developers to compile and optimize the game for various platforms (PC, consoles, mobile), ensuring it performs well on each.  
+* Rendering System: The rendering system is tasked with rendering the visual information within a game. This system converts the 2D or 3D models into displayable images and takes care of lighting, shading, and textures in producing realistic graphics. 
+* Physics Engine: The physics engine emulates the real-world physics that occur in a game, like gravity, collisions, and object interactions. It makes sure objects in the game move and respond to the game world in a natural, realistic way.
+* Animation System: The animation system governs character and object movements; it allows the seamless transition between one pose or action and another. It's crucial for implementing realistic character behavior and interaction. 
+* Audio System:  Game sounds, such as background music, sound effects, and voices over, are all part of the audio system. It will create a much more immersive audio environment in which the player can re-engage. 
+* Artificial Intelligence (AI):  AI allows NPCs to think intelligently and react to events. It comprises various algorithms defining the actions, pathfinding, and decision-making by an NPC. 
+* Scripting System:  The scripting system allows developers to program game mechanics and interactions using languages such as C# in Unity or C++/Blueprints in Unreal Engine. 
+* UI System: The UI system handles on-screen elements, such as menus, health bars, and scores, which give visual feedback to the player and allow him or her to navigate the game. 
+* Networking System: The networking system allows for online multiplayer, taking care of connections, data synchronization, and player interactions across a network.
+* Database and Asset Management:Assets of the game, such as textures, models, and sounds, are handled along with the data of the game; it ensures proper loading and arrangement of resources. 
+* Shader System:The shader system grants developers the opportunity to achieve particular visual effects  with the help of small programs running on the GPU. 
+* Lighting System:  The lighting system provides different types of lighting, such as ambient, directional, and point lights, to create realistic environments with shadows and highlights. 
+* Particle System: The particle system models small, dynamic objects like smoke, fire, explosions, or snow, creating visual effects that enhance the atmosphere of your game.
+* Navigation System:  The navigation system allows NPCs to move around the game world using pathfinding algorithms that find the most optimal paths around obstacles. 
+* Cinematics and Cutscene Tools:  These tools are responsible for developing story sequences or cutscenes that add more narrative depth, where the camera angle and character movements are controlled by the developer. 
+* Post-Processing Effects:  It involves the addition of camera effects such as blurring, color grading, and contrast to make the game look more cinematic.
+* Input System: This is the management of data from keyboards, mice, controllers, and other devices and mapping them to specific in-game commands.
+* Profiling and Optimization Tools: These tools allow developers to analyze game performance, identifying resource-intensive components and improving game efficiency. 
+* Asset Pipeline: The asset pipeline allows developers to import content from external sources (like 3D modeling software) into the game engine and manage these resources efficiently. 
+* Platform Support: Platform support allows developers to compile and optimize the game for various platforms (PC, consoles, mobile), ensuring it performs well on each. 
 
-Gregory, J. (2014). Game Engine Architecture. A K Peters/CRC Press.
+Gregory, J. (2014). Game Engine Architecture. A K Peters/CRC Press. 
 
 ## 5.1. Popular Game Engines:
 ![](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEieOtZ6EEzVtz1-cqkNDOLfMUXnoyHjHT3ScBHmRDlTB4ZEf15M_yoweBTEMx5qbq5R2XQZe99eg4eQIglgm4CB_KHyCIOUKDl5yzfSBTfx_QGGhmDaDNIu6iSWmNy5ymzcftnHQxYdGVipu7KOkniqKcZ-zNDVZKXoAMtfjvx0Ez3iMshICa54ZVC5/w640-h330/unity-unreal%20engine-cryengine-godot.jpg)
 [[29]](#References)
 ### 5.1.1. Unity
-**Description:** Unity is one of the most popular and user-friendly game engines, especially for 2D and 3D game development. With cross-platform support, it allows developers to build games for PC, consoles, mobile devices, and VR/AR platforms. Unity is programmable in C# and offers a vast asset store and strong community support.
+**Description:** This is one of the most accessible and intuitive game engines; it is well-suited for both 2D and 3D game development. It features cross-platform support that can be used to create games on PC, console, mobile, and VR/AR platforms. It is programmable in C#. Unity has a huge asset store and an active community.
 **Key Features:**
 * Cross-platform support
 * Real-time rendering
@@ -118,7 +110,7 @@ Gregory, J. (2014). Game Engine Architecture. A K Peters/CRC Press.
 [[12]](#References)
 
 ### 5.1.2. Unreal Engine:
-**Description:** Developed by Epic Games, Unreal Engine is known for its high-quality graphics and advanced physics simulations. It can be programmed in C++ and also offers a visual scripting system called Blueprint. It is commonly used for AAA games and cinematic-quality projects.
+**Description:** Unreal Engine by Epic Games is known for its great-looking graphics and complex physics. It supports programming languages like C++, but it also has a visual scripting system called Blueprint. It's utilized in AAA games and projects that demand cinematic quality. 
 
 **Key Features:**
 * High-quality visuals and rendering (e.g., Unreal Engine 5 with Nanite and Lumen)
@@ -128,7 +120,7 @@ Gregory, J. (2014). Game Engine Architecture. A K Peters/CRC Press.
 [[13]](#References)
 
 ### 5.1.3. Godot:
-**Description:** Godot is an open-source game engine, particularly powerful for 2D game development, though it also supports 3D games. It uses GDScript, a Python-like scripting language, and also supports C#. It is lightweight and fast, making it especially popular among indie developers.
+**Description:** Godot is a free, open-source game engine that is most powerful for 2D game development but also supports 3D games. Godot uses its own Python-like scripting language called GDScript and supports C#. It is lightweight and fast, hence more popular among indie developers. 
 
 **Key Feature:**
 * Open-source and free
@@ -138,8 +130,7 @@ Gregory, J. (2014). Game Engine Architecture. A K Peters/CRC Press.
 [[14]](#References)
 
 ### 5.1.4. CryEngine:
-**Description:** CryEngine is a game engine known for its high-quality graphics and visual effects, particularly used for open-world and large-scale 3D games. It is developed in C++, but it can also be used with languages like Lua and Python.
-
+**Description:** CryEngine is a game engine known for its remarkable visuals and visual effects; it is primarily used for open-world and large-scale 3D games. It is written in C++, but languages such as Lua and Python can also be used on top of it. 
 **Key Features:**
 * Realistic graphics and rendering
 * Open-world capabilities
@@ -148,7 +139,7 @@ Gregory, J. (2014). Game Engine Architecture. A K Peters/CRC Press.
 [[15]](#References)
 
 ### 5.1.5. Cocos2d:
-**Description:** Cocos2d is an open-source game engine typically used for mobile game development. It focuses on 2D games, but 3D games can also be made. It is popular among independent developers, particularly those building games for Android and iOS.
+**Description:** Cocos2d is an open-source game engine widely used for developing mobile games. It is focused on 2D games, but 3D games can also be developed. It is used widely by indie developers, especially those who develop games for Android and iOS.
 
 **Key Features:**
 * Free and open source
@@ -158,7 +149,7 @@ Gregory, J. (2014). Game Engine Architecture. A K Peters/CRC Press.
 [[16]](#References)
 
 ### 5.1.6. GameMaker Studio 2:
-**Description:** GameMaker Studio 2 is a powerful game engine with a user-friendly interface that allows for 2D game development. It combines visual programming and script-based approaches. It is ideal for smaller projects and indie game developers.
+**Description:**  GameMaker Studio 2 is an impressive game engine but user-friendly for 2D game development. It combines both a visual programming approach and a script-based approach. Ideal for smaller projects and indie game developers. 
 
 **Key Features:**
 * Drag-and-drop visual programming
@@ -168,77 +159,75 @@ Gregory, J. (2014). Game Engine Architecture. A K Peters/CRC Press.
 [[17]](#References)
 
 ## 5.2. Why We Chose Unity for Our AI-Based PC Game
-As developers working on an AI-based PC game, Unity is the ideal engine for our project due to several key features and capabilities that align perfectly with our requirements. Here's why we chose Unity:
+While developing a PC-based AI-driven game, Unity is considered an ideal engine that has been chosen for the above-mentioned project based on a few key features and capabilities. Here's why we chose Unity:
 
 ### 5.2.1.  Advanced AI Integration
-Unity provides powerful tools and libraries for integrating AI into our game. The engine supports various AI techniques, from pathfinding (using NavMesh) to decision trees and state machines, making it easy to implement intelligent behaviors for NPCs and enemies. Additionally, Unity's support for machine learning integration (using ML-Agents, for example) enables us to experiment with AI models to enhance gameplay and NPC interactions.
+Unity comes with powerful tools and libraries to implement AI in our game. The engine, from pathfinding using NavMesh to decision trees and state machines, supports a variety of AI techniques that will make it quite easy to implement intelligent behaviors for NPCs and enemies. Moreover, Unity's support for the integration of machine learning makes it possible to experiment with different AI models with a view to enhancing gameplay and NPC interactions. 
 
 ### 5.2.2. Real-Time Rendering and Graphics
-AI-based games often rely on high-quality visuals to create immersive and believable worlds. Unity's real-time rendering capabilities allow us to create visually appealing environments, helping AI behaviors, such as NPC actions or world changes, to be seamlessly integrated into the visual experience. With Unity's powerful rendering tools, we can create realistic, dynamic worlds that react to the AI-driven events and behaviors in the game.
+Most AI games have great visuals to make their worlds feel immersive and real. Real-time rendering within Unity enables us to build visually pleasant environments so that the AI behaviors  become part of the visual experience. By leveraging Unity's powerful rendering tools, you can build realistic, dynamic worlds that respond to the events and behaviors of AI in your game. 
 
 ### 5.2.3. Cross-Platform Support
-As we aim to develop our AI-based PC game and potentially expand to other platforms, Unity's cross-platform support is a significant advantage. We can deploy our game on various operating systems (Windows, macOS, Linux) and consider future support for VR/AR platforms, all from a single codebase. This flexibility ensures that we can reach a broader audience with minimal additional effort.
+Unity has excellent support for cross-platform development, which will be highly helpful in the development of our AI-based PC game and maybe other platforms. We can deploy our game on various operating systems like Windows, macOS, and Linux, and even consider future support for VR/AR platforms from one codebase. This flexibility allows targeting more platforms with a lot less extra work. 
 
 ### 5.2.4. Ease of Prototyping and Rapid Development
-Unity's drag-and-drop features, coupled with a rich asset store, allow us to quickly prototype AI systems and test them in different scenarios. The ability to rapidly develop and iterate is crucial for refining complex AI behaviors and testing their impact on gameplay. Unity’s visual scripting tools, such as Bolt, are also useful for those on the team who are not heavily focused on coding.
+Unity's drag-and-drop functionality, together with the rich asset store, lets us prototype AI systems fast and test them in a variety of scenarios. This rapid building and iteration capability is crucial to perfecting the complex behaviors of AIs, testing their impact on gameplay, and refining every element of a game. Its visual scripting functions, such as Bolt, also come in very handy with those on the team not so into coding. 
 
 ### 5.2.5. Robust Community and Asset Store
-Unity’s large and active developer community, as well as its expansive Asset Store, offer access to a wealth of resources, plugins, and solutions that can accelerate our game development. We can leverage existing AI-related assets and scripts or find solutions to common challenges, allowing us to focus more on game-specific AI implementations.
+Unity's huge and active developer community, along with its Asset Store, opens up access to a huge repository of resources, plugins, and solutions that speed up our work on game development. Specifically, it is easy to build on top of the already created AI-related assets, scripts, and common solutions for some problems, giving us more resources to concentrate on game-specific AI implementations. 
 
 ### 5.2.6. Machine Learning and AI Support
-Unity’s ML-Agents Toolkit provides a framework for integrating machine learning models into the game. This allows us to experiment with more advanced AI features like reinforcement learning, which could be beneficial for creating smarter NPCs or adaptive gameplay systems. This flexibility is essential for an AI-focused game where we want the gameplay experience to evolve based on intelligent systems.
+Unity's ML-Agents Toolkit makes integrating machine learning models into the game easier. For such an environment, we can start working on some advanced AI features involving reinforcement learning that may be useful for the creation of more clever NPCs or adaptive gameplay systems. This is indispensable for an AI-oriented game in case the gameplay should be done dynamically by some intelligent system. 
 
 ### 5.2.7. Scalability for Complex AI Systems
-AI in games can quickly become computationally intensive, especially with complex decision-making, pathfinding, and simulations. Unity's performance optimizations and flexible architecture allow us to scale AI systems efficiently, ensuring the game remains performant even with large numbers of NPCs or advanced AI-driven events.
+AI in games can quickly become computationally intensive, especially with complex decision-making, pathfinding, and simulations. Unity's performance optimizations and flexible architecture allow us to scale AI systems efficiently, ensuring the game remains performant even with large numbers of NPCs or advanced AI-driven events. 
 
 ### 5.2.8. Extensive Documentation and Tutorials
-Unity offers comprehensive documentation and a vast array of tutorials that cover everything from basic AI programming to advanced machine learning integration. This makes it easier for our team to find solutions to problems and learn how to implement specific AI systems without needing to reinvent the wheel.
-In conclusion, Unity is the ideal game engine for our AI-based PC game because it provides the necessary tools, flexibility, and support to integrate sophisticated AI systems effectively. Whether it's leveraging machine learning, advanced pathfinding, or creating realistic NPC behaviors, Unity offers everything we need to bring our AI-driven vision to life while ensuring high-quality visuals and a smooth gameplay experience.
+Unity has extensive documentation and a plethora of tutorials that cover everything from basic AI programming to advanced machine learning integration. This will be of great benefit to our team in finding solutions to problems and learning how to implement certain AI systems without having to reinvent the wheel. Unity is the best for our AI-based PC game due to its facilities, flexibility, and support necessary for effectively embedding sophisticated AI systems. Be it machine learning, advanced pathfinding, or even the creation of believable NPC behaviors, Unity has it all to materialize this AI-infused vision without losing one iota of visual quality or smoothness in gameplay. 
 
 # 6. Statistical Analysis of Preferred Game Genres and Tools 
 
-In this section, we provide a detailed analysis of the game project we developed in the genres of turn-based strategy, tactical RPG, and roguelike. We will examine the tools used in the development of the game, player demographic statistics, and preferred features. By discussing the popularity of these genres, gameplay mechanics, and player demographics, we explore how game design influences player interaction.
-For the genres used in our project, the turn-based strategy genre allows players to make moves sequentially, creating strategic depth; the tactical RPG genre offers story-based progression and character development opportunities. Additionally, the inclusion of roguelike elements makes each new game experience unique, presenting players with a fresh challenge every time. The combination of these genres provides a rich gaming experience, enabling players to switch between different playstyles and develop new strategies.
+The paper now goes on to the detailed analysis of the game project developed in turn-based strategy, tactical RPG, and roguelike genres. We will analyze the tools applied for the development of the game, player demographic statistics, and favorite features. When referring to a discussion of the popularity of such genres, gameplay mechanics, and player demographics, it comes to how game design shapes player interaction. Of the genres which will be applied to our project, the turn-based strategy genre allows players to make moves one after another, hence having strategic depth, while in the tactical RPG genre, it allows story-based progress and the development of characters. Furthermore, the addition of roguelike elements in a new game ensures that it is different from any other game played, making it unique each time. This blend of genres gives the player an enriching experience where players can easily switch between playstyles and work out new strategies.
 
 ## 6.1. Preferred Genre Statistics
 ### 6.1.1. Turn-based strategy (TBS)
-TBS are games that focus on strategic planning and resource management over a large-scale map or scenario. Players have to control units or factions and compete with other players or AI for territory, resources, or objectives. [[18]](#References)
+TBS games are those that usually deal with large-scale strategy and planning over a map or scenario, commanding units or factions in order to compete for territory, resources, or objectives against other players or AI. [[18]](#References)
 
 ![](https://github.com/user-attachments/assets/6c9d76be-1dfe-4cd3-8185-c820079322b2)
 
 **Figure 8:** Most Played Turn-based Strategy Games (14.11.2024) [[19]](#References)
 
-As shown in the figure 8, some turn-based strategy games have exceeded the 200,000-player peak milestone. Braveland, for example, achieved this significant accomplishment, marking a major success in the genre. This indicates that the game resonated strongly with players, showcasing its depth, engaging mechanics, and the potential for continued growth in the turn-based strategy space. Such milestones are a testament to the game’s widespread appeal and its place among successful titles in the industry.
+While some turn-based strategy games have been able to break through the 200,000-player peak milestone, as shown in figure 8, Braveland has attained this great achievement and has been a huge success in the genre. This means that the game was well-received by gamers, was deep enough, had engaging mechanics, and had the potential to keep growing in the turn-based strategy space. Such milestones are a testament to the game's widespread appeal and its place among successful titles in the industry. 
 
 ![](https://github.com/user-attachments/assets/0658ed42-bf18-4b11-be3b-21f472eb632d)
 
 **Figure 9:** Steam Turn-based Strategy Game Releases by Month [[20]](#References)
 
-As seen in figure 9, turn-based strategy games are released at a rate of approximately 100 per month. This shows the genre’s rapid growth and the increasing interest from players in strategy-focused experiences that require careful planning and decision-making. Developers are focusing on offering more depth and variety within this genre, encouraging players to engage in tactical thinking and strategic planning.
+It can be taken from figure 9 that turn-based strategy games are released at an approximate rate of 100 a month. It also captures the uprising growth in the genre and the increasingly growing interest among players to play strategy-oriented games with deep planning and decision-making. The development focuses on providing more depth and variety in this genre by getting players to think tactically and strategically. 
 
 ### 6.1.2 Tactical RPG
-Tactical RPGs (TRPGs) are a sub-genre of RPGs that blend narrative and character development with strategic decision-making. Unlike traditional RPGs, TRPGs emphasize strategic planning, team management, and tactical combat on grid-based battlefields. Players must carefully consider each move, as character positioning and terrain usage can greatly influence the outcome of battles. [[21]](#References)
+Tactical RPGs incorporate narrative and characters with strategic acting. Unlike common RPGs, most TRPGs focus on extensive strategy, team management, and tactical-based battles on grid-scaled battlefields. Players have to think over each step in a game, because positioning and terrain usage by characters can make lots of difference during battles. [[21]](#References)
 
 ![](https://github.com/user-attachments/assets/d9b2e3f1-cdf4-4d6e-9d8e-ae87da994ab7)
 
 **Figure 10:** Most Played Tactical RPG games (14.11.2024)[[22]](#References)
 
-As seen in figure 10, Braveland not only falls under turn-based strategy (TBS) but also fits into the tactical RPG genre. This blend of tactical combat, character development, and story-driven gameplay contributed to its success in surpassing 200,000 peak players. This achievement reflects the game's broad appeal across multiple genres, highlighting the increasing popularity of tactical RPGs and their ability to engage a large, dedicated player base.
+Braveland not only fits into TBS but also into the tactical RPG genre. The combination of tactical combat, character development, and story-driven gameplay combined to help it achieve over 200,000 peak players. This speaks to how wide of a net is cast for this game in particular, within multiple genres, but it also signals a growing trend for tactical RPGs and their capability for holding onto a very large, engaged player base. 
 
 ![](https://github.com/user-attachments/assets/183dc5f0-dc03-44b5-92d6-45c433a96cb5)
 
 **Figure 11:** Steam Tactical RPG Game Releases by Month [[23]](#References)
 
-As seen in figure 11, tactical RPG games are released at a rate of approximately 30 per month. This indicates that while the genre is growing in popularity, it remains more selective compared to other genres. Developers are focusing on delivering high-quality content, with intricate strategy, character progression, and narrative depth. The relatively lower release rate reflects the time and effort needed to create these complex, story-driven games that offer a rich experience for players.
+Figure 11 shows that tactical RPGs are released at an approximate rate of 30 titles a month. This proves that while the genre is picking up, it still is more selective than most. Developers are focused on releasing better content with deep strategies, character progressions, and storytelling. The relatively lower number of releases reflects the fact that such deep storytelling games take their time to make and polish. 
 
 ### 6.1.3 Roguelike
-Roguelike is a style of role-playing game traditionally characterized by a dungeon crawl through procedurally generated levels, turn-based gameplay, grid-based movement, and permanent death of the player character. [[24]](#References)
+The roguelike is a class of role-playing video game that traditionally features a dungeon crawl through procedurally generated levels, turn-based gameplay, grid-based movement, and permanent death of the player character. [[24]](#References)
 
 ![](https://github.com/user-attachments/assets/b17e0e0b-f51a-4a93-acfd-4aefdfd81fe0)
 
 **Figure 12:** Most Played Roguelike games (14.11.2024)[[25]](#References)
 
-As seen in figure 12, Don't Starve Together, a popular rogue-like game, has surpassed 100,000 peak players. This achievement demonstrates the game’s wide appeal, combining survival elements with the unpredictability of roguelike gameplay. Its frequent updates, cooperative features, and challenging mechanics have contributed to its success, making it a significant title in the roguelike genre. This milestone highlights the game's ability to engage a large player base over time.
+As illustrated in Figure 12, the rogue-like game Don't Starve Together has reached over 100,000 peak players. That goes to show its mass appeal by marrying survival elements with the unpredictability of roguelike gameplay. Its frequent updates, cooperative features, and tough mechanics have contributed to its success and ensured its status as a big roguelike title. This milestone shows the capability of this game to consistently attract a massive player base. 
 
 ## 6.2. Preferred Tools Statistics
 ### 6.2.1. Unity Statistics
@@ -247,7 +236,7 @@ As seen in figure 12, Don't Starve Together, a popular rogue-like game, has surp
 
 **Figure 13:** Unity Usage Statistics [[27]](#References)
 
-Figure 13 shows that Unity’s usage has significantly increased since its release in 2008. It quickly gained popularity, especially in game development, and by 2023, it had become a go-to platform for developers worldwide. By 2024, Unity's adoption spread beyond gaming, becoming a key tool in education, simulations, and architectural visualization. This growth is attributed to Unity's powerful features and accessible platforms, making it a versatile tool across various industries.
+Figure 13 shows the high growth of Unity since it was released in the year 2008. It suddenly began to rise and, particularly in game development, became a vital tool in which many developers from around the world plunged by 2023. In 2024, Unity started getting used not only in game development but also for educational purposes, simulations, and architectural visualization. Such sudden growth was the result of its strong features combined with accessible platforms that can work on a number of systems easily. 
 
 ### 6.2.2 Visual Studio Statistics
 
@@ -255,16 +244,16 @@ Figure 13 shows that Unity’s usage has significantly increased since its relea
 
 **Figure 14:** Visual Studio Statistics [[28]](#References)
 
-As seen in figure 14, Visual Studio holds a 27.6% share of the developer tools market, reflecting its popularity among developers. However, the "Others" category accounts for 72.4%, showing that many developers still prefer other IDEs and tools. This suggests that while Visual Studio remains a dominant choice, the development tool landscape is diverse, with various options catering to different needs and preferences.
+From figure 14, the market share of Visual Studio stands at 27.6%, indicating that it is among the most widely used IDEs among developers. The "Others" are 72.4%, meaning that a lot of developers still use other IDEs and tools. That means even though Visual Studio is one of the leading choices, the landscape of development tools is so varied, with different tools fitting different needs and preferences. 
 
 # 7. Inspired and Similar Projects
-In game development, referencing and analyzing similar projects provides essential insights for refinement and innovation. "Rule and Munus" can be compared to turn-based strategy games and RPGs like "Loop Hero," "Civilization VI," "Divinity: Original Sin 2," and "Swords and Sandals," all of which have influenced its gameplay and mechanics. Each of these games has set standards in town-building, character progression, and AI-driven gameplay, offering both inspiration and points of contrast for the unique aspects of "Rule and Munus."
+Looking through examples of other, similar works gives valuable insight during refinement and in innovating new concepts within a game. The most immediate inspirations are "Rule and Munus", which relates with turn-based strategies and RPGs: "Loop Hero", "Civilization VI", "Divinity: Original Sin 2", and "Swords and Sandals" did their parts for inspiration with mechanics and in-game events. Each of these games has set standards in town-building, character development, and AI-driven gameplay and thus provided both inspiration and points of contrast for the unique aspects of "Rule and Munus." 
 
 ## 7.1. How We Are Different
-"Rule and Munus" differentiates itself by blending roguelike mechanics with a robust town-building component, creating a gameplay loop where players not only focus on combat but also on the strategic growth of their town. Unlike traditional turn-based games, this project emphasizes decision-making with consequences that affect town resources, individual character growth, and subsequent rounds. Additionally, integrating a dice-roll system for combat actions provides a layer of unpredictability, reminiscent of tabletop RPGs, but tailored for a digital, replayable experience.
+"Rule and Munus" is unique because it combines the mechanics of a roguelike game with a strong town-building feature. It therefore offers a gameplay loop wherein players will be concerned with combat but also with the strategic growth of their town. Unlike turn-based games, this project puts the emphasis on decision-making with consequences throughout on town resources, character growth, and into subsequent rounds. Again, a dice-roll-based system for combat actions brings that layer of randomness more familiar to the tabletop RPG but is developed in its execution for a digital, replayable game. 
 
 ## 7.2. What We Improved and Can Improve
-We improved existing models by refining the balance between chance (dice rolls) and strategy. Unlike "Swords and Sandals," where combat can become repetitive, “Rule and Munus” introduces randomized events that affect town-building, encouraging players to think beyond individual encounters and plan long-term. There is potential to further enhance NPC intelligence and decision-making, allowing for more adaptive challenges. Adding more unique character skill trees and options for resource management could further deepen the strategic elements of town-building and combat.
+We improved existing models by refining the balance between chance-namely, dice rolls-and strategy. Whereas in "Swords and Sandals," the fights start to get a little repetitive, "Rule and Munus" offers randomized events in town-building that force one to strategize for the long run rather than just preparing for a single encounter. Further development in NPC intelligence and decision-making for adapting challenges is possible. Increasing the number of unique character skill trees and options in resource management may further enhance strategic depth in town-building and combat. 
 
 ## 7.3. Inspired Features
 Key features inspired by other games include:
@@ -274,9 +263,7 @@ Key features inspired by other games include:
 Integrating these elements into "Rule and Munus" allows us to blend familiar mechanics with novel interactions, positioning the game as a fresh take within the turn-based, strategy, and RPG genres.
 
 # 8. Our Project Goals:
-The goal of this game is to develop an AI-based strategy role-playing game (RPG). In our game, the AI will be capable of adapting and evolving based on the player’s in-game behavior. This feature will analyze the player's strategies and create a more dynamic and challenging experience within the game world.
-The player, acting as a gladiator, must develop both themselves and their village. The ultimate goal of the gladiator is to defeat the king, who continually develops and strengthens himself using AI. This process will enhance the strategic depth of the game while offering players an exciting and challenging experience.
-The game aims to engage the player continuously with its rich story, high levels of competition, impressive visuals, and atmospheric music.
+The goal of this game is to develop an AI-based strategy RPG. In our game, the AI will be able to adapt and evolve based on the player's in-game behavior. It would analyze the player's strategies and create a far more dynamic and challenging in-game experience. The player will play the role of a gladiator who develops himself and his village. The ultimate goal of the gladiator is to defeat the king, who, through AI, develops and strengthens himself constantly. This process will give more strategic depth to the game and simultaneously provide players with an exciting and challenging experience. The game tries to keep the player in it with its rich storyline, high levels of competitiveness, great visuals, and atmospheric music. 
 
 ## 8.1. Market Goals (On Steam Platform):
 * Achieve over 85% positive reviews: We aim to offer a high-quality gaming experience that will be well-received by players and gather positive feedback.
