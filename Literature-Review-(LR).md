@@ -18,7 +18,7 @@ Most modern game projects try to engage players more and more with interactive s
 
 # AI in Game Development
 ## 4.1 What is AI?
-AI is a technology area that outlays computers and machines to perform tasks that typically require human intelligence, including learning, comprehension, problem-solving, decision-making, creativity, and autonomy. [1] Not only does AI perform complex tasks, but it also updates itself, an evolutionary process of learning in nature. Nowadays, it is increasingly well-known to open new possibilities, especially in game design, character development, and player behavior analysis. 
+AI is a technology area that outlays computers and machines to perform tasks that typically require human intelligence, including learning, comprehension, problem-solving, decision-making, creativity, and autonomy. [[1]] Not only does AI perform complex tasks, but it also updates itself, an evolutionary process of learning in nature. Nowadays, it is increasingly well-known to open new possibilities, especially in game design, character development, and player behavior analysis. 
 ## 4.2 Machine Learning and Its Working Principle
 Machine learning is a subset of artificial intelligence and computer science that imparts the abilities of human learning to machines using data and algorithms. A generic ML algorithm basically comprises three components: a decision process for pattern recognition, an error function to evaluate the accuracy of prediction, and a model optimization process that keeps adjusting weights to enhance the accuracy of the model. The algorithm iteratively updates itself based on training data to make more accurate predictions over time. [[2]] (#References)
 
