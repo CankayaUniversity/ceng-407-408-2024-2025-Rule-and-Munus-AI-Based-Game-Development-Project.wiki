@@ -4,8 +4,10 @@
 Rule and Munus is a single-player, turn-based strategy game blending tactical RPG and roguelike elements, set in a isometric world.The game’s highlight is its dynamic AI opponent that grows alongside the player, the King of the Gladiators, which shares player actions, and serves as the challenging opponent. Dice-based mechanics add an element of chance, influencing everything from crafting outcomes to combat scenarios. By combining resource management, dice mechanics, and adaptive AI, the project aims to deliver a unique, replayable experience that challenges players’ tactical and strategic skills.
 
 
-# Work Plan
+# Work Plan 407
 ![WorkPlan](https://github.com/user-attachments/assets/bf3a5920-4244-44a3-aa52-7d5218f25a9e)
+# Work Plan 408
+![workplan_408](https://github.com/user-attachments/assets/564ebdaa-4274-4f02-834f-ede566a35f65)
 
 # Documents
 * [Literature Review](https://github.com/CankayaUniversity/ceng-407-408-2024-2025-Rule-and-Munus-AI-Based-Game-Development-Project/wiki/Literature-Review-(LR))
