@@ -1,2 +1,2 @@
 # Rule and Munus Web Site
-https://s00semih.wixsite.com/rule-and-munus-5
+https://s00semih.wixsite.com/ruleandmunus-1
