@@ -5,7 +5,8 @@ Rule and Munus is a single-player, turn-based strategy game blending tactical RP
 
 
 # Work Plan 407
-![WorkPlan](https://github.com/user-attachments/assets/bf3a5920-4244-44a3-aa52-7d5218f25a9e)
+![workplan407](https://github.com/user-attachments/assets/6535576d-4400-4086-a902-9985ddd4236a)
+
 # Work Plan 408
 ![workplan_408](https://github.com/user-attachments/assets/564ebdaa-4274-4f02-834f-ede566a35f65)
 
