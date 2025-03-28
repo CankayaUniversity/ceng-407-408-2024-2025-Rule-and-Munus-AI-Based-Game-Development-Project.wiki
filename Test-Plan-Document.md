@@ -503,7 +503,7 @@ AI should behave as realistically as possible. AI behaviors will be tested under
 # 6        Detailed Test Cases
 ## 6.1              GUI.S_STRT_BTN.01
 
-| TC ID       |   GUI.PLY_BTN.01      |                                                                  |
+| TC ID       |   GUI.PLY_BTN.01      |                                                                 
 |-------------|--------------|
 | Purpose    |     Opens the game menu from the main menu     |
 | Requirements|     2.1.1    |
