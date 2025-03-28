@@ -12,33 +12,22 @@ This document is a guideline to the users that are chosen as testers and develop
 The scope of the document is determining the outline of the test plan, test design specifications and the test cases by considering the use cases.
 
 ## 1.4 Terminology
-{| class="wikitable"
-|+ Acronyms and Definitions
-|-
-! Acronym !! Definition
-|-
-| GUI || Graphical User Interface
-|-
-| AI || Artificial Intelligence
-|-
-| PP || Peace Phase
-|-
-| WP || War Phase
-|-
-| STR || Strength
-|-
-| DEX || Dexterity
-|-
-| INT || Intelligence
-|-
-| WIS || Wisdom
-|-
-| CON || Constitution
-|-
-| CHA || Charisma
-|-
-| AB || AI Behaviour(s)
-|}
+
+| Acronym | Definition |
+| --- | --- |
+| GUI| Graphical User Interface (GUI) |
+| AI| Artificial Intelligent|
+| PP| Peace Phase |
+| WP| War Phase |
+| STR| Strength |
+| DEX| Dexterity |
+| INT| Intelligence |
+| WIS| Wisdom |
+| CON| Constitution|
+| CHA| Charisma |
+| AB| AI Behaviour(s) |
+
+
 
 # 2. FEATURES TO BE TESTED 
 ## 2.1 Graphical User Interface (GUI) 
@@ -99,37 +88,9 @@ AI should behave as realistically as possible. AI behaviors will be tested under
 |}
 
 ### 5.1.2 Test Cases 
-{| class="wikitable"
-|+ GUI Test Cases
-|-
-! TC ID !! Requirements !! Priority !! Scenario Description
-|-
-| GUI.PLY_BTN.01 || 2.1.1 || H || Click "Play" button in the main menu, the game menu appears.
-|-
-| GUI.STTS_BTN.01 || 2.1.2 || M || Click "Settings" button, the settings menu appears.
-|-
-| GUI.CRD_BTN.01 || 2.1.3 || L || Click "Credits" button, project members are displayed.
-|-
-| GUI.BACK_BTN.01 || 2.1.4 || H || Click "Back" button, returns to the previous menu.
-|-
-| GUI.SND_ADJ_BAR.01 || 2.1.5 || M || Adjust "Sound Adjustment" bar, modifies sound levels.
-|-
-| GUI.GRP_ADJ_BTN.01 || 2.1.6 || M || Click "Graphics" button, options are displayed.
-|-
-| GUI.CNT_BTN.01 || 2.1.7 || H || Click "Continue" button, resumes saved game.
-|-
-| GUI.NW_GM_BTN.01 || 2.1.8 || M || Click "New Game" button, new game menu appears.
-|-
-| GUI.NM_SPCF_TXT_BAR.01 || 2.1.9 || M || Click name input bar, enter text.
-|-
-| GUI.CLS_SLC_DRP_MEN.01 || 2.1.10 || M || Click "Class" button, select a class.
-|-
-| GUI.RC_SLC_DRP_MEN.01 || 2.1.11 || M || Click "Race" button, select a race.
-|-
-| GUI.ATT_PT_INC_RDC_BTN.01 || 2.1.12 || H || Click "+" or "-" buttons, adjusts attributes.
-|-
-| GUI.STRT_BTN.01 || 2.1.13 || H || Click "Start" button, game begins.
-|}
+| TC ID          | Requirements | Priority | Scenario Description                                                                                       |
+| -------------- | ------------ | -------- | ---------------------------------------------------------------------------------------------------------- |
+| GUI.PLY_BTN.01 | 2.1.1        | H        | Click the “Play” button in the main menu. The game menu will appear with “Continue” and “New Game” buttons. |
 
 
 
