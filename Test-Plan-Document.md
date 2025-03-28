@@ -1,13 +1,9 @@
 
 # 1. INTRODUCTION 
 ## 1.1 Version Control 
-{| class="wikitable"
-|+ Version History
-|-
-! Version No !! Description of Changes !! Date
-|-
-| 1.0 || First Version || March 28, 2025
-|}
+| Version No | Description of Changes| Date |
+| --- | --- |
+| 1.0 | First Version |March 28, 2025|
 
 ## 1.2 Overview 
 This document is a guideline to the users that are chosen as testers and developers of the project itself.
