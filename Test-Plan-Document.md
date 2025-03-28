@@ -59,79 +59,79 @@ AI should behave as realistically as possible. AI behaviors will be tested under
 ### 5.1.1 Subfeatures to be tested
 
 #### 5.1.1.1 Play Button (GUI.PLY_BTN)
-- **Test Case**: Player can click the “Play” button in the main menu. Then the game menu will appear with two buttons: “Continue” and “New Game” to select.
+- Player can click the “Play” button in the main menu. Then the game menu will appear with two buttons: “Continue” and “New Game” to select.
 
 #### 5.1.1.2 Setting Button (GUI.STTS_BTN)
-- **Test Case**: Player can click the “Setting” button in the main menu. Then the settings menu will appear, containing the “Credits” button and the “Sound Adjustment” bar.
+- Player can click the “Setting” button in the main menu. Then the settings menu will appear, containing the “Credits” button and the “Sound Adjustment” bar.
 
 #### 5.1.1.3 Credits Button (GUI.CRD_BTN)
-- **Test Case**: Player can click the “Credits” button in the settings menu. A panel will be displayed showing the project members and advisors.
+- Player can click the “Credits” button in the settings menu. A panel will be displayed showing the project members and advisors.
 
 #### 5.1.1.4 Back Button (GUI.BACK_BTN)
-- **Test Case**: Player can click the “Back” button that appears in all menus except the main menu. Clicking it will return the player to the previous menu.
+- Player can click the “Back” button that appears in all menus except the main menu. Clicking it will return the player to the previous menu.
 
 #### 5.1.1.5 Sound Adjustment Bar (GUI.SND_ADJ_BAR)
-- **Test Case**: Player can drag the button on the “Sound Adjustment” bar in the settings menu. This will adjust both music and effect sounds.
+- Player can drag the button on the “Sound Adjustment” bar in the settings menu. This will adjust both music and effect sounds.
 
 #### 5.1.1.6 Graphical Adjustment Button(s) (GUI.GRP_ADJ_BTN)
-- **Test Case**: Player can click the “Graphics” button(s) in the settings menu. They can choose between “low,” “medium,” or “high” graphics settings.
+- Player can click the “Graphics” button(s) in the settings menu. They can choose between “low,” “medium,” or “high” graphics settings.
 
 #### 5.1.1.7 Continue Button (GUI.CNT_BTN)
-- **Test Case**: Player can click the “Continue” button in the game menu to continue the game from the last save. This button will only be available if there is a saved game.
+- Player can click the “Continue” button in the game menu to continue the game from the last save. This button will only be available if there is a saved game.
 
 #### 5.1.1.8 New Game Button (GUI.NW_GM_BTN)
-- **Test Case**: Player can click the “New Game” button in the game menu to start a new game. The new game menu will then appear, with the option to select character attributes.
+- Player can click the “New Game” button in the game menu to start a new game. The new game menu will then appear, with the option to select character attributes.
 
 #### 5.1.1.9 Name Specification Text Bar (GUI.NM_SPCF_TXT_BAR)
-- **Test Case**: Player can click the “Name” text bar in the new game menu and enter a string for the character's name.
+- Player can click the “Name” text bar in the new game menu and enter a string for the character's name.
 
 #### 5.1.1.10 Class Selection Dropdown Menu (GUI.CLS_SLC_DRP_MEN)
-- **Test Case**: Player can click the “Class” button in the new game menu to select a character class.
+- Player can click the “Class” button in the new game menu to select a character class.
 
 #### 5.1.1.11 Race Selection Dropdown Menu (GUI.RC_SLC_DRP_MEN)
-- **Test Case**: Player can click the “Race” button in the new game menu to select a race for their character.
+- Player can click the “Race” button in the new game menu to select a race for their character.
 
 #### 5.1.1.12 Attribute Point Increase/Reduce Button(s) (GUI.ATT_PT_INC_RDC_BTN)
-- **Test Case**: Player can click the “+” or “-” buttons next to each attribute in the new game menu to increase or decrease the attribute points allocated.
+- Player can click the “+” or “-” buttons next to each attribute in the new game menu to increase or decrease the attribute points allocated.
 
 #### 5.1.1.13 Start Button (GUI.STRT_BTN)
-- **Test Case**: Player can click the “Start” button in the new game menu to begin the game. This button will only be available after the player has filled in all the required character preferences.
+- Player can click the “Start” button in the new game menu to begin the game. This button will only be available after the player has filled in all the required character preferences.
 
 #### 5.1.1.14 Display Health, Stamina and Level Panel (GUI.DSPL_PRPS_PNL)
-- **Test Case**: A panel displaying the character’s current “Level,” “Health,” and “Stamina” will appear on the left corner of the screen.
+- A panel displaying the character’s current “Level,” “Health,” and “Stamina” will appear on the left corner of the screen.
 
 #### 5.1.1.15 Inventory Indicator (GUI.INV_INDC)
-- **Test Case**: An indicator with a bag icon will appear. Clicking on it will open the player’s “Inventory” menu.
+- An indicator with a bag icon will appear. Clicking on it will open the player’s “Inventory” menu.
 
 #### 5.1.1.16 Drop Item Button (GUI.DRP_ITM_BTN)
-- **Test Case**: Player can click the “Drop” button next to an item in the inventory, which will remove the item and destroy it.
+- Player can click the “Drop” button next to an item in the inventory, which will remove the item and destroy it.
 
 #### 5.1.1.17 Building Interaction Button (GUI.BLD_INTR_BTN)
-- **Test Case**: Player can click the “Interaction” button next to a building. This will open a building-specific interaction panel.
+- Player can click the “Interaction” button next to a building. This will open a building-specific interaction panel.
 
 #### 5.1.1.18 Build Button (GUI.BLD_BTN)
-- **Test Case**: Player can click the “Build” button on a building interaction panel to begin construction.
+- Player can click the “Build” button on a building interaction panel to begin construction.
 
 #### 5.1.1.19 Upgrade Button (GUI.UPGRD_BTN)
-- **Test Case**: Player can click the “Upgrade” button on a building interaction panel to upgrade the building.
+- Player can click the “Upgrade” button on a building interaction panel to upgrade the building.
 
 #### 5.1.1.20 Blacksmith Panel (GUI.BLSM_PNL)
-- **Test Case**: A panel will display with “Craft Item” buttons under the corresponding item slots. Each button will show the cost of crafting each item.
+- A panel will display with “Craft Item” buttons under the corresponding item slots. Each button will show the cost of crafting each item.
 
 #### 5.1.1.21 Craft Item Button (GUI.CRFT_ITM_BTN)
-- **Test Case**: Player can click the “Craft Item” button of an item slot. Each button will only be interactable if the player has the required materials.
+- Player can click the “Craft Item” button of an item slot. Each button will only be interactable if the player has the required materials.
 
 #### 5.1.1.22 Market Panel (GUI.MRKT_PNL)
-- **Test Case**: A market panel will be displayed, containing the “Sell Item” and “Buy Item” buttons for each item, along with their costs.
+- A market panel will be displayed, containing the “Sell Item” and “Buy Item” buttons for each item, along with their costs.
 
 #### 5.1.1.23 Sell Item Button (GUI.SLL_ITM_BTN)
-- **Test Case**: Player can click the “Sell Item” button next to an item. The item will be removed from the inventory and the player’s stock will be increased by its material value.
+- Player can click the “Sell Item” button next to an item. The item will be removed from the inventory and the player’s stock will be increased by its material value.
 
 #### 5.1.1.24 Buy Item Button (GUI.BY_ITM_BTN)
-- **Test Case**: Player can click the “Buy Item” button next to an item. The item will be added to the inventory and its cost will be subtracted from the player’s stock.
+- Player can click the “Buy Item” button next to an item. The item will be added to the inventory and its cost will be subtracted from the player’s stock.
 
 #### 5.1.1.25 Display Opponent Information Panel (GUI.DSPL_OPP_INF_PNL)
-- **Test Case**: A panel containing the current “Health,” “Stamina,” and “Level” of the opponent will be displayed on the upper-right corner of the “War Scene”.
+- A panel containing the current “Health,” “Stamina,” and “Level” of the opponent will be displayed on the upper-right corner of the “War Scene”.
 
 
 ### 5.1.2 Test Cases 
