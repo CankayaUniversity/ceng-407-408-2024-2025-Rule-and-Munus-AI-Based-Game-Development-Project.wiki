@@ -91,9 +91,13 @@ AI should behave as realistically as possible. AI behaviors will be tested under
 | TC ID          | Requirements | Priority | Scenario Description                                                                                       |
 | -------------- | ------------ | -------- | ---------------------------------------------------------------------------------------------------------- |
 | GUI.PLY_BTN.01 | 2.1.1        | H        | Click the “Play” button in the main menu. The game menu will appear with “Continue” and “New Game” buttons. |
+
+
 | TC ID          | Requirements | Priority | Scenario Description                                                                                       |
 | -------------- | ------------ | -------- | ---------------------------------------------------------------------------------------------------------- |
 | GUI.STTS_BTN.01 | 2.1.2        | M        | Click the "Setting" button in the main menu. The settings menu appears with "Credits" and "Sound Adjustment" options. |
+
+
 | TC ID          | Requirements | Priority | Scenario Description                                                                                       |
 | -------------- | ------------ | -------- | ---------------------------------------------------------------------------------------------------------- |
 | GUI.CRD_BTN.01 | 2.1.3        | L        | Click the "Credits" button in the settings menu. Project members and advisors are displayed.                |
@@ -112,6 +116,8 @@ AI should behave as realistically as possible. AI behaviors will be tested under
 | TC ID          | Requirements | Priority | Scenario Description                                                                                       |
 | -------------- | ------------ | -------- | ---------------------------------------------------------------------------------------------------------- |
 | GUI.SND_ADJ_BAR.01 | 2.1.5    | M        | Drag the "Sound Adjustment" bar in the settings menu. Adjusts both music and effect sounds.                |
+
+
 | TC ID          | Requirements | Priority | Scenario Description                                                                                       |
 | -------------- | ------------ | -------- | ---------------------------------------------------------------------------------------------------------- |
 | GUI.GRP_ADJ_BTN.01 | 2.1.6    | M        | Click the "Graphics" button in the settings menu. Options "Low", "Medium", and "High" are displayed.        |
