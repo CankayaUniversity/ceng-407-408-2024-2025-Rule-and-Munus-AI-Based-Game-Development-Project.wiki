@@ -992,4 +992,388 @@ AI should behave as realistically as possible. AI behaviors will be tested under
 | **Setup**                         | Player is in-game and in the town.                              |
 | **Procedure**                     | [A01] Click the inventory icon.                                 |
 |                                   | [V01] Inventory opens with item slots visible.                  |
-| **Cleanup**                       | Close the inventory window.      
+| **Cleanup**                       | Close the inventory window.  
+
+## 6.31 PP.INV.02
+
+| **TC ID**                        | PP.INV.02                                                        |
+|-----------------------------------|------------------------------------------------------------------|
+| **Purpose**                       | Drops an item from the inventory.                                |
+| **Requirements**                  | 2.2.4                                                            |
+| **Priority**                      | Medium                                                           |
+| **Estimated Time Needed**         | 1 Minute                                                         |
+| **Dependency**                    | Player has at least one item in inventory.                       |
+| **Setup**                         | Inventory is open.                                               |
+| **Procedure**                     | [A01] Select an item.                                            |
+|                                   | [A02] Click the "Drop" button.                                   |
+|                                   | [V01] Item is removed from inventory and is no longer accessible. |
+| **Cleanup**                       | -                                                                |
+
+---
+
+## 6.32 PP.INV.03
+
+| **TC ID**                        | PP.INV.03                                                        |
+|-----------------------------------|------------------------------------------------------------------|
+| **Purpose**                       | Equips or unequips an item.                                      |
+| **Requirements**                  | 2.2.4                                                            |
+| **Priority**                      | Medium                                                           |
+| **Estimated Time Needed**         | 2 Minutes                                                        |
+| **Dependency**                    | Equipment slot is available.                                     |
+| **Setup**                         | Inventory is open, equipment exists.                              |
+| **Procedure**                     | [A01] Click an item to equip.                                    |
+|                                   | [A02] Click again to unequip.                                    |
+|                                   | [V01] Equipped items show stat bonuses.                          |
+|                                   | [V02] Unequipped items return to inventory.                      |
+| **Cleanup**                       | Close inventory.                                                 |
+
+---
+
+## 6.33 PP.TUT.01
+
+| **TC ID**                        | PP.TUT.01                                                        |
+|-----------------------------------|------------------------------------------------------------------|
+| **Purpose**                       | Displays the tutorial when Peace Phase begins.                   |
+| **Requirements**                  | 2.2.5                                                            |
+| **Priority**                      | High                                                             |
+| **Estimated Time Needed**         | 1 Minute                                                         |
+| **Dependency**                    | Tutorial option is enabled.                                      |
+| **Setup**                         | Game is started with tutorial setting active.                    |
+| **Procedure**                     | [A01] Begin a new game.                                          |
+|                                   | [A02] Roll the dice and observe the result.                       |
+|                                   | [V01] Tutorial panel appears with instructions.                  |
+| **Cleanup**                       | - Skip or complete tutorial.                                     |
+
+---
+
+## 6.34 PP.TUT.02
+
+| **TC ID**                        | PP.TUT.02                                                        |
+|-----------------------------------|------------------------------------------------------------------|
+| **Purpose**                       | Allows the player to skip the tutorial.                          |
+| **Requirements**                  | 2.2.5                                                            |
+| **Priority**                      | Low                                                              |
+| **Estimated Time Needed**         | 1 Minute                                                         |
+| **Dependency**                    | Tutorial is active.                                              |
+| **Setup**                         | Tutorial is in progress.                                         |
+| **Procedure**                     | [A01] Click the “Skip” button.                                   |
+|                                   | [V01] Player exits tutorial and resumes game normally.           |
+| **Cleanup**                       | Continue to Peace Phase.                                         |
+
+---
+
+## 6.35 PP.TUT.03
+
+| **TC ID**                        | PP.TUT.03                                                        |
+|-----------------------------------|------------------------------------------------------------------|
+| **Purpose**                       | Completes tutorial steps and transitions to Peace Phase.         |
+| **Requirements**                  | 2.2.5                                                            |
+| **Priority**                      | Low                                                              |
+| **Estimated Time Needed**         | 2 Minutes                                                        |
+| **Dependency**                    | Tutorial must be active and followed.                            |
+| **Setup**                         | Tutorial is in progress.                                         |
+| **Procedure**                     | [A01] Follow tutorial instructions step by step.                 |
+|                                   | [V01] Completion message appears and tutorial ends.              |
+| **Cleanup**                       | Game continues in Peace Phase.                                   |
+
+---
+
+## 6.36 WP.G.01
+
+| **TC ID**                        | WP.G.01                                                          |
+|-----------------------------------|------------------------------------------------------------------|
+| **Purpose**                       | Player gathers resource materials and determines if an encounter occurs by rolling dice. |
+| **Requirements**                  | 2.3.1                                                            |
+| **Priority**                      | High                                                             |
+| **Estimated Time Needed**         | 3 Minutes                                                        |
+| **Dependency**                    | Player must be in a resource-gathering area.                     |
+| **Setup**                         | Player has access to the dice-rolling mechanic.                  |
+| **Procedure**                     | [A01] Click the "Gather Resources" button or select the gathering option. |
+|                                   | [A02] Roll the dice and observe the result.                      |
+|                                   | [V01] If the result meets the encounter threshold, an opponent appears. |
+|                                   | [V02] If the result is below the threshold, resources are gathered successfully. |
+| **Cleanup**                       | -                                                                |
+
+---
+
+## 6.37 WP.OF.01
+
+| **TC ID**                        | TM.TQ.02                                                         |
+|-----------------------------------|------------------------------------------------------------------|
+| **Purpose**                       | Determines whether an opponent appears during resource gathering and allows the player to choose to fight or flee. |
+| **Requirements**                  | 2.3.2                                                            |
+| **Priority**                      | High                                                             |
+| **Estimated Time Needed**         | 5 Minutes                                                        |
+| **Dependency**                    | Player has rolled the dice during the gathering.                 |
+| **Setup**                         | Player is engaged in resource gathering.                         |
+| **Procedure**                     | [A01] Roll the dice and determine if an opponent appears.        |
+|                                   | [V01] If an opponent is found, a choice menu (fight/flee) is displayed. |
+|                                   | [V02] If the player selects "fight," combat begins.              |
+|                                   | [V03] If the player selects "flee," an escape sequence starts.  |
+| **Cleanup**                       | -                                                                |
+
+---
+
+## 6.38 WP.GC.01
+
+| **TC ID**                        | WP.GC.01                                                          |
+|-----------------------------------|------------------------------------------------------------------|
+| **Purpose**                       | Player enters the Colosseum to participate in a tournament.      |
+| **Requirements**                  | 2.3.3                                                            |
+| **Priority**                      | Medium                                                           |
+| **Estimated Time Needed**         | 2 Minutes                                                        |
+| **Dependency**                    | Colosseum must be accessible.                                    |
+| **Setup**                         | Player is outside the Colosseum.                                 |
+| **Procedure**                     | [A01] Select the option to enter the Colosseum.                   |
+|                                   | [V01] The player is transitioned to the Colosseum scene.          |
+|                                   | [V02] Tournament information (stages, rules) is displayed.       |
+| **Cleanup**                       | -                                                                |
+
+---
+
+## 6.39 WP.SC.01
+
+| **TC ID**                        | WP.SC.01                                                          |
+|-----------------------------------|------------------------------------------------------------------|
+| **Purpose**                       | Starts combat when the player enters a fight.                    |
+| **Requirements**                  | 2.3.4                                                            |
+| **Priority**                      | High                                                             |
+| **Estimated Time Needed**         | 3 Minutes                                                        |
+| **Dependency**                    | The player is in a battle encounter.                             |
+| **Setup**                         | An opponent is present.                                          |
+| **Procedure**                     | [A01] Initiate the combat.                                       |
+|                                   | [V01] Player and opponent take their respective combat stances.  |
+|                                   | [V02] Available combat actions (attack, defend) are displayed.   |
+| **Cleanup**                       | -                                                                |
+
+---
+
+## 6.40 WP.RD.01
+
+| **TC ID**                        | WP.RD.01                                                          |
+|-----------------------------------|------------------------------------------------------------------|
+| **Purpose**                       | The player rolls dice to determine outcomes in gathering, encounters, and battle. |
+| **Requirements**                  | 2.3.5                                                            |
+| **Priority**                      | High                                                             |
+| **Estimated Time Needed**         | 5 Minutes                                                        |
+| **Dependency**                    | Dice-rolling mechanics must be implemented.                      |
+| **Setup**                         | Player has an available dice roll.                               |
+| **Procedure**                     | [A01] Roll the dice in different scenarios (gathering, combat, escaping). |
+|                                   | [V01] The result determines material gain, enemy appearance, or success rate. |
+|                                   | [V02] If in combat, dice affects attack, defense, or escape probabilities. |
+| **Cleanup**                       | -                                                                |
+
+---
+
+## 6.41 WP.ACW.01
+
+| **TC ID**                        | WP.ACW.01                                                         |
+|-----------------------------------|------------------------------------------------------------------|
+| **Purpose**                       | The player attacks an opponent using the current weapon, and damage is calculated correctly. |
+| **Requirements**                  | 2.3.6                                                            |
+| **Priority**                      | High                                                             |
+| **Estimated Time Needed**         | 5 Minutes                                                        |
+| **Dependency**                    | Player is in combat and has a weapon equipped.                   |
+| **Setup**                         | Player has initiated a battle.                                   |
+| **Procedure**                     | [A01] Select the "Attack" option.                                 |
+|                                   | [V01] Damage calculation applies correctly based on weapon stats. |
+|                                   | [V02] Opponent’s health reduces accordingly.                      |
+| **Cleanup**                       | -                                                                |
+
+---
+
+## 6.42 WP.AS.01
+
+| **TC ID**                        | WP.AS.01                                                         |
+|-----------------------------------|------------------------------------------------------------------|
+| **Purpose**                       | The player attacks using a spell, consuming mana, and applying effects correctly. |
+| **Requirements**                  | 2.3.7                                                            |
+| **Priority**                      | High                                                             |
+| **Estimated Time Needed**         | 3 Minutes                                                        |
+| **Dependency**                    | Player has enough mana and a usable spell.                       |
+| **Setup**                         | Player is in combat.                                             |
+| **Procedure**                     | [A01] Select a spell attack.                                     |
+|                                   | [V01] Mana is consumed correctly.                                |
+|                                   | [V02] Spell effects (damage, debuffs, etc.) apply to the opponent. |
+| **Cleanup**                       | -                                                                |
+
+
+## 6.43 WP.M.01
+
+| **TC ID**                        | WP.M.01                                                         |
+|-----------------------------------|------------------------------------------------------------------|
+| **Purpose**                       | The player attacks using a spell, consuming mana, and applying effects correctly. |
+| **Requirements**                  | 2.3.8                                                            |
+| **Priority**                      | High                                                             |
+| **Estimated Time Needed**         | 3 Minutes                                                        |
+| **Dependency**                    | Player has enough mana and a usable spell.                       |
+| **Setup**                         | Movement of first person is scripted.                            |
+| **Procedure**                     | [A01] Select a spell attack.                                     |
+|                                   | [V01] Mana is consumed correctly.                                |
+|                                   | [V02] Spell effects (damage, debuffs, etc.) apply to the opponent. |
+| **Cleanup**                       | -                                                                |
+
+## 6.44 WP.M.02
+
+| **TC ID**                        | WP.M.02                                                         |
+|-----------------------------------|------------------------------------------------------------------|
+| **Purpose**                       | Player moves within the combat area for strategic positioning.  |
+| **Requirements**                  | 2.3.8                                                            |
+| **Priority**                      | Medium                                                            |
+| **Estimated Time Needed**         | 3 Minutes                                                        |
+| **Dependency**                    | Combat scene must allow movement.                                |
+| **Setup**                         | Player is in combat.                                             |
+| **Procedure**                     | [A01] Move left or right using the movement keys or buttons.    |
+|                                   | [V01] Player’s position updates accordingly.                     |
+|                                   | [V02] No unintended movement restrictions occur.                 |
+| **Cleanup**                       | -                                                                |
+
+## 6.45 WP.D.01
+
+| **TC ID**                        | WP.D.01                                                         |
+|-----------------------------------|------------------------------------------------------------------|
+| **Purpose**                       | The player takes defensive actions to reduce incoming damage.  |
+| **Requirements**                  | 2.3.9                                                            |
+| **Priority**                      | High                                                             |
+| **Estimated Time Needed**         | 3 Minutes                                                        |
+| **Dependency**                    | Player is in combat.                                             |
+| **Setup**                         | Opponent is preparing to attack.                                 |
+| **Procedure**                     | [A01] Select the "Defend" action.                                |
+|                                   | [V01] Incoming damage is reduced based on the defense calculation. |
+|                                   | [V02] Defensive stance is visually represented.                  |
+| **Cleanup**                       | -                                                                |
+
+## 6.46 WP.ET.01
+
+| **TC ID**                        | WP.ET.01                                                         |
+|-----------------------------------|------------------------------------------------------------------|
+| **Purpose**                       | Ends the player's turn when actions are used up or manually ended. |
+| **Requirements**                  | 2.3.10                                                           |
+| **Priority**                      | Medium                                                           |
+| **Estimated Time Needed**         | 3 Minutes                                                        |
+| **Dependency**                    | Turn-based combat system must be implemented.                    |
+| **Setup**                         | Player is in combat                                              |
+| **Procedure**                     | [A01] Use all available actions or manually end turn.            |
+|                                   | [V01] Control shifts to the opponent.                            |
+|                                   | [V02] UI updates to reflect turn transition.                     |
+| **Cleanup**                       | -                                                                |
+
+## 6.47 WP.FP.01
+
+| **TC ID**                        | WP.FP.01                                                         |
+|-----------------------------------|------------------------------------------------------------------|
+| **Purpose**                       | Player completes the battle phase and either advances or returns to the city. |
+| **Requirements**                  | 2.3.11                                                           |
+| **Priority**                      | High                                                             |
+| **Estimated Time Needed**         | 3 Minutes                                                        |
+| **Dependency**                    | The player has won or lost the combat.                           |
+| **Setup**                         | Player is at the end of a battle.                                |
+| **Procedure**                     | [A01] If victorious, select to advance or return to the city.    |
+|                                   | [V01] If advancing, next battle phase loads.                     |
+|                                   | [V02] If returning, resources are correctly added.               |
+| **Cleanup**                       | -                                                                |
+## 6.48 AB.AC.01
+
+| **TC ID**                        | AB.AC.01                                                         |
+|-----------------------------------|------------------------------------------------------------------|
+| **Purpose**                       | The AI correctly accesses the PP and WP functions required to initiate a combat phase. |
+| **Requirements**                  | 2.4.1                                                            |
+| **Priority**                      | High                                                             |
+| **Estimated Time Needed**         | 2 Minutes                                                        |
+| **Dependency**                    | -                                                                |
+| **Setup**                         | The AI system is active and ready to initiate combat.            |
+| **Procedure**                     | [A01] Make sure the AI works in a combat scenario.               |
+|                                   | [A02] Trigger a combat phase where AI must access PP and WP functions. |
+|                                   | [V01] Verify that the AI correctly retrieves and implements the required functions. |
+| **Cleanup**                       | Reset AI combat phase parameters.                                |
+
+## 6.49 AB.MRD.CP.01
+
+| **TC ID**                        | AB.MRD.CP.01                                                     |
+|-----------------------------------|------------------------------------------------------------------|
+| **Purpose**                       | The AI successfully determines its strategy by taking into account the player's combat history. |
+| **Requirements**                  | 2.4.2.1                                                           |
+| **Priority**                      | Medium                                                           |
+| **Estimated Time Needed**         | 3 Minutes                                                        |
+| **Dependency**                    | Previous combat records must be available.                       |
+| **Setup**                         | The AI needs to have access to historical data regarding the player's past conflicts. |
+| **Procedure**                     | [A01] Start a new combat phase where AI must decide its strategy. |
+|                                   | [A02] Have the AI pull the player's past battle logs.            |
+|                                   | [V01] Verify that the AI adjusts its strategy based on historical data. |
+| **Cleanup**                       | Clear AI decision-making logs for the next test.                 |
+
+## 6.50 AB.MRD.AP.01
+
+| **TC ID**                        | AB.MRD.AP.01                                                     |
+|-----------------------------------|------------------------------------------------------------------|
+| **Purpose**                       | Artificial intelligence accurately analyzes the current situation, taking into account the characteristics of both the player and the opponent. |
+| **Requirements**                  | 2.4.2.2                                                           |
+| **Priority**                      | High                                                             |
+| **Estimated Time Needed**         | 3 Minutes                                                        |
+| **Dependency**                    | Player and opponent attributes must be correctly initialized.    |
+| **Setup**                         | AI is in an active combat scenario with access to opponent stats.|
+| **Procedure**                     | [A01] The AI loads the player's and opponent's characteristics.  |
+|                                   | [A02] The AI processes these attributes and determines an appropriate combat action. |
+|                                   | [V01] Verify that AI chooses an action based on real-time analytics. |
+| **Cleanup**                       | Reset AI decision-making for a new battle.                       |
+
+## 6.51 AB.MRD.AP.02
+
+| **TC ID**                        | AB.MRD.AP.02                                                     |
+|-----------------------------------|------------------------------------------------------------------|
+| **Purpose**                       | The AI underestimates the player's equipment, which leads to poor decisions. |
+| **Requirements**                  | 2.4.2.2                                                           |
+| **Priority**                      | High                                                             |
+| **Estimated Time Needed**         | 3 Minutes                                                        |
+| **Dependency**                    | AI decision-making process should be functional.                 |
+| **Setup**                         | AI is active in combat, but does not properly evaluate player equipment. |
+| **Procedure**                     | [A01] Initiate a battle scenario where AI must evaluate player stats. |
+|                                   | [A02] Make the AI incorrectly judge the effect of the player's equipment. |
+|                                   | [V01] Observe if AI selects a suboptimal strategy due to incorrect equipment analysis. |
+| **Cleanup**                       | Adjust AI evaluation parameters for the next test.              |
+
+## 6.52 AB.MRD.CF.01
+
+| **TC ID**                        | AB.MRD.CF.01                                                     |
+|-----------------------------------|------------------------------------------------------------------|
+| **Purpose**                       | AI successfully predicts the future consequences of its actions. |
+| **Requirements**                  | 2.4.2.3                                                           |
+| **Priority**                      | Low                                                              |
+| **Estimated Time Needed**         | 2 Minutes                                                        |
+| **Dependency**                    | -                                                                |
+| **Setup**                         | AI is active in combat with prediction logic in place.          |
+| **Procedure**                     | [A01] AI performs an action based on predicted future outcomes.  |
+|                                   | [A02] AI evaluates potential competitor reactions.               |
+|                                   | [V01] Verify AI selects an action that aligns with the predicted scenario. |
+| **Cleanup**                       | Clear AI decision logs.                                          |
+
+## 6.53 AB.MM.01
+
+| **TC ID**                        | AB.MM.01                                                         |
+|-----------------------------------|------------------------------------------------------------------|
+| **Purpose**                       | The AI may make an unexpected mistake during combat, for example, using an attack that is inappropriate for the situation. |
+| **Requirements**                  | 2.4.3                                                            |
+| **Priority**                      | Medium                                                           |
+| **Estimated Time Needed**         | 2 Minutes                                                        |
+| **Dependency**                    | -                                                                |
+| **Setup**                         | AI is active in combat and has multiple action choices.          |
+| **Procedure**                     | [A01] AI evaluates possible actions based on the combat scenario. |
+|                                   | [A02] AI selects an inappropriate attack action.                 |
+|                                   | [V01] Verify that the AI performs an action that a human might misinterpret. |
+| **Cleanup**                       | Reset AI for the next battle.                                    |
+
+## 6.54 AB.MM.02
+
+| **TC ID**                        | AB.MM.02                                                         |
+|-----------------------------------|------------------------------------------------------------------|
+| **Purpose**                       | The AI makes human-like mistakes, such as misjudging enemy capabilities. |
+| **Requirements**                  | 2.4.3                                                            |
+| **Priority**                      | Medium                                                           |
+| **Estimated Time Needed**         | 2 Minutes                                                        |
+| **Dependency**                    | AI decision-making must be functional.                           |
+| **Setup**                         | AI is in an active combat phase with access to opponent stats.   |
+| **Procedure**                     | [A01] AI analyzes the opponent’s stats.                           |
+|                                   | [A02] AI incorrectly estimates the opponent’s attack power.      |
+|                                   | [V01] Verify AI misjudges the opponent, leading to a tactical error. |
+| **Cleanup**                       | Reset AI evaluation logic.                                       |
+    
