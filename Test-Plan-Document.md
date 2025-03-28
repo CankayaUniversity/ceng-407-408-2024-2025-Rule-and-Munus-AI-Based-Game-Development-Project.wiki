@@ -500,18 +500,18 @@ AI should behave as realistically as possible. AI behaviors will be tested under
 | AB.MM.02    | 2.4.3        | M        | AI makes human-like mistakes, such as misjudging enemy capabilities.                    |
 
 
-# 6        Detailed Test Cases
-## 6.1              GUI.S_STRT_BTN.01
+# 6 Detailed Test Cases
+## 6.1 GUI.S_STRT_BTN.01
 
-| TC ID       |   GUI.PLY_BTN.01      |                                                                 
-|-------------|--------------|
-| Purpose    |     Opens the game menu from the main menu     |
-| Requirements|     2.1.1    |
-| Priority    |     High   |
-| Estimated Time Needed    |    1 Minutes   |
-| Dependency    |     Main menu is displayed.   |
-| Setup    |     Game is launched, and the main menu is visible.    |
-| Procedure    |    [A01] Click the "Play" button in the main menu.
-    [V01] The game menu appears with "Continue" and "New Game" buttons. |
-| Cleanup   |     Return to the main menu.   |
+| **TC ID**                        | GUI.PLY_BTN.01                                                  |
+|-----------------------------------|-----------------------------------------------------------------|
+| **Purpose**                       | Opens the game menu from the main menu.                         |
+| **Requirements**                  | 2.1.1                                                           |
+| **Priority**                      | High                                                            |
+| **Estimated Time Needed**         | 1 Minute                                                        |
+| **Dependency**                    | Main menu is displayed.                                         |
+| **Setup**                         | Game is launched, and the main menu is visible.                 |
+| **Procedure**                     | [A01] Click the "Play" button in the main menu.                 |
+|                                   | [V01] The game menu appears with "Continue" and "New Game" buttons. |
+| **Cleanup**                       | Return to the main menu.                                        |
 
