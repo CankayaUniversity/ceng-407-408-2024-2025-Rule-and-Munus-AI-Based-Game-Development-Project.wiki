@@ -265,9 +265,9 @@ AI should behave as realistically as possible. AI behaviors will be tested under
 | GUI.DSPL_OPP_INF_PNL.01 | 2.1.25 | H        | A panel that contains the current “Health”, “Stamina” and level information of the opponent will be displayed on the right upper corner of the “War Scene”. |
 
 
-# 5.2 Peace Phase (PP)
+## 5.2 Peace Phase (PP)
 
-## 5.2.1 Subfeatures to be tested
+### 5.2.1 Subfeatures to be tested
 
 #### 5.2.1.1 Town Management (PP.TM)
 - The player can build and upgrade buildings and interact with panels such as the Market and Blacksmith.
@@ -284,7 +284,7 @@ AI should behave as realistically as possible. AI behaviors will be tested under
 #### 5.2.1.5 Tutorial (PP.TUT)
 - If enabled, the tutorial panel is shown at the start of Peace Phase and can be skipped or completed by the player.
 
-# 5.2.2 Test Cases
+### 5.2.2 Test Cases
 
 
 
@@ -319,3 +319,125 @@ AI should behave as realistically as possible. AI behaviors will be tested under
 | PP.TUT.01  | 2.2.5        | H        | The tutorial appears when a new game starts with tutorial enabled. |
 | PP.TUT.02  | 2.2.5        | L        | The player skips the tutorial and enters the game.     |
 | PP.TUT.03  | 2.2.5        | L        | The player completes all tutorial steps and continues to the Peace Phase. |
+
+
+## 5.3 War Phase (WP)
+
+### 5.3.1 Subfeatures to be tested
+
+#### 5.3.1.1 Gathering (WP.G)
+- The player directs the process of collecting resource materials by rolling dice and determines whether an encounter will occur.
+
+#### 5.3.1.2 Opponent Founded (WP.OF)
+- The player determines whether an encounter has occurred during resource gathering and considers the option to fight or flee.
+
+#### 5.3.1.3 Going to the Colosseum (WP.GC)
+- The player goes to the Colosseum to join the tournament and progress through the stages.
+
+#### 5.3.1.4 Starting Combat (WP.SC)
+- When the combat starts, the player enters the fight by taking attacking or defending actions in accordance with the combat mechanics.
+
+#### 5.3.1.5 Rolling the Dice (WP.RD)
+- The player rolls dice to determine the process of gathering materials, enemy encounters, battle success rates (attack, defense, escape), and enemy types.
+
+#### 5.3.1.6 Attacking with the Current Weapon (WP.ACW)
+- The player attacks the opponent using his/her current weapon and the damage dealt to the opponent is calculated correctly.
+
+#### 5.3.1.7 Attack with a Spell (WP.AS)
+- The player attacks using spell mana and the spells' effects work correctly.
+
+#### 5.3.1.8 Movement (WP.M)
+- The player moves right or left in the combat area to position strategically.
+
+#### 5.3.1.9 Defending (WP.D)
+- The player takes defensive actions to reduce incoming damage and calculations are processed correctly.
+
+#### 5.3.1.10 Ending the Turn (WP.ET)
+- When the player runs out of available action points or manually ends his/her round, the transition to the next round occurs smoothly.
+
+#### 5.3.1.11 Finish Phase (WP.FP)
+- The player can complete the battle phase, advance to the next phase in the Colosseum, or return to the city with the collected resources.
+
+
+### 5.3.2 Test Cases
+
+
+
+| TC ID    | Requirements | Priority | Scenario Description                                                                 |
+|----------|--------------|----------|---------------------------------------------------------------------------------------|
+| WP.G.01  | 2.3.1        | H        | The player collects resources by rolling the dice and gets the correct amount of resources. |
+| WP.G.02  | 2.3.1        | H        | The player collects resources by rolling dice and encounters an enemy.                |
+| WP.G.03  | 2.3.1        | M        | The player rolls the dice but fails to collect resources and does not receive any resources. |
+| WP.G.04  | 2.3.1        | H        | The player rolls dice, collects resources, and encounters enemies, but an error occurs during resource collection. |
+
+
+
+| TC ID    | Requirements | Priority | Scenario Description                                                                 |
+|----------|--------------|----------|---------------------------------------------------------------------------------------|
+| WP.OF.01 | 2.3.2        | H        | The player encounters an enemy and chooses to either fight or flee.                    |
+| WP.OF.02 | 2.3.2        | H        | The player encounters an enemy and chooses to fight, combat options become active.    |
+| WP.OF.03 | 2.3.2        | H        | If the player encounters an enemy and chooses the escape option, the player can successfully escape. |
+
+
+
+| TC ID    | Requirements | Priority | Scenario Description                                                                 |
+|----------|--------------|----------|---------------------------------------------------------------------------------------|
+| WP.GC.01 | 2.3.3        | H        | The player goes to the arena and selects the appropriate tournament stage to participate in. |
+| WP.GC.02 | 2.3.3        | H        | The player selects the appropriate tier in the arena to participate in the tournament, but has not reached the sufficient tier to participate in the tournament. |
+
+
+
+| TC ID    | Requirements | Priority | Scenario Description                                                                 |
+|----------|--------------|----------|---------------------------------------------------------------------------------------|
+| WP.SC.01 | 2.3.4        | H        | The player begins the battle and can perform the actions of attacking, defending, or moving. |
+| WP.SC.02 | 2.3.4        | H        | Accurate Reflection of Resources and the Situation of Shortage of Resources when War Begins. |
+
+
+
+| TC ID    | Requirements | Priority | Scenario Description                                                                 |
+|----------|--------------|----------|---------------------------------------------------------------------------------------|
+| WP.RD.01 | 2.3.5        | M        | The player rolls the dice and depending on the result, the resource collection process is affected accordingly. |
+| WP.RD.02 | 2.3.5        | M        | The player rolls the dice and the result triggers a combat encounter, affecting attack/defense rates. |
+| WP.RD.03 | 2.3.5        | M        | The player rolls the dice, but encounters an unexpected situation and the resource collection process is interrupted. |
+
+
+
+| TC ID    | Requirements | Priority | Scenario Description                                                                 |
+|----------|--------------|----------|---------------------------------------------------------------------------------------|
+| WP.ACW.01| 2.3.6        | H        | The player attacks using their current weapon and the damage calculation is done correctly. |
+| WP.ACW.02| 2.3.6        | H        | The player attacks an enemy and the damage taken is reduced due to the enemy's armor. Armor is an accurate calculation of how much the player will reduce the damage from their attack. |
+
+
+
+| TC ID    | Requirements | Priority | Scenario Description                                                                 |
+|----------|--------------|----------|---------------------------------------------------------------------------------------|
+| WP.ACS.01| 2.3.7        | M        | The player attacks using magic, and mana and magic effects are calculated correctly.    |
+| WP.ACS.02| 2.3.7        | M        | The player casts a spell, but the spell cast fails due to insufficient mana.           |
+| WP.ACS.03| 2.3.7        | M        | The player tries to use magic but the magic attack fails.                             |
+
+
+
+| TC ID    | Requirements | Priority | Scenario Description                                                                 |
+|----------|--------------|----------|---------------------------------------------------------------------------------------|
+| WP.M.01  | 2.3.8        | H        | The player moves left or right on the battlefield and takes strategic positions.      |
+| WP.M.02  | 2.3.8        | H        | The player wants to move but is stuck with movement restrictions.                     |
+
+
+
+| TC ID    | Requirements | Priority | Scenario Description                                                                 |
+|----------|--------------|----------|---------------------------------------------------------------------------------------|
+| WP.D.01  | 2.3.9        | H        | The player reduces damage by blocking incoming attacks and the calculations are made correctly, but is stuck with movement restrictions. |
+| WP.D.02  | 2.3.9        | H        | The player defends but the damage reduction calculation is incorrect.                |
+
+
+| TC ID    | Requirements | Priority | Scenario Description                                                                 |
+|----------|--------------|----------|---------------------------------------------------------------------------------------|
+| WP.ET.01 | 2.3.10       | H        | The player ends the round manually and moves on to the next stage without any problems. |
+| WP.ET.02 | 2.3.10       | H        | The player wants to end the round, but the phase transition system is faulty and cannot continue. |
+
+
+
+| TC ID    | Requirements | Priority | Scenario Description                                                                 |
+|----------|--------------|----------|---------------------------------------------------------------------------------------|
+| WP.FP.01 | 2.3.11       | H        | The player completes the battle phase. The player returns to the city with the resources he collected without any problems. |
+| WP.FP.02 | 2.3.11       | H        | The player completes the battle phase, checks the inventory in the city and correctly stores the resources the player has collected. |
