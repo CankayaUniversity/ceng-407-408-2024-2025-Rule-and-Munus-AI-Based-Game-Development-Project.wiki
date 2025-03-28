@@ -17,6 +17,8 @@ Rule and Munus is a single-player, turn-based strategy game blending tactical RP
 * [Software Design Document (SDD)](https://github.com/CankayaUniversity/ceng-407-408-2024-2025-Rule-and-Munus-AI-Based-Game-Development-Project/wiki/Software-Design-Document)
 * [Project Report](https://github.com/CankayaUniversity/ceng-407-408-2024-2025-Rule-and-Munus-AI-Based-Game-Development-Project/wiki/Project-Report)
 * [Presentation](https://github.com/CankayaUniversity/ceng-407-408-2024-2025-Rule-and-Munus-AI-Based-Game-Development-Project/wiki/Presentation)
+* [Test Plan Document](https://github.com/CankayaUniversity/ceng-407-408-2024-2025-Rule-and-Munus-AI-Based-Game-Development-Project/wiki/Test-Plan-Document)
+
 
 # Team Members
 |      Name 	     | Student Number |      Github     |
