@@ -501,6 +501,7 @@ AI should behave as realistically as possible. AI behaviors will be tested under
 
 
 # 6 Detailed Test Cases
+
 ## 6.1 GUI.S_STRT_BTN.01
 
 | **TC ID**                        | GUI.PLY_BTN.01                                                  |
@@ -515,3 +516,480 @@ AI should behave as realistically as possible. AI behaviors will be tested under
 |                                   | [V01] The game menu appears with "Continue" and "New Game" buttons. |
 | **Cleanup**                       | Return to the main menu.                                        |
 
+---
+
+## 6.2 GUI.STTS_BTN.01
+
+| **TC ID**                        | GUI.STTS_BTN.01                                                 |
+|-----------------------------------|-----------------------------------------------------------------|
+| **Purpose**                       | Opens the settings menu.                                        |
+| **Requirements**                  | 2.1.2                                                           |
+| **Priority**                      | High                                                            |
+| **Estimated Time Needed**         | 1 Minute                                                        |
+| **Dependency**                    | Main menu is displayed.                                         |
+| **Setup**                         | Game is launched, and the main menu is visible.                 |
+| **Procedure**                     | [A01] Click the "Settings" button in the main menu.             |
+|                                   | [V01] The settings menu appears with "Credits" button and "Sound Adjustment" bar. |
+| **Cleanup**                       | Return to the main menu.                                        |
+
+---
+
+## 6.3 GUI.CRD_BTN.01
+
+| **TC ID**                        | GUI.CRD_BTN.01                                                 |
+|-----------------------------------|-----------------------------------------------------------------|
+| **Purpose**                       | Displays project members and advisors.                         |
+| **Requirements**                  | 2.1.3                                                           |
+| **Priority**                      | Medium                                                          |
+| **Estimated Time Needed**         | 1 Minute                                                        |
+| **Dependency**                    | Settings menu is displayed.                                    |
+| **Setup**                         | Settings menu is open.                                          |
+| **Procedure**                     | [A01] Click the "Credits" button in the settings menu.         |
+|                                   | [V01] A panel displaying project members and advisors appears. |
+| **Cleanup**                       | Return to the settings menu.                                    |
+
+---
+
+## 6.4 GUI.BACK_BTN.01
+
+| **TC ID**                        | GUI.BACK_BTN.01                                                 |
+|-----------------------------------|-----------------------------------------------------------------|
+| **Purpose**                       | Returns to the previous menu.                                   |
+| **Requirements**                  | 2.1.4                                                           |
+| **Priority**                      | High                                                            |
+| **Estimated Time Needed**         | 1 Minute                                                        |
+| **Dependency**                    | Any menu other than the main menu is displayed.                 |
+| **Setup**                         | Open any sub-menu.                                              |
+| **Procedure**                     | [A01] Click the "Back" button.                                 |
+|                                   | [V01] The previous menu appears.                                |
+| **Cleanup**                       | -                                                               |
+
+---
+
+## 6.5 GUI.SND_ADJ_BAR.01
+
+| **TC ID**                        | GUI.SND_ADJ_BAR.01                                              |
+|-----------------------------------|-----------------------------------------------------------------|
+| **Purpose**                       | Adjusts sound levels.                                          |
+| **Requirements**                  | 2.1.5                                                           |
+| **Priority**                      | Medium                                                          |
+| **Estimated Time Needed**         | 1 Minute                                                        |
+| **Dependency**                    | Settings menu is displayed.                                    |
+| **Setup**                         | Settings menu is open.                                          |
+| **Procedure**                     | [A01] Drag the "Sound Adjustment" bar.                          |
+|                                   | [V01] Music and effect sounds increase or decrease accordingly. |
+| **Cleanup**                       | Return to the settings menu.                                    |
+
+---
+
+## 6.6 GUI.GRP_ADJ_BTN.01
+
+| **TC ID**                        | GUI.GRP_ADJ_BTN.01                                              |
+|-----------------------------------|-----------------------------------------------------------------|
+| **Purpose**                       | Changes graphical settings.                                    |
+| **Requirements**                  | 2.1.6                                                           |
+| **Priority**                      | Medium                                                          |
+| **Estimated Time Needed**         | 1 Minute                                                        |
+| **Dependency**                    | Settings menu is displayed.                                    |
+| **Setup**                         | Settings menu is open.                                          |
+| **Procedure**                     | [A01] Click the "Graphics" button.                              |
+|                                   | [V01] Options "Low", "Medium", and "High" appear.               |
+|                                   | [A02] Select an option.                                        |
+|                                   | [V02] The graphics settings change accordingly.                |
+| **Cleanup**                       | Return to the settings menu.                                    |
+
+---
+## 6.7 GUI.CNT_BTN.01
+
+| **TC ID**                        | GUI.CNT_BTN.01                                                 |
+|-----------------------------------|-----------------------------------------------------------------|
+| **Purpose**                       | Continues from the last saved game.                            |
+| **Requirements**                  | 2.1.7                                                           |
+| **Priority**                      | High                                                            |
+| **Estimated Time Needed**         | 1 Minute                                                        |
+| **Dependency**                    | Saved game exists.                                             |
+| **Setup**                         | Game menu is displayed with an existing save.                   |
+| **Procedure**                     | [A01] Click the "Continue" button.                              |
+|                                   | [V01] Game resumes from the last saved state.                   |
+| **Cleanup**                       | -                                                               |
+
+---
+
+## 6.8 GUI.NW_GM_BTN.01
+
+| **TC ID**                        | GUI.NW_GM_BTN.01                                               |
+|-----------------------------------|-----------------------------------------------------------------|
+| **Purpose**                       | Starts a new game.                                             |
+| **Requirements**                  | 2.1.8                                                           |
+| **Priority**                      | High                                                            |
+| **Estimated Time Needed**         | 1 Minute                                                        |
+| **Dependency**                    | Game menu is displayed.                                        |
+| **Setup**                         | Game menu is visible.                                          |
+| **Procedure**                     | [A01] Click the "New Game" button.                              |
+|                                   | [V01] The new game menu appears with character selection options. |
+| **Cleanup**                       | -                                                               |
+
+---
+
+## 6.9 GUI.NM_SPCF_TXT_BAR.01
+
+| **TC ID**                        | GUI.NM_SPCF_TXT_BAR.01                                          |
+|-----------------------------------|-----------------------------------------------------------------|
+| **Purpose**                       | Allows the player to input a character name.                    |
+| **Requirements**                  | 2.1.9                                                           |
+| **Priority**                      | Medium                                                          |
+| **Estimated Time Needed**         | 2 Minutes                                                       |
+| **Dependency**                    | New game menu is displayed.                                     |
+| **Setup**                         | New game menu is visible.                                       |
+| **Procedure**                     | [A01] Click the "Name" text bar.                                |
+|                                   | [A02] Enter a string.                                           |
+|                                   | [V01] The inputted name appears in the text field.              |
+| **Cleanup**                       | -                                                               |
+
+---
+
+## 6.10 GUI.CLS_SLC_DRP_MEN.01
+
+| **TC ID**                        | GUI.CLS_SLC_DRP_MEN.01                                          |
+|-----------------------------------|-----------------------------------------------------------------|
+| **Purpose**                       | Allows the player to select a class from the dropdown menu.     |
+| **Requirements**                  | 2.1.10                                                          |
+| **Priority**                      | Medium                                                          |
+| **Estimated Time Needed**         | 2 Minutes                                                       |
+| **Dependency**                    | New game menu is displayed.                                     |
+| **Setup**                         | New game menu is visible.                                       |
+| **Procedure**                     | [A01] Click the "Class" dropdown menu.                           |
+|                                   | [A02] Select a class from the list.                             |
+|                                   | [V01] The selected class is displayed in the dropdown.          |
+| **Cleanup**                       | -                                                               |
+
+---
+
+## 6.11 GUI.RC_SLC_DRP_MEN.01
+
+| **TC ID**                        | GUI.RC_SLC_DRP_MEN.01                                          |
+|-----------------------------------|-----------------------------------------------------------------|
+| **Purpose**                       | Allows the player to select a race from the dropdown menu.      |
+| **Requirements**                  | 2.1.11                                                          |
+| **Priority**                      | Medium                                                          |
+| **Estimated Time Needed**         | 2 Minutes                                                       |
+| **Dependency**                    | New game menu is displayed.                                     |
+| **Setup**                         | New game menu is visible.                                       |
+| **Procedure**                     | [A01] Click the "Race" dropdown menu.                           |
+|                                   | [A02] Select a race from the list.                              |
+| **Cleanup**                       | -                                                               |
+
+---
+
+## 6.12 GUI.ATT_PT_INC_RDC_BTN.01
+
+| **TC ID**                        | GUI.ATT_PT_INC_RDC_BTN.01                                       |
+|-----------------------------------|-----------------------------------------------------------------|
+| **Purpose**                       | Allows the player to increase or decrease attribute points.     |
+| **Requirements**                  | 2.1.12                                                          |
+| **Priority**                      | High                                                            |
+| **Estimated Time Needed**         | 3 Minutes                                                       |
+| **Dependency**                    | New game menu is displayed.                                     |
+| **Setup**                         | New game menu is visible, attribute points are available.       |
+| **Procedure**                     | [A01] Click the "+" button of any attribute.                    |
+|                                   | [A02] Observe the attribute value increasing.                   |
+|                                   | [A03] Click the "-" button of the same attribute.               |
+|                                   | [A04] Observe the attribute value decreasing.                   |
+|                                   | [V01] The attribute points update accordingly.                  |
+| **Cleanup**                       | -                                                               |
+
+---
+
+## 6.13 GUI.STRT_BTN.01
+
+| **TC ID**                        | GUI.STRT_BTN.01                                                |
+|-----------------------------------|-----------------------------------------------------------------|
+| **Purpose**                       | Allows the player to start the game if all character preferences are set. |
+| **Requirements**                  | 2.1.13                                                          |
+| **Priority**                      | High                                                            |
+| **Estimated Time Needed**         | 2 Minutes                                                       |
+| **Dependency**                    | Character preferences are filled.                               |
+| **Setup**                         | New game menu is visible, all fields are completed.             |
+| **Procedure**                     | [A01] Click the "Start" button.                                 |
+|                                   | [V01] The game begins.                                          |
+|                                   | [V02] If any preference is missing, the button remains inactive.|
+| **Cleanup**                       | -                                                               |
+
+---
+
+## 6.14 GUI.DSPL_PRPS_PNL.01
+
+| **TC ID**                        | GUI.DSPL_PRPS_PNL.01                                           |
+|-----------------------------------|-----------------------------------------------------------------|
+| **Purpose**                       | Displays player health, stamina, and level.                    |
+| **Requirements**                  | 2.1.14                                                          |
+| **Priority**                      | High                                                            |
+| **Estimated Time Needed**         | 2 Minutes                                                       |
+| **Dependency**                    | Game is running.                                                |
+| **Setup**                         | Player is in-game.                                             |
+| **Procedure**                     | [A01] Attend the treatment.                                     |
+|                                   | [V01] A panel displays the player’s level, health, and stamina. |
+| **Cleanup**                       | -                                                               |
+
+---
+
+## 6.15 GUI.INV_INDC.01
+
+| **TC ID**                        | GUI.INV_INDC.01                                                |
+|-----------------------------------|-----------------------------------------------------------------|
+| **Purpose**                       | Allows access to inventory.                                    |
+| **Requirements**                  | 2.1.15                                                          |
+| **Priority**                      | Medium                                                          |
+| **Estimated Time Needed**         | 2 Minutes                                                       |
+| **Dependency**                    | Game is running.                                                |
+| **Setup**                         | Player is in-game.                                             |
+| **Procedure**                     | [A01] Click the inventory indicator.                            |
+|                                   | [V01] The inventory menu opens.                                 |
+| **Cleanup**                       | -                                                               |
+
+---
+
+## 6.16 GUI.DRP_ITM_BTN.01
+
+| **TC ID**                        | GUI.DRP_ITM_BTN.01                                              |
+|-----------------------------------|-----------------------------------------------------------------|
+| **Purpose**                       | Allows the player to drop an item from inventory.               |
+| **Requirements**                  | 2.1.16                                                          |
+| **Priority**                      | Medium                                                          |
+| **Estimated Time Needed**         | 2 Minutes                                                       |
+| **Dependency**                    | Inventory is open.                                              |
+| **Setup**                         | Player has at least one item in inventory.                      |
+| **Procedure**                     | [A01] Click the "Drop" button next to an item.                  |
+|                                   | [V01] The item is removed from inventory and destroyed.         |
+| **Cleanup**                       | -                                                               |
+
+---
+
+## 6.17 GUI.BLD_INTR_BTN.01
+
+| **TC ID**                        | GUI.BLD_INTR_BTN.01                                             |
+|-----------------------------------|-----------------------------------------------------------------|
+| **Purpose**                       | Allows interaction with buildings.                             |
+| **Requirements**                  | 2.1.17                                                          |
+| **Priority**                      | Medium                                                          |
+| **Estimated Time Needed**         | 1 Minute                                                        |
+| **Dependency**                    | Player is near a building.                                     |
+| **Setup**                         | Player is in-game near a building.                             |
+| **Procedure**                     | [A01] Click the "Interaction" button.                           |
+|                                   | [V01] The building-specific panel appears.                      |
+| **Cleanup**                       | -                                                               |
+
+## 6.18 GUI.ADC_ADDQ.01
+
+| **TC ID**                        | GUI.ADC_ADDQ.01                                                |
+|-----------------------------------|-----------------------------------------------------------------|
+| **Purpose**                       | Allows building construction.                                 |
+| **Requirements**                  | 2.1.18                                                          |
+| **Priority**                      | Medium                                                          |
+| **Estimated Time Needed**         | 3 Minutes                                                       |
+| **Dependency**                    | Building interaction panel is open.                            |
+| **Setup**                         | Player has sufficient resources.                               |
+| **Procedure**                     | [A01] Click the "Build" button.                                |
+|                                   | [V01] The building is constructed.                              |
+| **Cleanup**                       | -                                                               |
+
+---
+
+## 6.19 GUI.UPGRD_BTN.01
+
+| **TC ID**                        | GUI.UPGRD_BTN.01                                               |
+|-----------------------------------|-----------------------------------------------------------------|
+| **Purpose**                       | Allows upgrading buildings.                                   |
+| **Requirements**                  | 2.1.19                                                          |
+| **Priority**                      | Medium                                                          |
+| **Estimated Time Needed**         | 3 Minutes                                                       |
+| **Dependency**                    | Building panel is open.                                        |
+| **Setup**                         | Player has sufficient resources.                               |
+| **Procedure**                     | [A01] Click “Add Question” button from the admin page.         |
+|                                   | [V01] The building upgrades.                                   |
+| **Cleanup**                       | -                                                               |
+
+---
+
+## 6.20 GUI.DSPL_OPP_INF_PNL.01
+
+| **TC ID**                        | GUI.DSPL_OPP_INF_PNL.01                                         |
+|-----------------------------------|-----------------------------------------------------------------|
+| **Purpose**                       | Displays opponent's health, stamina, and level.                |
+| **Requirements**                  | 2.1.20                                                          |
+| **Priority**                      | High                                                            |
+| **Estimated Time Needed**         | 2 Minutes                                                       |
+| **Dependency**                    | Player is in a war scene.                                      |
+| **Setup**                         | Opponent is visible.                                           |
+| **Procedure**                     | [A01] Observe the right upper corner.                           |
+|                                   | [V01] Opponent’s health, stamina, and level are displayed.      |
+| **Cleanup**                       | -                                                               |
+
+---
+
+## 6.21 GUI.CRFT_ITM_BTN.01
+
+| **TC ID**                        | GUI.CRFT_ITM_BTN.01                                             |
+|-----------------------------------|-----------------------------------------------------------------|
+| **Purpose**                       | Allows the player to craft an item if sufficient materials are available. |
+| **Requirements**                  | 2.1.21                                                          |
+| **Priority**                      | High                                                            |
+| **Estimated Time Needed**         | 3 Minutes                                                       |
+| **Dependency**                    | Player has sufficient materials to craft.                       |
+| **Setup**                         | Player is in-game, and the crafting menu is open.              |
+| **Procedure**                     | [A01] Click the “Craft Item” button of the corresponding item slot. |
+|                                   | [A02] Ensure the player has sufficient materials to craft the item. |
+|                                   | [V01] If materials are sufficient, the item is crafted, and the materials are deducted. |
+|                                   | [V02] If materials are insufficient, the button is inactive or a message is displayed. |
+| **Cleanup**                       | -                                                               |
+
+---
+
+## 6.22 GUI.MRKT_PNL.01
+
+| **TC ID**                        | GUI.MRKT_PNL.01                                                |
+|-----------------------------------|-----------------------------------------------------------------|
+| **Purpose**                       | Displays the market panel with "Sell Item" and "Buy Item" buttons. |
+| **Requirements**                  | 2.1.22                                                          |
+| **Priority**                      | Medium                                                          |
+| **Estimated Time Needed**         | 2 Minutes                                                       |
+| **Dependency**                    | Player is in-game, and the market menu is open.                |
+| **Setup**                         | Player is near or inside the market.                           |
+| **Procedure**                     | [A01] Open the market panel.                                    |
+|                                   | [A02] Observe that both “Sell Item” and “Buy Item” buttons are visible under their respective items. |
+|                                   | [V01] The items have their respective values/costs displayed.   |
+| **Cleanup**                       | -                                                               |
+
+---
+
+## 6.23 GUI.SLL_ITM_BTN.01
+
+| **TC ID**                        | GUI.ADC_UPDQ.01                                                |
+|-----------------------------------|-----------------------------------------------------------------|
+| **Purpose**                       | Allows the player to sell an item in the market.               |
+| **Requirements**                  | 2.1.23                                                          |
+| **Priority**                      | Medium                                                          |
+| **Estimated Time Needed**         | 2 Minutes                                                       |
+| **Dependency**                    | Market panel is open, and the player has items in their inventory. |
+| **Setup**                         | Player has at least one item in their inventory to sell.       |
+| **Procedure**                     | [A01] Click “Update Question” button from the admin page.      |
+|                                   | [A02] Confirm that the item is removed from the inventory.     |
+|                                   | [V01] The material value of the item is added to the player's stock. |
+| **Cleanup**                       | -                                                               |
+
+---
+
+## 6.24 GUI.BY_ITM_BTN.01
+
+| **TC ID**                        | GUI.BY_ITM_BTN.01                                              |
+|-----------------------------------|-----------------------------------------------------------------|
+| **Purpose**                       | Allows the player to buy an item from the market.              |
+| **Requirements**                  | 2.1.24                                                          |
+| **Priority**                      | Medium                                                          |
+| **Estimated Time Needed**         | 1 Minute                                                        |
+| **Dependency**                    | Market panel is open, and the player has enough material resources. |
+| **Setup**                         | Player is in the market and has enough resources to buy an item. |
+| **Procedure**                     | [A01] Click the “Buy Item” button of the corresponding item.   |
+|                                   | [A02] Ensure the player has enough materials to purchase the item. |
+|                                   | [V01] If sufficient resources are available, the item is added to the inventory, and the cost is deducted from the stock. |
+|                                   | [V02] If insufficient resources are available, the purchase cannot be completed, and a message is displayed. |
+| **Cleanup**                       | -                                                               |
+
+---
+
+## 6.25 GUI.DSPL_OPP_INF_PNL.01
+
+| **TC ID**                        | GUI.DSPL_OPP_INF_PNL.01                                         |
+|-----------------------------------|-----------------------------------------------------------------|
+| **Purpose**                       | Displays opponent's health, stamina, and level information in the war scene. |
+| **Requirements**                  | 2.1.25                                                          |
+| **Priority**                      | High                                                            |
+| **Estimated Time Needed**         | 1 Minute                                                        |
+| **Dependency**                    | Player is in a war scene.                                      |
+| **Setup**                         | Player is in-game, engaged in combat or war scene.             |
+| **Procedure**                     | [A01] Observe the right upper corner of the screen.            |
+|                                   | [V01] A panel appears showing the opponent’s health, stamina, and level information. |
+| **Cleanup**                       | -                                                               |
+
+---
+
+## 6.26 PP.TM.01
+
+| **TC ID**                        | PP.TM.01                                                        |
+|-----------------------------------|-----------------------------------------------------------------|
+| **Purpose**                       | Allows the player to build a new building in town.             |
+| **Requirements**                  | 2.2.1                                                           |
+| **Priority**                      | High                                                            |
+| **Estimated Time Needed**         | 2 Minutes                                                       |
+| **Dependency**                    | Town management UI must be active.                              |
+| **Setup**                         | Player is in the Peace Phase with available resources.         |
+| **Procedure**                     | [A01] Click on an empty plot of land.                           |
+|                                   | [A02] Select a building from the menu and confirm.             |
+|                                   | [V01] The new building appears and becomes functional.         |
+| **Cleanup**                       | Save game state after building construction.                    |
+
+---
+
+## 6.27 PP.TM.02
+
+| **TC ID**                        | PP.TM.02                                                        |
+|-----------------------------------|-----------------------------------------------------------------|
+| **Purpose**                       | Allows the player to upgrade an existing building.             |
+| **Requirements**                  | 2.2.1                                                           |
+| **Priority**                      | Medium                                                          |
+| **Estimated Time Needed**         | 2 Minutes                                                       |
+| **Dependency**                    | The player must own a building that is upgradable.              |
+| **Setup**                         | Player is in the Peace Phase with required upgrade materials.  |
+| **Procedure**                     | [A01] Click on an existing building.                            |
+|                                   | [A02] Select upgrade option.                                    |
+|                                   | [V01] The building level increases and provides enhanced functions. |
+| **Cleanup**                       | -                                                               |
+
+---
+
+## 6.28 PP.STP.01
+
+| **TC ID**                        | PP.STP.01                                                        |
+|-----------------------------------|-----------------------------------------------------------------|
+| **Purpose**                       | Allows the player to assign stat points.                        |
+| **Requirements**                  | 2.2.2                                                           |
+| **Priority**                      | High                                                            |
+| **Estimated Time Needed**         | 2 Minutes                                                       |
+| **Dependency**                    | The player has available stat points.                           |
+| **Setup**                         | Player is in Peace Phase, character screen is open.             |
+| **Procedure**                     | [A01] Click on the '+' next to a stat.                           |
+|                                   | [A02] Confirm allocation.                                        |
+|                                   | [V01] Stat value increases and points are deducted from available pool. |
+| **Cleanup**                       | Close the character screen.                                     |
+
+---
+
+## 6.29 PP.NPC.01
+
+| **TC ID**                        | PP.NPC.01                                                        |
+|-----------------------------------|-----------------------------------------------------------------|
+| **Purpose**                       | Allows the player to interact with unlocked NPCs.              |
+| **Requirements**                  | 2.2.3                                                           |
+| **Priority**                      | Medium                                                          |
+| **Estimated Time Needed**         | 2 Minutes                                                       |
+| **Dependency**                    | The corresponding building for the NPC must be built.           |
+| **Setup**                         | The corresponding building for the NPC must be built.           |
+| **Procedure**                     | [A01] Click on the NPC.                                          |
+|                                   | [V01] The NPC dialog or function window opens.                  |
+| **Cleanup**                       | -                                                               |
+
+---
+
+## 6.30 PP.INV.01
+
+| **TC ID**                        | PP.INV.01                                                        |
+|-----------------------------------|-----------------------------------------------------------------|
+| **Purpose**                       | Accesses the inventory panel from the UI.                       |
+| **Requirements**                  | 2.2.4                                                           |
+| **Priority**                      | High                                                            |
+| **Estimated Time Needed**         | 1 Minute                                                        |
+| **Dependency**                    | Player must be in Peace Phase.                                  |
+| **Setup**                         | Player is in-game and in the town.                              |
+| **Procedure**                     | [A01] Click the inventory icon.                                 |
+|                                   | [V01] Inventory opens with item slots visible.                  |
+| **Cleanup**                       | Close the inventory window.      
