@@ -441,3 +441,77 @@ AI should behave as realistically as possible. AI behaviors will be tested under
 |----------|--------------|----------|---------------------------------------------------------------------------------------|
 | WP.FP.01 | 2.3.11       | H        | The player completes the battle phase. The player returns to the city with the resources he collected without any problems. |
 | WP.FP.02 | 2.3.11       | H        | The player completes the battle phase, checks the inventory in the city and correctly stores the resources the player has collected. |
+
+
+## 5.4 AI Behaviours (AB)
+
+### 5.4.1 Subfeatures to be tested
+
+#### 5.4.1.1 Accessing PP and WP Functions (AB.AC)
+-The AI needs to properly access and use both PP and WP functions to make decisions based on the current context.
+
+#### 5.4.1.2 Making Reasonable Decisions (AB.MRD)
+-AI needs to make logical decisions based on past, present, and future conditions.
+
+##### 5.4.1.2.1 Considering Past (AB.MRD.CP)
+-The AI evaluates past combat history and player characteristics, making decisions that align with past patterns or weaknesses.
+
+##### 5.4.1.2.2 Analyzing Present (AB.MRD.AP)
+-Artificial intelligence analyzes both the warriors' characteristics (health, attack, defense) and their equipment in order to make the best decisions during battle.
+
+##### 5.4.1.2.3 Calculating Future (AB.MRD.CF)
+-AI predicts the consequences of actions in the near future to maximize the chances of success.
+
+#### 5.4.1.3 Making Mistake (AB.MM)
+-The AI sometimes makes mistakes or bad decisions, which makes combat feel more human.
+
+### 5.4.2 Test Cases
+
+
+
+| TC ID    | Requirements | Priority | Scenario Description                                                                  |
+|----------|--------------|----------|----------------------------------------------------------------------------------------|
+| AB.AC.01 | 2.4.1        | H        | The AI correctly accesses the PP and WP functions required to initiate a combat phase. |
+
+
+
+| TC ID       | Requirements | Priority | Scenario Description                                                                   |
+|-------------|--------------|----------|-----------------------------------------------------------------------------------------|
+| AB.MRD.CP.01| 2.4.2.1      | M        | The AI is successful in determining its strategy by taking into account the player's combat history. |
+
+
+
+| TC ID       | Requirements | Priority | Scenario Description                                                                   |
+|-------------|--------------|----------|-----------------------------------------------------------------------------------------|
+| AB.MRD.AP.01| 2.4.2.2      | H        | AI accurately analyzes the current situation, taking into account the statistics of both the player and the opponent. |
+| AB.MRD.AP.02| 2.4.2.2      | H        | The AI underestimates the player's equipment, leading to poor decisions.                |
+
+
+
+| TC ID       | Requirements | Priority | Scenario Description                                                                   |
+|-------------|--------------|----------|-----------------------------------------------------------------------------------------|
+| AB.MRD.CF.01| 2.4.2.3      | L        | AI successfully predicts the future consequences of its actions.                        |
+
+
+
+| TC ID       | Requirements | Priority | Scenario Description                                                                   |
+|-------------|--------------|----------|-----------------------------------------------------------------------------------------|
+| AB.MM.01    | 2.4.3        | M        | The AI makes an unexpected mistake during combat, for example using an attack that is inappropriate for the situation. |
+| AB.MM.02    | 2.4.3        | M        | AI makes human-like mistakes, such as misjudging enemy capabilities.                    |
+
+
+# 6        Detailed Test Cases
+## 6.1              GUI.S_STRT_BTN.01
+
+| TC ID       |   GUI.PLY_BTN.01      |                                                                  |
+|-------------|--------------|
+| Purpose    |     Opens the game menu from the main menu     |
+| Requirements|     2.1.1    |
+| Priority    |     High   |
+| Estimated Time Needed    |    1 Minutes   |
+| Dependency    |     Main menu is displayed.   |
+| Setup    |     Game is launched, and the main menu is visible.    |
+| Procedure    |    [A01] Click the "Play" button in the main menu.
+    [V01] The game menu appears with "Continue" and "New Game" buttons. |
+| Cleanup   |     Return to the main menu.   |
+
