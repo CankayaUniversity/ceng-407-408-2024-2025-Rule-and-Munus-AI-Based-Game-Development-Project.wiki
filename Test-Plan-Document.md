@@ -50,7 +50,8 @@ AI should behave as realistically as possible. AI behaviors will be tested under
 * At least 80% of the Medium Priority test cases passed.
 
 # 4. REFERENCES 
-* [Add references here]
+* [1]https://github.com/CankayaUniversity/ceng-407-408-2024-2025-Rule-and-Munus-AI-Based-Game-Development-Project/wiki/Software-Design-Document
+* [2]https://github.com/CankayaUniversity/ceng-407-408-2024-2025-Rule-and-Munus-AI-Based-Game-Development-Project/wiki/Software-Requirements-Specification-Document-(SRS)
 
 # 5. TEST DESIGN SPECIFICATIONS
 
