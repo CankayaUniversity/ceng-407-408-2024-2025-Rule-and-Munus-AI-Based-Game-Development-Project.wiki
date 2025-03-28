@@ -263,3 +263,59 @@ AI should behave as realistically as possible. AI behaviors will be tested under
 | TC ID          | Requirements | Priority | Scenario Description                                                                                       |
 | -------------- | ------------ | -------- | ---------------------------------------------------------------------------------------------------------- |
 | GUI.DSPL_OPP_INF_PNL.01 | 2.1.25 | H        | A panel that contains the current “Health”, “Stamina” and level information of the opponent will be displayed on the right upper corner of the “War Scene”. |
+
+
+# 5.2 Peace Phase (PP)
+
+## 5.2.1 Subfeatures to be tested
+
+#### 5.2.1.1 Town Management (PP.TM)
+- The player can build and upgrade buildings and interact with panels such as the Market and Blacksmith.
+
+#### 5.2.1.2 Stat Point Allocation (PP.STP)
+- The player can assign stat points to attributes like STR, DEX, and INT, with changes reflected in the character panel.
+
+#### 5.2.1.3 NPC Interaction (PP.NPC)
+- The player can interact with NPCs that become available based on town progression and unlocked buildings.
+
+#### 5.2.1.4 Inventory Management (PP.INV)
+- The player can open the inventory, drop items, and equip or unequip gear.
+
+#### 5.2.1.5 Tutorial (PP.TUT)
+- If enabled, the tutorial panel is shown at the start of Peace Phase and can be skipped or completed by the player.
+
+# 5.2.2 Test Cases
+
+
+
+| TC ID      | Requirements | Priority | Scenario Description                                  |
+|------------|--------------|----------|--------------------------------------------------------|
+| PP.TM.01   | 2.2.1        | H        | The player builds a new building in town.              |
+| PP.TM.02   | 2.2.1        | M        | The player upgrades an existing building.              |
+
+
+
+| TC ID      | Requirements | Priority | Scenario Description                                  |
+|------------|--------------|----------|--------------------------------------------------------|
+| PP.STP.01  | 2.2.2        | H        | The player assigns stat points and the character attributes update correctly. |
+
+
+
+| TC ID      | Requirements | Priority | Scenario Description                                  |
+|------------|--------------|----------|--------------------------------------------------------|
+| PP.NPC.01  | 2.2.3        | M        | The player interacts with an NPC after unlocking it through town progression. |
+
+
+
+| TC ID      | Requirements | Priority | Scenario Description                                  |
+|------------|--------------|----------|--------------------------------------------------------|
+| PP.INV.01  | 2.2.4        | H        | The player opens the inventory from the UI.            |
+| PP.INV.02  | 2.2.4        | M        | The player drops an item and it is removed from the inventory. |
+| PP.INV.03  | 2.2.4        | M        | The player equips and unequips an item correctly.       |
+
+
+| TC ID      | Requirements | Priority | Scenario Description                                  |
+|------------|--------------|----------|--------------------------------------------------------|
+| PP.TUT.01  | 2.2.5        | H        | The tutorial appears when a new game starts with tutorial enabled. |
+| PP.TUT.02  | 2.2.5        | L        | The player skips the tutorial and enters the game.     |
+| PP.TUT.03  | 2.2.5        | L        | The player completes all tutorial steps and continues to the Peace Phase. |
