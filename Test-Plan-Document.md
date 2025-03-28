@@ -1,29 +1,6 @@
-<p align="center">
-  <h1>ÇANKAYA UNIVERSITY</h1>
-  <h2>FACULTY OF ENGINEERING</h2>
-  <h3>COMPUTER ENGINEERING DEPARTMENT</h3>
-</p>
-== Test Plan, Test Design Specifications and Test Cases ==
-'''Version 1'''
 
-=== CENG 408 ===
-''Innovative System Design and Development II''
-
-'''Rule and Munus: AI Based Game Development Project'''
-
-'''Team Members:'''
-* Dorukhan YILDIZ - 202011003
-* Sezer Can EKİZ - 202011034
-* Ömer YURTALAN - 202011050
-* Semih OĞUZ – 201911033
-
-'''Advisors:'''
-* Doç. Dr. Gül TOKDEMİR
-* Dr. Öğr. Üyesi Talha KARADENİZ
-* Arş. Gör. Sezer UĞUZ
-
-== 1. INTRODUCTION ==
-=== 1.1 Version Control ===
+# 1. INTRODUCTION 
+## 1.1 Version Control 
 {| class="wikitable"
 |+ Version History
 |-
@@ -32,13 +9,13 @@
 | 1.0 || First Version || March 28, 2025
 |}
 
-=== 1.2 Overview ===
+## 1.2 Overview 
 This document is a guideline to the users that are chosen as testers and developers of the project itself.
 
-=== 1.3 Scope ===
+## 1.3 Scope 
 The scope of the document is determining the outline of the test plan, test design specifications and the test cases by considering the use cases.
 
-=== 1.4 Terminology ===
+## 1.4 Terminology
 {| class="wikitable"
 |+ Acronyms and Definitions
 |-
@@ -67,32 +44,32 @@ The scope of the document is determining the outline of the test plan, test desi
 | AB || AI Behaviour(s)
 |}
 
-== 2. FEATURES TO BE TESTED ==
-=== 2.1 Graphical User Interface (GUI) ===
+# 2. FEATURES TO BE TESTED 
+## 2.1 Graphical User Interface (GUI) 
 The game has two main GUI sections: Menu GUI and In-Game GUI. Both sections contain components that need to be tested under their corresponding functions.
 
-=== 2.2 Peace Phase (PP) ===
+## 2.2 Peace Phase (PP) 
 PP is chosen as the starting phase, allowing an optional tutorial. This phase includes town management, attribute allocation, NPC interaction, and inventory management.
 
-=== 2.3 War Phase (WP) ===
+## 2.3 War Phase (WP) 
 WP follows the Peace Phase and includes an optional tutorial. This phase involves gathering, coliseum battles, combat, and inventory management.
 
-=== 2.4 AI Behaviors (AB) ===
+## 2.4 AI Behaviors (AB) 
 AI should behave as realistically as possible. AI behaviors will be tested under this condition by analyzing AI’s decision-making.
 
-== 3. ITEM PASS/FAIL CRITERIA ==
-=== 3.1 Exit Criteria ===
+# 3. ITEM PASS/FAIL CRITERIA 
+## 3.1 Exit Criteria 
 * 100% of the test cases are executed.
 * 95% of the test cases passed.
 * All High Priority test cases passed.
 * At least 80% of the Medium Priority test cases passed.
 
-== 4. REFERENCES ==
+# 4. REFERENCES 
 * [Add references here]
 
-== 5. TEST DESIGN SPECIFICATIONS ==
-=== 5.1 Graphical User Interface (GUI) ===
-==== 5.1.1 Subfeatures to be tested ====
+# 5. TEST DESIGN SPECIFICATIONS 
+## 5.1 Graphical User Interface (GUI) 
+### 5.1.1 Subfeatures to be tested 
 {| class="wikitable"
 |+ GUI Components
 |-
@@ -125,7 +102,7 @@ AI should behave as realistically as possible. AI behaviors will be tested under
 | GUI.STRT_BTN || Start Button: Begins game if character is fully set.
 |}
 
-==== 5.1.2 Test Cases ====
+### 5.1.2 Test Cases 
 {| class="wikitable"
 |+ GUI Test Cases
 |-
