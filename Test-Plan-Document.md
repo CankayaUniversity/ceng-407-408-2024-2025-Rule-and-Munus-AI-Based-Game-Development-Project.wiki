@@ -1,7 +1,8 @@
-== ÇANKAYA UNIVERSITY ==
-=== FACULTY OF ENGINEERING ===
-=== COMPUTER ENGINEERING DEPARTMENT ===
-
+<p align="center">
+  <h1>ÇANKAYA UNIVERSITY</h1>
+  <h2>FACULTY OF ENGINEERING</h2>
+  <h3>COMPUTER ENGINEERING DEPARTMENT</h3>
+</p>
 == Test Plan, Test Design Specifications and Test Cases ==
 '''Version 1'''
 
@@ -156,4 +157,7 @@ AI should behave as realistically as possible. AI behaviors will be tested under
 |-
 | GUI.STRT_BTN.01 || 2.1.13 || H || Click "Start" button, game begins.
 |}
+
+
+
 
