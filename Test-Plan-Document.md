@@ -2,7 +2,7 @@
 # 1. INTRODUCTION 
 ## 1.1 Version Control 
 | Version No | Description of Changes| Date |
-| --- | --- |
+| --- | --- | ---|
 | 1.0 | First Version |March 28, 2025|
 
 ## 1.2 Overview 
