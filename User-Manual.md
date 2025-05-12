@@ -59,3 +59,13 @@ This document is a guidline that includes the required system properties, instal
 ### Go to Colesium
 
 ### Combat Scene
+
+1. Health Bar (Red): Shows your character's life. If it is 0, your character loses.
+1. Stamina Bar (Blue): Shows your energy. You need stamina to attack or defend. Every action uses some stamina.
+1. Attack Buttons (Attack0 - Attack3): You can do different attacks. Each attack uses stamina and has different power.
+1. Defense Buttons (Defence1 - Defence3): You can block or reduce damage from enemies.
+1. Arrow Button: Change to arrow mode. In this mode, your character shoots arrows.
+1. Move Buttons (<- and ->): Move your character left or right in the arena.
+1. Turn Button: After you choose your actions, press this button. Your actions happen, then the enemy plays.
+
+The game is turn-based. You play, then the enemy plays. You must use stamina carefully. If you have no stamina, you cannot attack or defend. Think before you choose.
