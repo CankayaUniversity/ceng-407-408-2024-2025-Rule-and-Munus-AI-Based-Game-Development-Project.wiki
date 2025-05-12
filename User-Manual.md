@@ -25,6 +25,7 @@ This document is a guidline that includes the required system properties, instal
 1. Open Rule-And-Munus.exe in the extracted folder.
 
 # User Interface
+(Screen shots of UI's will be added in time)
 ## Main Menu
 1. First option "Play Game" directs you to "Character Selection"
 1. Second option "Settings" directs you to "Settings"
@@ -50,8 +51,29 @@ This document is a guidline that includes the required system properties, instal
 1. At bottom, "Next Phase" button that directs you to "War Phase" is located.
 
 ### Building
+After clicking an unconstructed building following option will be appear on top of the building:
+1. "Build" that constructs the building.
+
+Clicking a constructed building following options will be appear on top of the building:
+1. "Upgrade" that levels up the corresponding building.
+1. "Open" that displays the corresponding building tab.
+
+In Market Building tab:
+1. 4 random generated equipments will be displayed.
+1. Value of corresponding equipments will be displayed under the each equipments.
+1. "Back" button is located on the right top corner of the building tab with an "X" sign.
+
+In Blacksmith Building tab:
+1. Equipment slots will be displayed in order.
+1. "Craft" button is located near the slots and will be interactable by clicking any slot.
+1. Value of craft will be displayed "Craft" button.
+1. "Back" button is located on the right top corner of the building tab with an "X" sign.
 
 ### Profile
+1. Character attributes will be shown on this tab.
+1. Inventory will displayed on this tab.
+1. Current equipments will be diplayed in order on this tab.
+1. "Back" button is located on the right top corner of the building tab with an "X" sign.
 
 ## In Game (War Phase)
 ### Gathering
@@ -60,7 +82,7 @@ This document is a guidline that includes the required system properties, instal
 
 ### Go to Colesium
 
-1. Go to Colosseum Button: With this button, our gladiator can fight against opponents in the arena who continuously improve themselves.
+1. Go to Colosseum Button: With this button, our gladiator can fight against opponents in the arena.
 
 ### Combat Scene
 
