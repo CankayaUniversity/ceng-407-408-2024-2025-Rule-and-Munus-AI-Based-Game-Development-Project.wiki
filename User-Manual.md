@@ -56,7 +56,11 @@ This document is a guidline that includes the required system properties, instal
 ## In Game (War Phase)
 ### Gathering
 
+1. Gathering Button: With this option, our character goes on a mission to gather resources.
+
 ### Go to Colesium
+
+2. Go to Colosseum Button: With this button, our gladiator can fight against opponents in the arena who continuously improve themselves.
 
 ### Combat Scene
 
