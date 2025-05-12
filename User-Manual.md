@@ -1,5 +1,5 @@
 # Introduction
-
+This document is a guidline that includes the required system properties, installation steps and in game instruction by user interface explanations. Rule and Munus brings in a turn-based tactical RPG set in an isometric world. Featuring dice-based mechanics and a behavior-tree AI system, the “King of the Gladiators” adapts to your strategy and becomes an ever-tougher opponent.
 
 # System Requirements
 * Minimum Requirements:
@@ -22,21 +22,36 @@
 1. Extract files to local.
 
 ## Step 2: Open the Game
-1. Open Rule-And-Munus.exe
+1. Open Rule-And-Munus.exe in the extracted folder.
 
 # User Interface
 ## Main Menu
+1. First option "Play Game" directs you to "Character Selection"
+1. Second option "Settings" directs you to "Settings"
+1. Third option "Quit" shuts down the game.
 
 ## Settings
+1. First option "Music" adjusts the volume of the music.
+1. Second option "SFX" adjusts the volume of the sound effects.
+1. Third option "Graphic Quality" adjusts the quality of in game graphics.
 
 ## Character Attribute Selection
+1. Text box "Name" sets the name of your in game character.
+1. Drop-down list "Class" sets the class of your in game character.
+1. "Attribute Tab" is where you can allocate the initial attribute points as you wish.
+1. "Start" button directs you to "In Game" scene.
 
 ## In Game (Peace Phase)
 ### HUD
+1. At left top corner, "Stock" bar where the available materials are displayed is located.
+1. At right top corner, "Profile" button that directs you to profile tab is located.
+1. At right top corner, adjacent to the "Profile", "Health" bar that shows current health is located.
+1. At right top corner, adjacent to the "Profile", under the "Health" bar, "Stamina" bar that shows current stamina is located.
+1. At bottom, "Next Phase" button that directs you to "War Phase" is located.
 
 ### Building
 
-### Profile and Inventory
+### Profile
 
 ## In Game (War Phase)
 ### Gathering
