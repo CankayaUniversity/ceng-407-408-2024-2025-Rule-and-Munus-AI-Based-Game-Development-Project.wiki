@@ -70,10 +70,28 @@ In Blacksmith Building tab:
 1. "Back" button is located on the right top corner of the building tab with an "X" sign.
 
 ### Profile
-1. Character attributes will be shown on this tab.
-1. Inventory will displayed on this tab.
-1. Current equipments will be diplayed in order on this tab.
-1. "Back" button is located on the right top corner of the building tab with an "X" sign.
+
+Character Info:
+Displays the character’s name, class, and current level.
+
+Attributes:
+Core stats such as Strength, Intelligence, Endurance, and more are listed here. These attributes influence your combat abilities and may increase as the character levels up.
+
+Inventory:
+Displayed on this profile tab. Crafted items are displayed here as icons arranged in a grid. Hovering over an icon shows a tooltip with the item's name and description (e.g., “Sword: Damage +15”).
+
+Equipped Items:
+The current gear the player has equipped is shown here, divided by slots such as Helmet, Body, Legs, Weapon, etc.
+Players can drag and drop items between inventory and equipment slots (if supported), allowing dynamic gear swapping.
+Statistics Summary:
+
+Total Attack Power
+Total Defense
+Movement Speed
+Critical Hit Rate (if applicable)
+
+"Back" Button:
+Located in the upper-right corner of the tab with an “X” icon. Pressing it closes the Profile tab and returns to the main game interface.
 
 ## In Game (War Phase)
 ### Gathering
