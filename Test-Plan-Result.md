@@ -74,3 +74,29 @@ Tables of Individual Test Results
 |----------|--------------|----------|-----------|-----------|-----------|
 | AB.MM.01 | 15.05.2025    | M        |  Ömer Yurtalan  | Pass | AI makes a mistake. |
 | AB.MM.02 | 15.05.2025    | M        |  Ömer Yurtalan  | Pass | Even using player’s data, AI can make wrong choices.|
+
+| TC ID      | Date Run    | Priority | Run By      | Result      | Explanation                                                   |
+|------------|-------------|----------|-------------|-------------|---------------------------------------------------------------|
+| PP.TM.01   | –           | H        | Semih Oğuz  | Fail	  | Building system is not yet implemented.                      |
+| PP.TM.02   | 15.05.2025  | M        | Semih Oğuz  | Pass        | Building upgrade correctly consumes materials and increases level. |
+
+| TC ID      | Date Run    | Priority | Run By      | Result      | Explanation                                                   |
+|------------|-------------|----------|-------------|-------------|---------------------------------------------------------------|
+| PP.STP.01  | –           | H        | Semih Oğuz  | Fail	  | Stat point assignment and attribute reflection not implemented. |
+
+| TC ID      | Date Run    | Priority | Run By      | Result      | Explanation                                                   |
+|------------|-------------|----------|-------------|-------------|---------------------------------------------------------------|
+| PP.NPC.01  | –           | M        | Semih Oğuz  | Fail	  | NPC system and interaction not implemented yet.               |
+
+
+| TC ID      | Date Run    | Priority | Run By      | Result      | Explanation                                                   |
+|------------|-------------|----------|-------------|-------------|---------------------------------------------------------------|
+| PP.INV.01  | 15.05.2025  | H        | Semih Oğuz  | Pass        | Inventory UI opens correctly and icons are shown dynamically. |
+| PP.INV.02  | –           | M        | Semih Oğuz  | Fail  	  | Item dropping logic not implemented.                          |
+| PP.INV.03  | –           | M        | Semih Oğuz  | Fail  	  | Equip/unequip logic is not yet available.                     |
+
+| TC ID      | Date Run    | Priority | Run By      | Result      | Explanation                                                   |
+|------------|-------------|----------|-------------|-------------|---------------------------------------------------------------|
+| PP.TUT.01  | –           | H        | Semih Oğuz  | Fail  	  | Tutorial panel not triggered on game start.                   |
+| PP.TUT.02  | –           | L        | Semih Oğuz  | Fail  	  | Skip tutorial logic not implemented.                          |
+| PP.TUT.03  | –           | L        | Semih Oğuz  | Fail  	  | Tutorial completion and transition logic is missing.          |
