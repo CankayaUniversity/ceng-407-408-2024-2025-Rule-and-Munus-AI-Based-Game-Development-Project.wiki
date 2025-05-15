@@ -2,6 +2,106 @@
 ## Individual Test Results
 Tables of Individual Test Results
 
+| TC ID        | Date Run   | Priority | Run By         | Result | Explanation                                                                 |
+|--------------|------------|----------|----------------|--------|-----------------------------------------------------------------------------|
+| GUI.PLY_BTN.01  | 15.05.2025 | H        | Sezer Can Ekiz | Fail   | Play button does not opens the game menu with Continue and New Game options.        |
+
+
+| TC ID         | Date Run   | Priority | Run By         | Result | Explanation                                                             |
+|---------------|------------|----------|----------------|--------|-------------------------------------------------------------------------|
+| GUI.STTS_BTN.01  | 15.05.2025 | M        | Sezer Can Ekiz | Pass   | Settings menu with Credits and Sound Adjustment appears.               |
+
+ | TC ID        | Date Run   | Priority | Run By         | Result | Explanation                                                  |
+|--------------|------------|----------|----------------|--------|--------------------------------------------------------------|
+| GUI.CRD_BTN.01  | 15.05.2025 | L        | Sezer Can Ekiz | Pass   | Credits panel displays project members and advisors.        |
+    
+| TC ID         | Date Run   | Priority | Run By         | Result | Explanation                                            |
+|---------------|------------|----------|----------------|--------|--------------------------------------------------------|
+| GUI.BACK_BTN.01  | 15.05.2025 | H      | Sezer Can Ekiz | Pass   | Back button returns to previous menu correctly.        |
+
+| TC ID           | Date Run   | Priority | Run By         | Result | Explanation                                                           |
+|------------------|------------|----------|----------------|--------|-----------------------------------------------------------------------|
+| GUI.SND_ADJ_BAR.01  | 15.05.2025 | M        | Sezer Can Ekiz | Pass   | Sound levels change when dragging the sound adjustment bar.          |
+
+| TC ID          | Date Run   | Priority | Run By         | Result | Explanation                                                         |
+|----------------|------------|----------|----------------|--------|---------------------------------------------------------------------|
+| GUI.GRP_ADJ_BTN.01| 15.05.2025 | M        | Sezer Can Ekiz | Pass   | Graphics settings switch between low, medium, and high.             |
+
+| TC ID         | Date Run   | Priority | Run By         | Result | Explanation                                                      |
+|---------------|------------|----------|----------------|--------|------------------------------------------------------------------|
+| GUI.CNT_BTN.01   | 15.05.2025 | H        | Sezer Can Ekiz | Fail   | The Continue button was not disabled because there was no saved game.               |
+
+| TC ID          | Date Run   | Priority | Run By         | Result | Explanation                                                             |
+|----------------|------------|----------|----------------|--------|-------------------------------------------------------------------------|
+| GUI.NW_GM_BTN.01  | 15.05.2025 | M        | Sezer Can Ekiz | Fail   | New game menu does not opens with character customization options.              |
+
+| TC ID              | Date Run   | Priority | Run By         | Result | Explanation                                                 |
+|--------------------|------------|----------|----------------|--------|-------------------------------------------------------------|
+| GUI.NM_SPCF_TXT_BAR.01| 15.05.2025 | M        | Sezer Can Ekiz | Fail   | Name input does not accepts and displays entered text.               |
+
+| TC ID                | Date Run   | Priority | Run By         | Result | Explanation                                                   |
+|----------------------|------------|----------|----------------|--------|---------------------------------------------------------------|
+| GUI.CLS_SLC_DRP_MEN.01  | 15.05.2025 | M        | Sezer Can Ekiz | Fail   | Class dropdown does not displays and selects available classes.        |
+
+| TC ID              | Date Run   | Priority | Run By         | Result | Explanation                                               |
+|--------------------|------------|----------|----------------|--------|-----------------------------------------------------------|
+| GUI.RC_SLC_DRP_MEN.01 | 15.05.2025 | M        | Sezer Can Ekiz | Fail   | Race dropdown does not displays and selects available races.      |
+
+| TC ID                   | Date Run   | Priority | Run By         | Result | Explanation                                                    |
+|--------------------------|------------|----------|----------------|--------|----------------------------------------------------------------|
+| GUI.ATT_PT_INC_RDC_BTN.01  | 15.05.2025 | H        | Sezer Can Ekiz | Fail   | Attribute points can not  be increased and decreased.              |
+
+| TC ID         | Date Run   | Priority | Run By         | Result | Explanation                                                |
+|---------------|------------|----------|----------------|--------|------------------------------------------------------------|
+| GUI.STRT_BTN.01  | 15.05.2025 | H        | Sezer Can Ekiz | Pass   | Start button activates when all fields are filled.         |
+
+| TC ID            | Date Run   | Priority | Run By         | Result | Explanation                                                      |
+|------------------|------------|----------|----------------|--------|------------------------------------------------------------------|
+| GUI.DSPL_PRPS_PNL.01| 15.05.2025 | M        | Sezer Can Ekiz | Pass   | Health, stamina, and level panel appears on screen.             |
+
+| TC ID        | Date Run   | Priority | Run By         | Result | Explanation                                              |
+|--------------|------------|----------|----------------|--------|----------------------------------------------------------|
+| GUI.INV_INDC.01 | 15.05.2025 | M        | Sezer Can Ekiz | Fail   | Clicking the bag icon does not opens the inventory menu.          |
+
+| TC ID           | Date Run   | Priority | Run By         | Result | Explanation                                                      |
+|------------------|------------|----------|----------------|--------|------------------------------------------------------------------|
+| GUI.DRP_ITM_BTN.01  | 15.05.2025 | M        | Sezer Can Ekiz | Pass   | Drop button removes the selected item from inventory.            |
+
+| TC ID            | Date Run   | Priority | Run By         | Result | Explanation                                             |
+|------------------|------------|----------|----------------|--------|---------------------------------------------------------|
+| GUI.BLD_INTR_BTN.01 | 15.05.2025 | M        | Sezer Can Ekiz | Pass   | Interaction button opens the building panel.           |
+
+| TC ID      | Date Run   | Priority | Run By         | Result | Explanation                                         |
+|------------|------------|----------|----------------|--------|-----------------------------------------------------|
+| GUI.BLD_BTN.01| 15.05.2025 | M        | Sezer Can Ekiz | Fail   | Clicking build does not starts construction.                |
+
+| TC ID        | Date Run   | Priority | Run By         | Result | Explanation                                              |
+|--------------|------------|----------|----------------|--------|----------------------------------------------------------|
+| GUI.UPGRD_BTN.01| 15.05.2025 | M        | Sezer Can Ekiz | Pass   | Upgrade button upgrades the selected building.           |
+
+| TC ID       | Date Run   | Priority | Run By         | Result | Explanation                                                            |
+|-------------|------------|----------|----------------|--------|------------------------------------------------------------------------|
+| GUI.BLSM_PNL.01| 15.05.2025 | H        | Sezer Can Ekiz | Pass   | Blacksmith panel shows item slots with crafting costs.                |
+
+| TC ID           | Date Run   | Priority | Run By         | Result | Explanation                                                |
+|------------------|------------|----------|----------------|--------|------------------------------------------------------------|
+| GUI.CRFT_ITM_BTN.01 | 15.05.2025 | H        | Sezer Can Ekiz | Pass   | Crafting works when required materials are available.      |
+
+| TC ID       | Date Run   | Priority | Run By         | Result | Explanation                                                  |
+|-------------|------------|----------|----------------|--------|--------------------------------------------------------------|
+| GUI.MRKT_PNL.01| 15.05.2025 | H        | Sezer Can Ekiz | Pass   | Market panel displays items with buy/sell options.           |
+
+| TC ID         | Date Run   | Priority | Run By         | Result | Explanation                                                   |
+|---------------|------------|----------|----------------|--------|---------------------------------------------------------------|
+| GUI.SLL_ITM_BTN.01| 15.05.2025| H        | Sezer Can Ekiz | Pass   | Clicking sell removes item and adds material value.           |
+
+| TC ID        | Date Run   | Priority | Run By         | Result | Explanation                                               |
+|--------------|------------|----------|----------------|--------|-----------------------------------------------------------|
+| GUI.BY_ITM_BTN.01| 15.05.2025| H        | Sezer Can Ekiz | Pass   | Clicking buy deducts cost and adds item to inventory.     |
+
+| TC ID               | Date Run   | Priority | Run By         | Result | Explanation                                                             |
+|---------------------|------------|----------|----------------|--------|-------------------------------------------------------------------------|
+| GUI.DSPL_OPP_INF_PNL.01| 15.05.2025 | H        | Sezer Can Ekiz | Pass   | Opponent info panel shows health, stamina, and level correctly.         |
 
 | TC ID    | Date Run | Priority | Run By |  Result | Explanation
 |----------|--------------|----------|-----------|-----------|-----------|
