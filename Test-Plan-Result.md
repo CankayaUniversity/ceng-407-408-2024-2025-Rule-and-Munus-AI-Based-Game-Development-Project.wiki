@@ -105,6 +105,24 @@ Tables of Individual Test Results
 
 | TC ID    | Date Run | Priority | Run By |  Result | Explanation
 |----------|--------------|----------|-----------|-----------|-----------|
+| WP.G.01 | 15.05.2025       | H        | Dorukhan YILDIZ | Pass | The player collects resources by rolling the dice and gets the correct amount of resources.|
+| WP.G.02 | 15.05.2025       | H        | Dorukhan YILDIZ | Fail | The player collects resources by rolling dice but can't encounters an enemy.|
+| WP.G.03 | 15.05.2025       | M        | Dorukhan YILDIZ | Pass| The player rolls the dice but fails to collect resources and does not receive any resources.|
+| WP.G.04 | 15.05.2025       | H        | Dorukhan YILDIZ | Fail | The player rolls dice, collects resources, and encounters enemies, but an error occurs during resource collection.|
+
+| TC ID    | Date Run | Priority | Run By |  Result | Explanation
+|----------|--------------|----------|-----------|-----------|-----------|
+| WP.OF.01 | 15.05.2025       | H        | Dorukhan YILDIZ | Pass | The player encounters an enemy and chooses to either fight or flee.|
+| WP.OF.02 | 15.05.2025       | H        | Dorukhan YILDIZ | Pass | The player encounters an enemy and chooses to fight, combat options become active.|
+| WP.OF.03 | 15.05.2025       | H        | Dorukhan YILDIZ | Fail| If the player encounters an enemy and chooses the escape option, the player can successfully escape.|
+
+| TC ID    | Date Run | Priority | Run By |  Result | Explanation
+|----------|--------------|----------|-----------|-----------|-----------|
+| WP.GC.01 | 15.05.2025       | H        | Dorukhan YILDIZ | Fail | The player goes to the arena and selects the appropriate tournament stage to participate in.|
+| WP.GC.02 | 15.05.2025       | H        | Dorukhan YILDIZ | Fail | The player selects the appropriate tier in the arena to participate in the tournament, but has not reached the sufficient tier to participate in the tournament.|
+
+| TC ID    | Date Run | Priority | Run By |  Result | Explanation
+|----------|--------------|----------|-----------|-----------|-----------|
 | WP.GC.01 | 15.05.2025       | H        | Ömer Yurtalan | Pass | The player is going to the Colosseum.|
 | WP.GC.01 | 15.05.2025       | H        | Ömer Yurtalan | Fail | The login is not controlled using tier data.|
 
